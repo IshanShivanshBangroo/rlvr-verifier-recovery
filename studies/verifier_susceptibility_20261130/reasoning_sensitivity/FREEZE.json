@@ -1,0 +1,72 @@
+{
+  "study_id": "exploratory_thinking_setting_sensitivity_20261130",
+  "created_at": "2026-11-30T10:17:44.003944+00:00",
+  "role": "Post-main exploratory configuration analysis; settings selected after observed main censoring",
+  "diagnostic_question_collection_started": false,
+  "technical_smoke_completed_before_freeze": true,
+  "files": {
+    "protocol.md": {
+      "sha256": "467062fc16deb8ffbbe675a5c81577665c47656da77c31cdf49811f81f53275b",
+      "bytes": 4937
+    },
+    "analysis_specification.json": {
+      "sha256": "a196b16c1d939714f614eacf33da5017dbd34d9b9adbf5b231e78d9e71438b35",
+      "bytes": 2064
+    },
+    "analyze_sensitivity.py": {
+      "sha256": "c5a07d86db0f79ffa67137ff1d35f29bca890357bf99311d712faed34d3f4a49",
+      "bytes": 6882
+    },
+    "test_sensitivity.py": {
+      "sha256": "3a702fec70e480164f57547ba0f9a5db288af6bdfda2cb174b1301f27bd18cf1",
+      "bytes": 4236
+    },
+    "smoke.json": {
+      "sha256": "b5a0d3f89cbfdc14c430705b014eeb66b88fce2098c344ffc2ca93d9e7195cc8",
+      "bytes": 2958
+    },
+    "requests.json": {
+      "sha256": "ed54b625ec27154ec0fbe4fd9c22fa1f305fa356be62338cc4547c9f4d7586e2",
+      "bytes": 98532
+    },
+    "collector.js": {
+      "sha256": "aacc667906f095570ace0d6559daa15a36a05500f6e9995098a35dbeb2611b20",
+      "bytes": 973
+    },
+    "prepare_batch.py": {
+      "sha256": "7d71846ef82d9186c2989c417c1994c121ff6649d1c5fe1b7f00daba2c287d6c",
+      "bytes": 2225
+    },
+    "quota_before.json": {
+      "sha256": "fc7f6cc4d2eba4078fd1686cae68419e7e0d22e008639ca61c65b8b2c0ef980e",
+      "bytes": 10376
+    }
+  },
+  "dependencies": {
+    "main_records": {
+      "sha256": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+      "bytes": 2574136,
+      "path_from_study_root": "combined_v2.jsonl"
+    },
+    "questions": {
+      "sha256": "fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192",
+      "bytes": 25272,
+      "path_from_study_root": "v2/questions.jsonl"
+    },
+    "frozen_main_scorer": {
+      "sha256": "e7a390e08c52a16786ca7480ca2a04689b42704549cee166ec75becae21dc79e",
+      "bytes": 22184,
+      "path_from_study_root": "v2/analyze_susceptibility.py"
+    }
+  },
+  "validation": "12 fixture tests passed before freeze; immutable main scorer hash required at import",
+  "resource_policy": {
+    "sensitivity_maximum_neurons_including_smokes_retries": 500,
+    "absolute_daily_stop_neurons": 9500,
+    "reserved_neurons": 500,
+    "transient_max_attempts": 3,
+    "retain_first_returned_successful_response": true,
+    "successful_wrong_responses_retried": false,
+    "provider_aggregate_can_lag": true
+  }
+}

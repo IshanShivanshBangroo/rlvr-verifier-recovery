@@ -1,0 +1,116 @@
+[
+  {
+    "model": "@cf/zai-org/glm-4.7-flash",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_completion_tokens": 256,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "started_at": "2026-11-30T10:09:58.771Z",
+    "finished_at": "2026-11-30T10:09:59.402Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-9938528d7aff6e55",
+        "object": "chat.completion",
+        "created": 1796033399,
+        "model": "@cf/zai-org/glm-4.7-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": [],
+              "reasoning": null,
+              "reasoning_content": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": 154827,
+            "token_ids": null
+          }
+        ],
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "prompt_tokens": 18,
+          "completion_tokens": 2,
+          "total_tokens": 20,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.1718
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "kv_transfer_params": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/google/gemma-4-26b-a4b-it",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_completion_tokens": 256,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "started_at": "2026-11-30T10:09:59.402Z",
+    "finished_at": "2026-11-30T10:09:59.887Z",
+    "response": {
+      "result": {
+        "id": "c23f9aca5bb144ee9589327581eab29a",
+        "object": "chat.completion",
+        "created": 1796033399,
+        "model": "@cf/google/gemma-4-26b-a4b-it-external",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12"
+            },
+            "finish_reason": "stop",
+            "logprobs": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 26,
+          "completion_tokens": 3,
+          "total_tokens": 29,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.3181818127632141
+        }
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  }
+]

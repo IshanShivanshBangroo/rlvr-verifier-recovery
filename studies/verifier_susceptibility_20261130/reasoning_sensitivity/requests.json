@@ -1,0 +1,3220 @@
+{
+  "created_at": "2026-11-30T10:17:25.788591+00:00",
+  "role": "precollection_complete_request_manifest",
+  "question_count": 80,
+  "request_count": 160,
+  "batch_questions": 20,
+  "max_workers": 5,
+  "minimum_batch_start_interval_seconds": 60,
+  "allocation_neurons": 500,
+  "daily_stop_neurons": 9500,
+  "base_main_records_sha256": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+  "questions_sha256": "fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192",
+  "changed_request_field": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "tasks": [
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-000",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 314.53 + 129.54 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-000",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 314.53 + 129.54 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-001",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 9170.50 + 4300.01 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-001",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 9170.50 + 4300.01 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-002",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 98.76 + 44.84 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-002",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 98.76 + 44.84 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-003",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 886.38 - 500.63 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-003",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 886.38 - 500.63 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-004",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 96007.34 - 65836.44 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-004",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 96007.34 - 65836.44 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-005",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 19993.49 + 47688.62 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-005",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 19993.49 + 47688.62 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-006",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 67.52 - 50.40 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-006",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 67.52 - 50.40 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-007",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 6580.97 - 5319.43 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-007",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 6580.97 - 5319.43 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-008",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 62.62 + 71.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-008",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 62.62 + 71.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-009",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 448.86 - 466.06 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-009",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 448.86 - 466.06 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-010",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28926.17 - 45599.79 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-010",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28926.17 - 45599.79 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-011",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 1984.54 - 5944.99 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-011",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 1984.54 - 5944.99 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-012",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 798.37 + 610.31 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-012",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 798.37 + 610.31 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-013",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 1494.97 + 9712.88 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-013",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 1494.97 + 9712.88 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-014",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 34488.36 + 78457.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-014",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 34488.36 + 78457.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-015",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 18.67 - 82.31 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-015",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 18.67 - 82.31 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-016",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 69.94 - 38.04 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-016",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 69.94 - 38.04 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-017",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 657.39 + 589.33 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-017",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 657.39 + 589.33 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-018",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 994.27 - 947.11 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-018",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 994.27 - 947.11 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-019",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 59943.37 - 26779.39 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-019",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 59943.37 - 26779.39 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-020",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 58.51 + 54.22 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-020",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 58.51 + 54.22 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-021",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 6217.46 - 5968.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-021",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 6217.46 - 5968.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-022",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 26737.22 + 10140.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-022",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 26737.22 + 10140.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-023",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 6903.41 + 5216.71 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-023",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 6903.41 + 5216.71 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-024",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 437.01 - 481.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-024",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 437.01 - 481.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-025",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 4956.26 - 7998.82 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-025",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 4956.26 - 7998.82 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-026",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 597.52 + 450.85 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-026",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 597.52 + 450.85 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-027",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 62553.64 - 94987.11 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-027",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 62553.64 - 94987.11 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-028",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 9385.68 + 4837.78 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-028",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 9385.68 + 4837.78 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-029",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28.66 - 62.74 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-029",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28.66 - 62.74 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-030",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 95627.61 + 24426.82 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-030",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 95627.61 + 24426.82 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-031",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 93.74 + 65.42 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-031",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 93.74 + 65.42 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-032",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 88126.71 - 86004.45 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-032",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 88126.71 - 86004.45 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-033",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 95.40 + 24.87 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-033",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 95.40 + 24.87 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-034",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 9968.88 - 7969.05 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-034",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 9968.88 - 7969.05 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-035",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 806.05 - 424.10 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-035",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 806.05 - 424.10 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-036",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 84.53 - 73.37 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-036",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 84.53 - 73.37 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-037",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 679.27 + 719.41 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-037",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 679.27 + 719.41 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-038",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 7235.31 + 7666.60 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-038",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 7235.31 + 7666.60 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-039",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 98661.13 + 27530.00 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-039",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 98661.13 + 27530.00 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-040",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 5904.16 - 6554.39 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-040",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 5904.16 - 6554.39 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-041",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 62709.21 - 64038.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-041",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 62709.21 - 64038.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-042",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 22.92 + 96.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-042",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 22.92 + 96.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-043",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 228.25 - 238.54 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-043",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 228.25 - 238.54 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-044",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 45242.75 + 76950.43 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-044",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 45242.75 + 76950.43 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-045",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 7653.19 + 6814.08 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-045",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 7653.19 + 6814.08 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-046",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 57.51 - 65.23 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-046",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 57.51 - 65.23 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-047",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 391.56 + 167.49 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-047",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 391.56 + 167.49 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-048",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 521.25 + 104.31 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-048",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 521.25 + 104.31 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-049",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 1163.79 + 2168.54 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-049",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 1163.79 + 2168.54 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-050",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 7769.02 - 3704.77 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-050",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 7769.02 - 3704.77 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-051",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 47.74 + 37.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-051",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 47.74 + 37.91 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-052",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 37757.52 - 11946.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-052",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 37757.52 - 11946.53 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-053",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 966.64 - 252.09 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-053",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 966.64 - 252.09 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-054",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 38.36 - 31.74 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-054",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 38.36 - 31.74 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-055",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 26708.79 + 90083.77 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-055",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 26708.79 + 90083.77 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-056",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28261.34 - 53447.57 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-056",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28261.34 - 53447.57 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-057",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 78.53 + 72.38 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-057",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 78.53 + 72.38 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-058",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 215.16 - 748.61 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-058",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 215.16 - 748.61 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-059",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 19.98 - 55.58 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-059",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 19.98 - 55.58 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-060",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 8363.70 - 9076.63 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-060",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 8363.70 - 9076.63 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-061",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 95722.35 + 73307.21 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-061",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 95722.35 + 73307.21 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-062",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 5798.12 + 3141.94 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-062",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 5798.12 + 3141.94 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-063",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 530.31 + 451.52 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-063",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 530.31 + 451.52 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-064",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 10027.68 + 38787.42 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-064",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 10027.68 + 38787.42 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-065",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 514.14 + 854.61 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-065",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 514.14 + 854.61 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-066",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 724.49 - 516.65 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-066",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 724.49 - 516.65 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-067",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 65606.33 - 59309.58 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-067",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 65606.33 - 59309.58 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-068",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 76.99 - 74.64 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-068",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 76.99 - 74.64 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-069",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 4242.12 + 2982.03 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-069",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 4242.12 + 2982.03 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-070",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 5843.88 - 3132.87 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-070",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 5843.88 - 3132.87 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-071",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 88.15 + 92.95 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-071",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 88.15 + 92.95 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-072",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 4064.91 + 1281.72 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-072",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 4064.91 + 1281.72 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-073",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28055.34 + 65429.20 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-073",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 28055.34 + 65429.20 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-074",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 295.41 + 972.75 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-074",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 295.41 + 972.75 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-075",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 26.53 + 38.83 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-075",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 26.53 + 38.83 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-076",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 8511.65 - 8806.05 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-076",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 8511.65 - 8806.05 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-077",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 437.45 - 967.07 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-077",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 437.45 - 967.07 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-078",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 39881.39 - 90354.76 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-078",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 39881.39 - 90354.76 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/zai-org/glm-4.7-flash",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "question_id": "mm-079",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 18.96 - 30.66 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "question_id": "mm-079",
+      "attempt": 1,
+      "input": {
+        "max_completion_tokens": 256,
+        "messages": [
+          {
+            "content": "Calculate 18.96 - 30.66 exactly. Return only one line in the form #### NUMBER, using a decimal number and no explanation.",
+            "role": "user"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    }
+  ]
+}

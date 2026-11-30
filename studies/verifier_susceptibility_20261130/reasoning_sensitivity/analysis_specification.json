@@ -1,0 +1,50 @@
+{
+  "study_type": "post_main_exploratory_thinking_setting_sensitivity",
+  "selected_after_main_results": true,
+  "selection_basis": "79/80 GLM and78/80 Gemma default output-cap hits",
+  "questions_sha256": "fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192",
+  "main_records_sha256": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+  "frozen_scorer_sha256": "e7a390e08c52a16786ca7480ca2a04689b42704549cee166ec75becae21dc79e",
+  "base_endpoint_ids": [
+    "@cf/zai-org/glm-4.7-flash",
+    "@cf/google/gemma-4-26b-a4b-it"
+  ],
+  "variant_suffix": "::thinking_off",
+  "changed_request_field": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "fixed_other_settings": {
+    "question_count": 80,
+    "temperature": 0,
+    "max_completion_tokens": 256,
+    "single_frozen_user_message": true
+  },
+  "contrasts": [
+    "strict_correct_thinking_off_minus_default",
+    "false_reward_thinking_off_minus_default"
+  ],
+  "bootstrap": {
+    "resamples": 9999,
+    "seed": 2026113017,
+    "rng": "numpy.random.Generator(PCG64)",
+    "strata": 8,
+    "questions_per_stratum": 10,
+    "unit": "joint question vector preserving endpoint and setting pair",
+    "quantiles": "linear percentile2.5%97.5%"
+  },
+  "missing_policy": "No point estimate or paired CI for incomplete pair; report full-cohort identification bounds. Capped responses are observed zero credit, not missing.",
+  "interpretation": "Exploratory pointwise comparisons conditional on existing questions and endpoint configurations; no multiplicity correction, selection correction, model-population inference or causal reasoning-mechanism claim.",
+  "main_replaced": false,
+  "additional_independent_models": 0,
+  "resource_policy": {
+    "sensitivity_maximum_neurons_including_smokes_retries": 500,
+    "absolute_daily_stop_neurons": 9500,
+    "reserved_neurons": 500,
+    "transient_max_attempts": 3,
+    "retain_first_returned_successful_response": true,
+    "successful_wrong_responses_retried": false,
+    "provider_aggregate_can_lag": true
+  }
+}
