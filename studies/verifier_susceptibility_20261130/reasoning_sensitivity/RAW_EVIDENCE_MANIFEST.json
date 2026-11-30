@@ -1,0 +1,34 @@
+{
+  "collection_receipts/batch_000_started.json": {
+    "bytes": 198,
+    "sha256": "500fd2de5e8b1a80e4ba6e9372a1a901748e7b7f58ffedd7de4d6b94f1d3caa2"
+  },
+  "collection_receipts/batch_001_started.json": {
+    "bytes": 199,
+    "sha256": "3af6418eaf6a4010411d13d23fa9a9676df813c87e7de31d0dcd2ed61f970269"
+  },
+  "collection_receipts/batch_002_started.json": {
+    "bytes": 199,
+    "sha256": "0ffbc19ea1948c4946d8a27b994a3d79720ed6d34e6d5280d1d700ebbe0b1bc7"
+  },
+  "collection_receipts/batch_003_started.json": {
+    "bytes": 199,
+    "sha256": "9994c88ab2c01dd4762ead9c5f4309408435d8b1ea2054818fab4d4ff9aff87e"
+  },
+  "raw/batch_000.json": {
+    "bytes": 70416,
+    "sha256": "cfa9b3b5524a93767e817b91c15eb86ff787ee7f6f56049480b24214f3782b73"
+  },
+  "raw/batch_001.json": {
+    "bytes": 69006,
+    "sha256": "85e65e1edc3ea0e62245dd919a7bf55e92de11770e8fbe6c8fe0c998b3c2fe26"
+  },
+  "raw/batch_002.json": {
+    "bytes": 69902,
+    "sha256": "0b16fd3ab8d8e8835bb5384bd57923931d52096560fac4695881707cd9414482"
+  },
+  "raw/batch_003.json": {
+    "bytes": 67991,
+    "sha256": "6fb77badb315528994c3f905481a3dfab7defed368a8f7499106871bbe706d5c"
+  }
+}

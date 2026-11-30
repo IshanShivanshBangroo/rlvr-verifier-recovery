@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "batch_000 normalization and incomplete-coverage contract, plus complete local-arm compatibility; no outcome table",
+  "model_calls": 0,
+  "training_updates": 0,
+  "batch_records_checked": 60,
+  "frozen_files_checked": {
+    "protocol.md": true,
+    "questions.jsonl": true,
+    "question_manifest.json": true,
+    "endpoints.json": true,
+    "analysis_specification.json": true,
+    "generate_questions.py": true,
+    "analyze_susceptibility.py": true,
+    "run_local_qwen.py": true,
+    "normalize_cloudflare.py": true,
+    "cloudflare_batch.js": true
+  },
+  "batch_sha256": "744727c324d543b1cf6dfd2966791a18bb600d62567d424fc7724f040222b021",
+  "normalized_fields_match_raw": true,
+  "partial_coverage_correctly_retained": true,
+  "missing_endpoints_not_compared": true,
+  "complete_local_arm_accepted": true,
+  "local_records": 128
+}

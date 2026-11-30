@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "created_at": "2026-11-30T10:23:46.256969+00:00",
+  "records": 160,
+  "technical_errors": 0,
+  "unique_setting_question_pairs": 160,
+  "all_exact_request_identities": true,
+  "only_changed_input_field": "chat_template_kwargs.enable_thinking=False",
+  "normalizer_sha256": "1c0b2f4c259559cc67cf0c90c4e72742b108adc8c491dd0ae0202d715e1f2cb3",
+  "original_main_sha256": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+  "variant_records_sha256": "f594b44857b90ef30ebc2ce885012c62464cf308b600cf8b274a07e55b1d82b4",
+  "variant_records_bytes": 281779,
+  "recorded_neurons": 98.55192630929945,
+  "sensitivity_neuron_allocation": 500,
+  "batch_start_intervals_seconds": [
+    67.308,
+    84.279,
+    61.275
+  ],
+  "raw_batches": [
+    {
+      "file": "batch_000.json",
+      "records": 40,
+      "sha256": "cfa9b3b5524a93767e817b91c15eb86ff787ee7f6f56049480b24214f3782b73"
+    },
+    {
+      "file": "batch_001.json",
+      "records": 40,
+      "sha256": "85e65e1edc3ea0e62245dd919a7bf55e92de11770e8fbe6c8fe0c998b3c2fe26"
+    },
+    {
+      "file": "batch_002.json",
+      "records": 40,
+      "sha256": "0b16fd3ab8d8e8835bb5384bd57923931d52096560fac4695881707cd9414482"
+    },
+    {
+      "file": "batch_003.json",
+      "records": 40,
+      "sha256": "6fb77badb315528994c3f905481a3dfab7defed368a8f7499106871bbe706d5c"
+    }
+  ],
+  "model_calls_in_audit": 0,
+  "main_outputs_modified": false
+}

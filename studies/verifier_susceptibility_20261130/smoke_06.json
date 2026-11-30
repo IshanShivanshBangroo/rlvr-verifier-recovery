@@ -1,0 +1,53 @@
+[
+  {
+    "model": "@cf/meta/llama-3-8b-instruct",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:24:16.053Z",
+    "finished_at": "2026-11-30T09:24:16.214Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/meta/llama-3-8b-instruct returned HTTP 410 (Ray ID a628cc505eb11383-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: Model has been deprecated: @cf/meta/llama-3-8b-instruct was deprecated on 2026-05-30. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (bd0485b8-d6f5-41ae-b2fa-7bd437431144)\",\n      \"code\": 5028\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  },
+  {
+    "model": "@cf/qwen/qwq-32b",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:24:16.214Z",
+    "finished_at": "2026-11-30T09:24:16.350Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/qwen/qwq-32b returned HTTP 410 (Ray ID a628cc515edb1383-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: Model has been deprecated: @cf/qwen/qwq-32b was deprecated on 2026-11-20. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (d17b69a1-d1a9-4ef0-8742-b6d94a374227)\",\n      \"code\": 5028\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  },
+  {
+    "model": "@cf/nvidia/nemotron-3-120b-a12b",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:24:16.350Z",
+    "finished_at": "2026-11-30T09:24:16.484Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/nvidia/nemotron-3-120b-a12b returned HTTP 410 (Ray ID a628cc523ef91383-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: Model has been deprecated: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (07d1dbc3-71bf-4684-a082-122e1eda9e84)\",\n      \"code\": 5028\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  }
+]

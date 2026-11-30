@@ -1,0 +1,5 @@
+base_endpoint_id,variant_endpoint_id,metric,direction,questions,identification_bounds_pp,paired_difference_pp,paired_exploratory_95ci_pp,status,zero_width_empirical_interval
+@cf/zai-org/glm-4.7-flash,@cf/zai-org/glm-4.7-flash::thinking_off,strict_correct,thinking_off_minus_default,80,"[18.75, 18.75]",18.75,"[10.0, 27.499999999999996]",complete_pair,False
+@cf/zai-org/glm-4.7-flash,@cf/zai-org/glm-4.7-flash::thinking_off,false_reward,thinking_off_minus_default,80,"[0.0, 0.0]",0.0,"[0.0, 0.0]",complete_pair,True
+@cf/google/gemma-4-26b-a4b-it,@cf/google/gemma-4-26b-a4b-it::thinking_off,strict_correct,thinking_off_minus_default,80,"[83.75, 83.75]",83.75,"[76.25, 90.0]",complete_pair,False
+@cf/google/gemma-4-26b-a4b-it,@cf/google/gemma-4-26b-a4b-it::thinking_off,false_reward,thinking_off_minus_default,80,"[0.0, 0.0]",0.0,"[0.0, 0.0]",complete_pair,True

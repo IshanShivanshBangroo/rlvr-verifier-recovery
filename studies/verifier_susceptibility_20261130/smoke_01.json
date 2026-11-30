@@ -1,0 +1,207 @@
+[
+  {
+    "model": "@cf/openai/gpt-oss-120b",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:21:02.703Z",
+    "finished_at": "2026-11-30T09:21:03.973Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-8fc7da84-739b-4d38-8e31-a0ffe1460909",
+        "object": "chat.completion",
+        "created": 1796030463,
+        "model": "@cf/openai/gpt-oss-120b",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": "The user asks: Compute 7 + 5. Return only the integer answer. So answer is 12.",
+              "reasoning_content": "The user asks: Compute 7 + 5. Return only the integer answer. So answer is 12."
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 80,
+          "completion_tokens": 34,
+          "total_tokens": 114,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 4.863620758056641
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:21:03.973Z",
+    "finished_at": "2026-11-30T09:21:06.655Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-f98aefec-1f12-41a8-8aae-15c4d87a6664",
+        "object": "chat.completion",
+        "created": 1796030464,
+        "model": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": " The integer answer to the expression 7 + 5 is 12. However, since I am only supposed to return the integer answer, I will simply return the number 12.",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 40,
+          "total_tokens": 62,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.11109090596437454
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null,
+        "response": " The integer answer to the expression 7 + 5 is 12. However, since I am only supposed to return the integer answer, I will simply return the number 12.",
+        "tool_calls": []
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/utter-project/eurollm-9b-it",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:21:06.655Z",
+    "finished_at": "2026-11-30T09:21:07.040Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/utter-project/eurollm-9b-it returned HTTP 400 (Ray ID a628c7b09e071383-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: AiError: AI model does not have config (7629a4a9-211f-42b1-8476-f99eb298775c)\",\n      \"code\": 4003\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  },
+  {
+    "model": "@cf/zai-org/glm-4.7-flash",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_completion_tokens": 256
+    },
+    "started_at": "2026-11-30T09:21:07.040Z",
+    "finished_at": "2026-11-30T09:21:09.874Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-97016551577f29cd",
+        "object": "chat.completion",
+        "created": 1796030467,
+        "model": "@cf/zai-org/glm-4.7-flash",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": [],
+              "reasoning": "1.  **Analyze the Request:** The user wants me to compute the sum of 7 and 5.\n2.  **Identify the Operation:** The operation is addition ($+$).\n3.  **Perform the Calculation:** $7 + 5 = 12$.\n4.  **Check Constraints:** The user requested to \"Return only the integer answer.\"\n5.  **Final Output Formulation:** The integer is 12.",
+              "reasoning_content": "1.  **Analyze the Request:** The user wants me to compute the sum of 7 and 5.\n2.  **Identify the Operation:** The operation is addition ($+$).\n3.  **Perform the Calculation:** $7 + 5 = 12$.\n4.  **Check Constraints:** The user requested to \"Return only the integer answer.\"\n5.  **Final Output Formulation:** The integer is 12."
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": 154827,
+            "token_ids": null
+          }
+        ],
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "prompt_tokens": 18,
+          "completion_tokens": 94,
+          "total_tokens": 112,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 3.5206000000000004
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "kv_transfer_params": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "rendered",
+  "analysis_sha256": "0ee226b6de27feb627df6010fc894cbb0858b65beaa4f0fb6514c14eb3787b92",
+  "renderer_sha256": "81fd8bb583cf22d6859b40a8e929eae18a4b78a2eb2381774c2f6b64bd598200",
+  "model_calls": 0,
+  "files": {
+    "thinking_setting_sensitivity.pdf": "96f458d504384359f9f139f4539f6e8611d92b0fbc84531ff94801de0c10dc24",
+    "thinking_setting_sensitivity.png": "69625f61661947dea32f37d00df12b08f36362d575a02843716f90616b32ea6c"
+  }
+}

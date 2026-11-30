@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "method": "Independent count-weight reconstruction of every joint stratified question draw; no frozen analysis helper imported",
+  "endpoint_intervals_checked": 16,
+  "paired_intervals_checked": 120,
+  "resamples": 9999,
+  "seed": 2026113017,
+  "analysis_sha256": "ee9249de986748d3374811730a531b718c88a124e3b791a93e539f5e6a5a98fe",
+  "model_calls": 0
+}

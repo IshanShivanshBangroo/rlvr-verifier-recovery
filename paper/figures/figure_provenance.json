@@ -1,0 +1,26 @@
+{
+  "role": "verified_saved_discovery_evidence_not_final_recovery_results",
+  "model_calls": 0,
+  "training_updates": 0,
+  "sources_sha256": {
+    "finalization_audit/qualification_reanalysis_20261130/qualification_analysis.json": "d11aa72f4e8ce3088ef6c1274a15eeb41ced4e4045745c59b82d24e955c5cecb",
+    "finalization_audit/partial_snapshot_supplement_check.json": "6fefa559db1515515fcd4b073f747e0c2f06db8c1017645bae098209661a2fc5",
+    "review_audit/partial_discovery_check.json": "7d89577f127ec6695d2fc4aeb8a581b26159e5eb80f2fb5eca506ec229a4b2b8",
+    "working/rlvr-recovery-followup/results/qualification_training_t4/20261130T033115Z-development-33bc4814/seed_173/evaluations.jsonl": "ea67580d61b138b86c758ef0a3c75f087a20dfabe13b291cfe516c3e88e343cd",
+    "working/rlvr-recovery-followup/results/qualification_training_t4/20261130T033115Z-development-33bc4814/seed_271/evaluations.jsonl": "5922afa9d3e88853c3c9f10792d01619fb69e3def5e39ca60c780b049d50a3de",
+    "working/rlvr-recovery-followup/results/research_t4/20261130T053915Z-research-4cdace5f/seed_1173/evaluations.jsonl": "bbadd63709e5b9195c32784e12a68a9e2fb197d8ee9259bc391fef8423834a39"
+  },
+  "paired_intervals_independently_reproduced": 6,
+  "accuracy_observed_rows": 11,
+  "accuracy_missing_rows": 1,
+  "files": {
+    "README.md": "c1acf5a8b60dd1acb0c99cd94d10c74ff0460d63b4aa9680541d781c0626ffea",
+    "build_interim_figures.py": "cdf6a10fe47089f0d6db12cad57d490a93126bc247afff8dde73ffa6139fa150",
+    "interim_absolute_accuracy.csv": "151c66d22f553b7bda38651af46258f3a082bd10717a90e09d93707ea70420f4",
+    "interim_absolute_accuracy.pdf": "3ec9fcc4b5d187fed6a654f97228179e6617f1be14f9f2fe186b0cc84ea18921",
+    "interim_absolute_accuracy.png": "582072cd4e270140055f835a3d889e6ca5a7dee12043c02692b5c1d0332248aa",
+    "interim_discovery_gaps.pdf": "c1c5215b15246b209681be079a6ff55c72490377f30b85659e97a44479b86b92",
+    "interim_discovery_gaps.png": "9d6705f52001890c62981cc24853d768e7dffa3424df49b3b0c05036d956b1c1",
+    "interim_paired_gaps.csv": "3d555d7917815312e2a98452dd8f279f38ed9577245ad61553b0fa00329316db"
+  }
+}

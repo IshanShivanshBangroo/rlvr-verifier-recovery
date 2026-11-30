@@ -1,0 +1,23 @@
+{
+  "source_sha256": "25ae3041789849bb371fe381d249a83eeda322a9934ff3551efbeedbf69b03c6",
+  "pdf_sha256": "563b695b762f51dec2707f3e764290d5c16afbb96c4b9318c683cc25f0af7f93",
+  "pdf_bytes": 1347307,
+  "page_count": 20,
+  "main_font_points": 10.5,
+  "author_metadata": "Ishan Shivansh Bangroo",
+  "all_16_exact_identifiers_present": true,
+  "all_4_figure_copies_match_source_hashes": true,
+  "markdown_matches_source_except_portable_figure_links": true,
+  "absolute_http_hyperlinks": 10,
+  "replacement_characters_in_pdf_text": 0,
+  "visual_inspection": {
+    "pages_1_through_10": "Passed direct page-image inspection by renderer agent.",
+    "pages_11_through_20": "Passed independent page-image inspection by pdf_visual_qa agent.",
+    "issue_corrected": "Added a dedicated width rule for Table 7 so its implementation and setting names remain readable.",
+    "post_correction_inspection": "Page-image hashes 1 through 14 remained unchanged. Updated pages 15 through 20 were inspected again.",
+    "remaining_layout_issues": [],
+    "scientific_data_modified": false
+  },
+  "figure_pages": [9, 10, 12, 14],
+  "notes": "The manuscript is a readable single-column academic paper, not a claimed conference-specific template. The recovery endpoint remains explicitly incomplete. Both post-hoc diagnostics retain their separate status."
+}

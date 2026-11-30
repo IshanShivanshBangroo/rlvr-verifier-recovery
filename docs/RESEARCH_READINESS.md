@@ -1,5 +1,13 @@
 # Research readiness assessment
 
+## Final reporting update, 30 November 2026
+
+The completed paper now reports the verified two-seed development training comparison and a separate sixteen-implementation, eighty-question inference study, with post-hoc measurement diagnostics clearly labeled. The original frozen recovery endpoint remains incomplete and is not replaced by these results. Read [FINAL_PAPER_SCOPE_20261130.md](FINAL_PAPER_SCOPE_20261130.md) for the current claim boundaries, evidence paths and course-feedback mapping.
+
+The assessment below is preserved as the earlier recovery-plan assessment. Its statements about the intended paper contribution and required recovery completion describe that plan, not the completed narrower paper. The detailed final grading rubric remains unavailable; neither a particular grade nor conference acceptance is certified.
+
+## Preserved recovery-plan assessment
+
 Updated 30 November 2026, America/New_York. The earlier CPU-stage assessment is preserved below. Its then-unrun T4 plans and absent development deficit must not be read as the current state.
 
 **The project fits the research-oriented track as a controlled reliability analysis and a meaningful extension of prior work. It is not yet certified here as a completed research paper or as ready for conference submission.** The final assessment depends on completed frozen results, independent checks, clear interpretation and the actual course deliverables. A particular grade or publication outcome cannot be guaranteed.

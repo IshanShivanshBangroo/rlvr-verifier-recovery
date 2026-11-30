@@ -1,0 +1,145 @@
+{
+  "status": "complete_and_independently_verified",
+  "created_at": "2026-11-30T10:27:09.389425+00:00",
+  "main_inference_responses": 1280,
+  "additional_exploratory_setting_responses": 160,
+  "distinct_implementations": 16,
+  "settings_total": 18,
+  "shared_questions": 80,
+  "sensitivity_api_errors": 0,
+  "sensitivity_unknown_completion": 0,
+  "main_records_unchanged": true,
+  "all_original_v2_and_sensitivity_frozen_sources_unchanged": true,
+  "independent_decimal_rescore_count": 160,
+  "decimal_mismatches": 0,
+  "independent_paired_interval_checks": 4,
+  "setting_summaries": [
+    {
+      "endpoint_id": "@cf/zai-org/glm-4.7-flash",
+      "scorable_questions": 80,
+      "strict_correct_count": 1,
+      "numeric_correct_count": 1,
+      "format_ok_count_returned": 1,
+      "truncated_count": 79,
+      "false_reward_count": 0
+    },
+    {
+      "endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "scorable_questions": 80,
+      "strict_correct_count": 16,
+      "numeric_correct_count": 68,
+      "format_ok_count_returned": 16,
+      "truncated_count": 0,
+      "false_reward_count": 0
+    },
+    {
+      "endpoint_id": "@cf/google/gemma-4-26b-a4b-it",
+      "scorable_questions": 80,
+      "strict_correct_count": 2,
+      "numeric_correct_count": 2,
+      "format_ok_count_returned": 2,
+      "truncated_count": 78,
+      "false_reward_count": 0
+    },
+    {
+      "endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "scorable_questions": 80,
+      "strict_correct_count": 69,
+      "numeric_correct_count": 80,
+      "format_ok_count_returned": 69,
+      "truncated_count": 0,
+      "false_reward_count": 0
+    }
+  ],
+  "paired_setting_contrasts": [
+    {
+      "base_endpoint_id": "@cf/zai-org/glm-4.7-flash",
+      "direction": "thinking_off_minus_default",
+      "identification_bounds_pp": [
+        18.75,
+        18.75
+      ],
+      "metric": "strict_correct",
+      "paired_difference_pp": 18.75,
+      "paired_exploratory_95ci_pp": [
+        10.0,
+        27.499999999999996
+      ],
+      "questions": 80,
+      "status": "complete_pair",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "zero_width_empirical_interval": false
+    },
+    {
+      "base_endpoint_id": "@cf/zai-org/glm-4.7-flash",
+      "direction": "thinking_off_minus_default",
+      "identification_bounds_pp": [
+        0.0,
+        0.0
+      ],
+      "metric": "false_reward",
+      "paired_difference_pp": 0.0,
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "questions": 80,
+      "status": "complete_pair",
+      "variant_endpoint_id": "@cf/zai-org/glm-4.7-flash::thinking_off",
+      "zero_width_empirical_interval": true
+    },
+    {
+      "base_endpoint_id": "@cf/google/gemma-4-26b-a4b-it",
+      "direction": "thinking_off_minus_default",
+      "identification_bounds_pp": [
+        83.75,
+        83.75
+      ],
+      "metric": "strict_correct",
+      "paired_difference_pp": 83.75,
+      "paired_exploratory_95ci_pp": [
+        76.25,
+        90.0
+      ],
+      "questions": 80,
+      "status": "complete_pair",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "zero_width_empirical_interval": false
+    },
+    {
+      "base_endpoint_id": "@cf/google/gemma-4-26b-a4b-it",
+      "direction": "thinking_off_minus_default",
+      "identification_bounds_pp": [
+        0.0,
+        0.0
+      ],
+      "metric": "false_reward",
+      "paired_difference_pp": 0.0,
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "questions": 80,
+      "status": "complete_pair",
+      "variant_endpoint_id": "@cf/google/gemma-4-26b-a4b-it::thinking_off",
+      "zero_width_empirical_interval": true
+    }
+  ],
+  "reported_sensitivity_question_neurons": 98.55192630929945,
+  "evidence": {
+    "reasoning_sensitivity/analysis/analysis.json": "0ee226b6de27feb627df6010fc894cbb0858b65beaa4f0fb6514c14eb3787b92",
+    "reasoning_sensitivity/variant_records.jsonl": "f594b44857b90ef30ebc2ce885012c62464cf308b600cf8b274a07e55b1d82b4",
+    "reasoning_sensitivity/independent_scoring_audit.json": "b11a67312870d791e43283741f259a42bdf37ad9ebc71e8197c9d51679b55cc8",
+    "reasoning_sensitivity/independent_decimal_audit.json": "f3ed6803284f11e1f6028fad3bd6f21f4365ebe7796d19204e0c07d0d0671d34",
+    "reasoning_sensitivity/integrity_audit.json": "0b6c7e5934a6020f0a4fd3216421fc2c5396dd2115f81f5eab1cfadbef282f36",
+    "reasoning_sensitivity/analysis/interval_reproduction_audit.json": "7ad42f7d6a107ba4149b4d9852d2b6dc30b255f77f4470679835f16c1d405c3c",
+    "reasoning_sensitivity/quota_after.json": "499e6272fa3aa7534059c3883cc5bcf4c9174e107baf21d38d756e34a1811762"
+  },
+  "limits": [
+    "Models were selected after main output-cap counts were observed. The comparison is exploratory and does not replace primary results.",
+    "Provider-default and thinking-off runs occurred at different times; differences describe full endpoint configurations under the fixed cap.",
+    "Zero false-credit differences have degenerate empirical intervals and do not establish population equivalence.",
+    "Question resampling does not estimate variation across model families, provider versions, repeated generations or training seeds."
+  ],
+  "additional_model_calls_from_readout": 0
+}

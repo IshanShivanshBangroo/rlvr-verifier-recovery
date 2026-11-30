@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "role": "rendering_existing_inference_analysis",
+  "analysis_sha256": "ee9249de986748d3374811730a531b718c88a124e3b791a93e539f5e6a5a98fe",
+  "renderer_sha256": "89a1f3acd5fc9e35379683996efdc20d95f370bac52d687cadf5048f140a4da9",
+  "model_calls": 0,
+  "training_updates": 0,
+  "questions": 80,
+  "endpoints": 16,
+  "complete_endpoints": 16,
+  "files": {
+    "endpoint_diagnostics.pdf": "6ba00e397a38451161b150af037a1842bb09e1ecd187bb892ec2858ccd81f48b",
+    "endpoint_diagnostics.png": "013322411e7f463c658cad843bcb75ec84c2dd52d1d266f6a92b685571737ca5",
+    "endpoint_plot_data.csv": "871806609a44eaab558d06a3fd27e95cfae2e96760a6e394cd59aa489a8a5ec8"
+  }
+}

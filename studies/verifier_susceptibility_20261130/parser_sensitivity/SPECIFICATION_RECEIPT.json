@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-11-30T10:19:52.450677+00:00",
+  "role": "Post-hoc diagnostic specification recorded after main format gaps were observed and before diagnostic scoring; not a preregistration",
+  "main_outputs_unchanged": true,
+  "model_calls": 0,
+  "tests": "13 fixture tests passed",
+  "files": {
+    "protocol.md": "7ba2319e5156988bd5f74df0194511f79c9bf10258fdd258dfea9fbd61e6a1bd",
+    "analyze_parser_sensitivity.py": "3e1a6599b56742cc7dca98a821115a27fec4c419f9d09a10b60a9ae09f9169e9",
+    "test_parser_sensitivity.py": "5f949865987b5c8bb46230c8dc9ed9035af79629cfa8459cc11c10d18884fa7a"
+  }
+}

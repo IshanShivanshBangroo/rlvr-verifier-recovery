@@ -1,0 +1,338 @@
+{
+  "queried_at": "2026-11-30T10:24:55.020Z",
+  "reported_account_neurons": 7830.092135752869,
+  "analytics_may_lag": true,
+  "sensitivity_reported_neurons": 98.55192630929945,
+  "response": {
+    "data": {
+      "viewer": {
+        "accounts": [
+          {
+            "aiInferenceAdaptiveGroups": [
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/google/gemma-3-12b-it"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/meta/llama-3-8b-instruct"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 88,
+                "dimensions": {
+                  "modelId": "@cf/qwen/qwen3.8-27b"
+                },
+                "sum": {
+                  "totalInputTokens": 7439,
+                  "totalNeurons": 3805.4135007858276,
+                  "totalOutputTokens": 12035
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/google/gemma-2b-it-lora"
+                },
+                "sum": {
+                  "totalInputTokens": 22,
+                  "totalNeurons": 37,
+                  "totalOutputTokens": 15
+                }
+              },
+              {
+                "count": 86,
+                "dimensions": {
+                  "modelId": "@cf/meta/llama-4-scout-17b-16e-instruct"
+                },
+                "sum": {
+                  "totalInputTokens": 3507,
+                  "totalNeurons": 121.85818696022034,
+                  "totalOutputTokens": 463
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/meta/llama-3.2-1b-instruct"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 87,
+                "dimensions": {
+                  "modelId": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+                },
+                "sum": {
+                  "totalInputTokens": 5724,
+                  "totalNeurons": 237.23034632205963,
+                  "totalOutputTokens": 413
+                }
+              },
+              {
+                "count": 87,
+                "dimensions": {
+                  "modelId": "@cf/ibm-granite/granite-4.0-h-micro"
+                },
+                "sum": {
+                  "totalInputTokens": 5289,
+                  "totalNeurons": 12.349231235682964,
+                  "totalOutputTokens": 413
+                }
+              },
+              {
+                "count": 87,
+                "dimensions": {
+                  "modelId": "@cf/qwen/qwen2.5-coder-32b-instruct"
+                },
+                "sum": {
+                  "totalInputTokens": 5718,
+                  "totalNeurons": 418.71636363628795,
+                  "totalOutputTokens": 832
+                }
+              },
+              {
+                "count": 87,
+                "dimensions": {
+                  "modelId": "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
+                },
+                "sum": {
+                  "totalInputTokens": 3929,
+                  "totalNeurons": 163.813636,
+                  "totalOutputTokens": 764
+                }
+              },
+              {
+                "count": 171,
+                "dimensions": {
+                  "modelId": "@cf/zai-org/glm-4.7-flash"
+                },
+                "sum": {
+                  "totalInputTokens": 6193,
+                  "totalNeurons": 838.4651,
+                  "totalOutputTokens": 22099
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/meta-llama/llama-2-7b-chat-hf-lora"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/utter-project/eurollm-9b-it"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 86,
+                "dimensions": {
+                  "modelId": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+                },
+                "sum": {
+                  "totalInputTokens": 3413,
+                  "totalNeurons": 150.24344164133072,
+                  "totalOutputTokens": 821
+                }
+              },
+              {
+                "count": 83,
+                "dimensions": {
+                  "modelId": "@cf/mistral/mistral-7b-instruct-v0.2-lora"
+                },
+                "sum": {
+                  "totalInputTokens": 3946,
+                  "totalNeurons": 7.910545278340578,
+                  "totalOutputTokens": 2769
+                }
+              },
+              {
+                "count": 168,
+                "dimensions": {
+                  "modelId": "@cf/google/gemma-4-26b-a4b-it"
+                },
+                "sum": {
+                  "totalInputTokens": 8584,
+                  "totalNeurons": 690.9090924859047,
+                  "totalOutputTokens": 22472
+                }
+              },
+              {
+                "count": 86,
+                "dimensions": {
+                  "modelId": "@cf/openai/gpt-oss-20b"
+                },
+                "sum": {
+                  "totalInputTokens": 8581,
+                  "totalNeurons": 441.181377,
+                  "totalOutputTokens": 10456
+                }
+              },
+              {
+                "count": 88,
+                "dimensions": {
+                  "modelId": "@cf/openai/gpt-oss-120b"
+                },
+                "sum": {
+                  "totalInputTokens": 8508,
+                  "totalNeurons": 815.4119277000427,
+                  "totalOutputTokens": 7989
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/qwen/qwq-32b"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/meta/llama-3.2-11b-vision-instruct"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 86,
+                "dimensions": {
+                  "modelId": "@cf/meta/llama-3.2-3b-instruct"
+                },
+                "sum": {
+                  "totalInputTokens": 5657,
+                  "totalNeurons": 39.23493358492851,
+                  "totalOutputTokens": 429
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/google/gemma-7b-it-lora"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/qwen/qwen3-30b-a3b-fp8"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 86,
+                "dimensions": {
+                  "modelId": "@cf/daily-co/phonellm-mini-alpha-2"
+                },
+                "sum": {
+                  "totalInputTokens": 4541,
+                  "totalNeurons": 43.48908966779709,
+                  "totalOutputTokens": 858
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/swiss-ai/apertus-v1.5-8b"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/nvidia/nemotron-3-120b-a12b"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 1,
+                "dimensions": {
+                  "modelId": "@cf/meta/llama-3.1-8b-instruct-fp8"
+                },
+                "sum": {
+                  "totalInputTokens": 0,
+                  "totalNeurons": 0,
+                  "totalOutputTokens": 0
+                }
+              },
+              {
+                "count": 91,
+                "dimensions": {
+                  "modelId": "@cf/mistral/mistral-7b-instruct-v0.1"
+                },
+                "sum": {
+                  "totalInputTokens": 4299,
+                  "totalNeurons": 6.865363454446197,
+                  "totalOutputTokens": 2374
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "errors": null
+  }
+}

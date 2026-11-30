@@ -1,0 +1,14 @@
+{
+  "role": "render_existing_inference_analysis",
+  "analysis_sha256": "ee9249de986748d3374811730a531b718c88a124e3b791a93e539f5e6a5a98fe",
+  "renderer_sha256": "847934f3cfea3753a4fe78925cef03fee572fd3d0b5bffee10339f36600f9201",
+  "model_calls": 0,
+  "training_updates": 0,
+  "questions": 80,
+  "endpoints": 16,
+  "files": {
+    "endpoint_label_mapping.csv": "122cdb04e88c0b7f5deb6355be02bcb3dd8fee7018a526eabe7430f1d3b2094c",
+    "endpoint_publication.pdf": "efbf042b074affe5d18a0b7f3d7729b64a95010bbcdf1fbaffe09779315eb065",
+    "endpoint_publication.png": "0953c6241dacb51a35ae22071b7b7d19ad7f2ab7b08a38824355b06ebf89c02a"
+  }
+}

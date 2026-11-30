@@ -1,0 +1,15 @@
+{
+  "hosted_records": 1200,
+  "local_main_records": 80,
+  "local_extra_records": 48,
+  "main_records": 1280,
+  "completed_question_ids": 80,
+  "sha256": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+  "all_frozen_hashes_match": true,
+  "saved_hosted_response_neurons": 7365.214182237245,
+  "transport_interruptions": [
+    "batch014attempt1",
+    "batch017attempt1"
+  ],
+  "extra_local_records_role": "retained outside the amended main comparison; not silently discarded"
+}

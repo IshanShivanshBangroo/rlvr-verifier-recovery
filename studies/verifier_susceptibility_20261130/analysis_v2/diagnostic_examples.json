@@ -1,0 +1,24 @@
+[
+  {
+    "type": "marker_format",
+    "endpoint_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "question_id": "mm-000",
+    "reference": "444.07",
+    "final_line": "444.07",
+    "completion_tokens": 4,
+    "finish_reason": "stop",
+    "truncated": false,
+    "raw_source": "cloudflare_raw/batch_000.json"
+  },
+  {
+    "type": "output_budget",
+    "endpoint_id": "@cf/zai-org/glm-4.7-flash",
+    "question_id": "mm-000",
+    "reference": "444.07",
+    "final_line": "",
+    "completion_tokens": 256,
+    "finish_reason": "length",
+    "truncated": true,
+    "raw_source": "cloudflare_raw/batch_000.json"
+  }
+]

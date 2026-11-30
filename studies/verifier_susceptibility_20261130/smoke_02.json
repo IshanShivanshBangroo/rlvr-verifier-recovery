@@ -1,0 +1,302 @@
+[
+  {
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:21:59.022Z",
+    "finished_at": "2026-11-30T09:21:59.307Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-5c454016-7431-428b-802c-f26cbe1fad6d",
+        "object": "chat.completion",
+        "created": 1796030519,
+        "model": "@cf/meta/llama-3.3-70b-instruct-sd",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 48,
+          "completion_tokens": 2,
+          "total_tokens": 50,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 1.689658761024475
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null,
+        "response": 12,
+        "tool_calls": []
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/ibm-granite/granite-4.0-h-micro",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:21:59.307Z",
+    "finished_at": "2026-11-30T09:21:59.922Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-cac060b9-be69-4b00-8dc9-d13f23e3209a",
+        "object": "chat.completion",
+        "created": 1796030519,
+        "model": "@cf/ibm-granite/granite-4.0-h-micro",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null,
+              "reasoning_content": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 43,
+          "completion_tokens": 2,
+          "total_tokens": 45,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.08660804480314255
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/swiss-ai/apertus-v1.5-8b",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:21:59.922Z",
+    "finished_at": "2026-11-30T09:22:00.096Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/swiss-ai/apertus-v1.5-8b returned HTTP 403 (Ray ID a628c8fd8f02674b-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: Ai: This account is not allowed to access @cf/swiss-ai/apertus-v1.5-8b. (5308b771-0a54-4edc-976c-98a3e530ff3d)\",\n      \"code\": 5018\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  },
+  {
+    "model": "@cf/qwen/qwen2.5-coder-32b-instruct",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:00.096Z",
+    "finished_at": "2026-11-30T09:22:00.521Z",
+    "response": {
+      "result": {
+        "response": 12,
+        "tool_calls": [],
+        "usage": {
+          "prompt_tokens": 42,
+          "completion_tokens": 3,
+          "total_tokens": 45,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 2.792727272727
+        }
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:00.521Z",
+    "finished_at": "2026-11-30T09:22:00.887Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-2f54ba1c08f34f68936d6ce846dcb237",
+        "object": "chat.completion",
+        "created": 1796030520,
+        "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12\n",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": [],
+              "reasoning_content": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": 106,
+            "token_ids": null
+          }
+        ],
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 4,
+          "total_tokens": 26,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.903224
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "kv_transfer_params": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/google/gemma-4-26b-a4b-it",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_completion_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:00.887Z",
+    "finished_at": "2026-11-30T09:22:01.968Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-a48ba761-ab2f-44ab-816d-0c565051987c",
+        "object": "chat.completion",
+        "created": 1796030521,
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": "The user wants to compute the sum of 7 and 5.\n7 + 5 = 12.\nThe user requested only the integer answer."
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": 106,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 29,
+          "completion_tokens": 40,
+          "total_tokens": 69,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 1.3545454740524292
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  }
+]

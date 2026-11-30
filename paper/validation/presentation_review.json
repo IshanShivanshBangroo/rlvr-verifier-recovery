@@ -1,0 +1,23 @@
+{
+  "slides": 12,
+  "speaker_note_parts": 12,
+  "native_editable_charts": 3,
+  "native_editable_tables": 9,
+  "all_slides_individually_reviewed": true,
+  "pdf_metadata_only_reexport_pixel_equal_all_pages": true,
+  "renderers": [
+    "Artifact Tool",
+    "LibreOffice Impress"
+  ],
+  "native_PowerPoint_open_test": false,
+  "files": {
+    "RLVR_Final_Presentation_2026-11-30.pptx": {
+      "bytes": 74752,
+      "sha256": "a65c750392743be1c44eacd3ce5a0e74ec29c4930c416f2b01dacb7be7089f93"
+    },
+    "RLVR_Final_Presentation_2026-11-30.pdf": {
+      "bytes": 301472,
+      "sha256": "4148989498b4b48e12f0561ec9e3c147b34b5fd03b60d23e795a113056716382"
+    }
+  }
+}

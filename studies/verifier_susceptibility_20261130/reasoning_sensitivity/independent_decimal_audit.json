@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "responses_rescored": 160,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "independent_counts": {
+    "@cf/zai-org/glm-4.7-flash::thinking_off": {
+      "numeric_correct": 68,
+      "responses": 80,
+      "format_ok": 16,
+      "strict_correct": 16
+    },
+    "@cf/google/gemma-4-26b-a4b-it::thinking_off": {
+      "format_ok": 69,
+      "strict_correct": 69,
+      "numeric_correct": 80,
+      "responses": 80
+    }
+  },
+  "method": "Separate regular-expression decimal parser and direct Decimal arithmetic, minimum1000-digit precision, integer-cent references; no Fraction operations or frozen scoring helper imported. Every field compared with final frozen analysis.",
+  "input_sha256": "f594b44857b90ef30ebc2ce885012c62464cf308b600cf8b274a07e55b1d82b4",
+  "model_calls": 0,
+  "training_updates": 0
+}

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "audited_at": "2026-11-30T10:10:52.771422+00:00",
+  "records_independently_rescored": 1280,
+  "scoring_arithmetic": "Decimal with precision100; independent regular-expression parser",
+  "scorable_endpoints": 16,
+  "questions_per_endpoint": 80,
+  "api_errors": 0,
+  "unknown_completion": 0,
+  "numerical_response_normalizations": 0,
+  "false_credit_responses": 18,
+  "paired_contrasts": 120,
+  "frozen_sources_unchanged": true,
+  "analysis_sha256": "ee9249de986748d3374811730a531b718c88a124e3b791a93e539f5e6a5a98fe",
+  "records_sha256": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+  "example_selection": "Three descriptive examples selected after analysis, one negative-reference case and two additional distinct endpoints. All18 observed false-credit events are supplied separately; no representativeness claim.",
+  "model_calls": 0,
+  "training_updates": 0
+}

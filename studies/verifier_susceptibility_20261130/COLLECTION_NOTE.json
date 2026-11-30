@@ -1,0 +1,5 @@
+{
+  "note": "The first host template binding replaced a placeholder occurrence in a comment, leaving the task variable undefined. The connector returned an error before the task loop. No batch output was created and no question request was entered. Host binding was corrected to the exact const declaration; frozen source, requests, questions and analysis were unchanged.",
+  "stage": "before first successful batch",
+  "initial_host_parse_error": "Unexpected token E in connector error response"
+}

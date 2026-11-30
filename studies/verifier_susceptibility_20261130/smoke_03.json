@@ -1,0 +1,331 @@
+[
+  {
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:27.716Z",
+    "finished_at": "2026-11-30T09:22:34.744Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-66175715-1c34-4651-92f7-6b14f7e1cdac",
+        "object": "chat.completion",
+        "created": 1796030554,
+        "model": "@cf/mistralai/mistral-small-3.1-24b-v2",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 16,
+          "completion_tokens": 3,
+          "total_tokens": 19,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.6614800095558167
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null,
+        "response": 12,
+        "tool_calls": []
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/meta/llama-3.2-11b-vision-instruct",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:34.744Z",
+    "finished_at": "2026-11-30T09:22:34.949Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/meta/llama-3.2-11b-vision-instruct returned HTTP 403 (Ray ID a628c9d72a185598-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: Model Agreement: Prior to using this model, you must submit the prompt 'agree'. By submitting ‘agree’, you  hereby agree to the llama-3.2-11b-vision-instruct Community License https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/LICENSE and Acceptable Use Policy https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md and you represent that you are not an individual domiciled in, or a company with a principal place of business in, the European Union. (c500b9d0-8b83-4365-b864-16d2c9e4a798)\",\n      \"code\": 5016\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  },
+  {
+    "model": "@cf/daily-co/phonellm-mini-alpha-2",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:34.949Z",
+    "finished_at": "2026-11-30T09:22:35.308Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-85dcab72-9a14-4b34-aec1-2454dda19195",
+        "object": "chat.completion",
+        "created": 1796030555,
+        "model": "@cf/daily-co/phonellm-mini-alpha-2",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 29,
+          "completion_tokens": 3,
+          "total_tokens": 32,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.22363635897636414
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/qwen/qwen3.8-27b",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_completion_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:35.308Z",
+    "finished_at": "2026-11-30T09:22:37.485Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-fc2bb822-6987-47c5-9d4c-2bef9002b0bb",
+        "object": "chat.completion",
+        "created": 1796030555,
+        "model": "@cf/qwen/qwen3.8-27b",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "\n\n12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": "We need answer user: \"Compute 7 + 5. Return only the integer answer.\" Final only integer 12. Ensure no extra.\n"
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 65,
+          "completion_tokens": 36,
+          "total_tokens": 101,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 13.131817817687988
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/openai/gpt-oss-20b",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:37.485Z",
+    "finished_at": "2026-11-30T09:22:39.641Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-cff458a3ffed4f5b85b3f1fa7eef43d6",
+        "object": "chat.completion",
+        "created": 1796030558,
+        "model": "@cf/openai/gpt-oss-20b",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "12",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": [],
+              "reasoning_content": "The user asks: \"Compute 7 + 5. Return only the integer answer.\" So answer is 12."
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null
+          }
+        ],
+        "service_tier": null,
+        "system_fingerprint": null,
+        "usage": {
+          "prompt_tokens": 82,
+          "completion_tokens": 35,
+          "total_tokens": 117,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 2.4454521000000002
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "kv_transfer_params": null
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:22:39.641Z",
+    "finished_at": "2026-11-30T09:22:41.214Z",
+    "response": {
+      "result": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "annotations": null,
+              "audio": null,
+              "content": "12",
+              "function_call": null,
+              "reasoning": null,
+              "refusal": null,
+              "role": "assistant"
+            },
+            "routed_experts": null,
+            "stop_reason": null,
+            "token_ids": null
+          }
+        ],
+        "created": 1796030560,
+        "ec_transfer_params": null,
+        "id": "chatcmpl-08d333db-b48e-4828-a4f7-5cda6d328fe1",
+        "kv_transfer_params": null,
+        "metrics": null,
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "object": "chat.completion",
+        "prompt_logprobs": null,
+        "prompt_text": null,
+        "prompt_token_ids": null,
+        "response": 12,
+        "service_tier": null,
+        "tool_calls": [],
+        "usage": {
+          "prompt_tokens": 23,
+          "completion_tokens": 2,
+          "total_tokens": 25,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.7190909385681152
+        }
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  }
+]

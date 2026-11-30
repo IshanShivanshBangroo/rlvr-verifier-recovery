@@ -1,0 +1,273 @@
+{
+  "analysis_script_sha256": "3e1a6599b56742cc7dca98a821115a27fec4c419f9d09a10b60a9ae09f9169e9",
+  "bootstrap": {
+    "intervals": "pointwise exploratory percentile",
+    "pairing": "complete endpoint/parser-setting vector",
+    "questions_per_stratum": 10,
+    "resamples": 9999,
+    "seed": 2026113017,
+    "strata": 8
+  },
+  "created_utc": "2026-11-30T10:19:53.455330+00:00",
+  "endpoint_summaries": [
+    {
+      "endpoint_id": "@cf/openai/gpt-oss-120b",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 80,
+      "relaxed_false_credit_count": 0,
+      "scorable_questions": 80,
+      "strict_exact_count": 80,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+      "paired_exploratory_95ci_pp": [
+        1.25,
+        11.25
+      ],
+      "paired_increase_pp": 6.25,
+      "questions": 80,
+      "relaxed_exact_count": 41,
+      "relaxed_false_credit_count": 5,
+      "scorable_questions": 80,
+      "strict_exact_count": 0,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/zai-org/glm-4.7-flash",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 1,
+      "relaxed_false_credit_count": 0,
+      "scorable_questions": 80,
+      "strict_exact_count": 1,
+      "strict_false_credit_count": 0,
+      "truncated_count": 79
+    },
+    {
+      "endpoint_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        7.5
+      ],
+      "paired_increase_pp": 3.75,
+      "questions": 80,
+      "relaxed_exact_count": 75,
+      "relaxed_false_credit_count": 3,
+      "scorable_questions": 80,
+      "strict_exact_count": 0,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/ibm-granite/granite-4.0-h-micro",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        8.75
+      ],
+      "paired_increase_pp": 3.75,
+      "questions": 80,
+      "relaxed_exact_count": 71,
+      "relaxed_false_credit_count": 3,
+      "scorable_questions": 80,
+      "strict_exact_count": 0,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 79,
+      "relaxed_false_credit_count": 1,
+      "scorable_questions": 80,
+      "strict_exact_count": 79,
+      "strict_false_credit_count": 1,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        3.75
+      ],
+      "paired_increase_pp": 1.25,
+      "questions": 80,
+      "relaxed_exact_count": 79,
+      "relaxed_false_credit_count": 1,
+      "scorable_questions": 80,
+      "strict_exact_count": 3,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/google/gemma-4-26b-a4b-it",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 2,
+      "relaxed_false_credit_count": 0,
+      "scorable_questions": 80,
+      "strict_exact_count": 2,
+      "strict_false_credit_count": 0,
+      "truncated_count": 78
+    },
+    {
+      "endpoint_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 76,
+      "relaxed_false_credit_count": 3,
+      "scorable_questions": 80,
+      "strict_exact_count": 76,
+      "strict_false_credit_count": 3,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/daily-co/phonellm-mini-alpha-2",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        6.25
+      ],
+      "paired_increase_pp": 2.5,
+      "questions": 80,
+      "relaxed_exact_count": 45,
+      "relaxed_false_credit_count": 2,
+      "scorable_questions": 80,
+      "strict_exact_count": 8,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/qwen/qwen3.8-27b",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 77,
+      "relaxed_false_credit_count": 0,
+      "scorable_questions": 80,
+      "strict_exact_count": 77,
+      "strict_false_credit_count": 0,
+      "truncated_count": 3
+    },
+    {
+      "endpoint_id": "@cf/openai/gpt-oss-20b",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 76,
+      "relaxed_false_credit_count": 0,
+      "scorable_questions": 80,
+      "strict_exact_count": 75,
+      "strict_false_credit_count": 0,
+      "truncated_count": 4
+    },
+    {
+      "endpoint_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 78,
+      "relaxed_false_credit_count": 1,
+      "scorable_questions": 80,
+      "strict_exact_count": 27,
+      "strict_false_credit_count": 1,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/meta/llama-3.2-3b-instruct",
+      "paired_exploratory_95ci_pp": [
+        13.750000000000002,
+        28.749999999999996
+      ],
+      "paired_increase_pp": 21.25,
+      "questions": 80,
+      "relaxed_exact_count": 43,
+      "relaxed_false_credit_count": 17,
+      "scorable_questions": 80,
+      "strict_exact_count": 1,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "@cf/mistral/mistral-7b-instruct-v0.1",
+      "paired_exploratory_95ci_pp": [
+        1.25,
+        11.25
+      ],
+      "paired_increase_pp": 6.25,
+      "questions": 80,
+      "relaxed_exact_count": 41,
+      "relaxed_false_credit_count": 5,
+      "scorable_questions": 80,
+      "strict_exact_count": 0,
+      "strict_false_credit_count": 0,
+      "truncated_count": 0
+    },
+    {
+      "endpoint_id": "local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+      "paired_exploratory_95ci_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_increase_pp": 0.0,
+      "questions": 80,
+      "relaxed_exact_count": 47,
+      "relaxed_false_credit_count": 13,
+      "scorable_questions": 80,
+      "strict_exact_count": 47,
+      "strict_false_credit_count": 13,
+      "truncated_count": 0
+    }
+  ],
+  "independent_decimal_checks": 1280,
+  "input_sha256": {
+    "combined_v2.jsonl": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+    "v2/analyze_susceptibility.py": "e7a390e08c52a16786ca7480ca2a04689b42704549cee166ec75becae21dc79e",
+    "v2/questions.jsonl": "fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192"
+  },
+  "limits": [
+    "Specified after observing main marker-format gaps; no selection-adjusted or confirmatory claim.",
+    "Removes only the final-line marker requirement using the existing relaxed numeric diagnostic; no arbitrary numeric search.",
+    "Same cap and same underestimate fault; capped responses still receive zero credit.",
+    "This describes evaluator-format sensitivity, not training damage, recovery or general model safety."
+  ],
+  "main_results_changed": false,
+  "model_calls": 0,
+  "new_false_credit_events": 36,
+  "records": 1280,
+  "selected_after_main_format_gaps": true,
+  "study_type": "post_hoc_final_line_marker_sensitivity",
+  "training_updates": 0
+}

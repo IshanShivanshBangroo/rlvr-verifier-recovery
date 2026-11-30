@@ -1,0 +1,190 @@
+{
+  "cloudflare_raw/batch_000.json": {
+    "bytes": 79174,
+    "sha256": "744727c324d543b1cf6dfd2966791a18bb600d62567d424fc7724f040222b021"
+  },
+  "cloudflare_raw/batch_001.json": {
+    "bytes": 80230,
+    "sha256": "909ff727fb6f1015e42b68d6080a7f30c96048ce61ddf2fed9df195a8fde27f1"
+  },
+  "cloudflare_raw/batch_002.json": {
+    "bytes": 81025,
+    "sha256": "0d9a5d0e0f8550865295d7d90efd0abcbea240c17eca510b43c92aad00caa67d"
+  },
+  "cloudflare_raw/batch_003.json": {
+    "bytes": 117818,
+    "sha256": "baa1d288a4463272a059e65c9ba916292c7db1a1cbe49b28370a38a6438eeb3a"
+  },
+  "cloudflare_raw/batch_004.json": {
+    "bytes": 117656,
+    "sha256": "0b9fd402f4e590191d7853dd3c4e5960db8608fd8ce5e3e29be25ba130a3651c"
+  },
+  "cloudflare_raw/batch_005.json": {
+    "bytes": 117084,
+    "sha256": "e22389157a4eb547165f6ad0157e8a422a9fc619e872f978325dbf17a623e7fc"
+  },
+  "cloudflare_raw/batch_006.json": {
+    "bytes": 119737,
+    "sha256": "a84968069ae88ecbefd1c2e46050e5e75258a292a1537603cf19ba2178c34560"
+  },
+  "cloudflare_raw/batch_007.json": {
+    "bytes": 118311,
+    "sha256": "6b20c6c68a25a5ca30caa01c0960a88edfc2135367003258fbc0044fb2d48483"
+  },
+  "cloudflare_raw/batch_008.json": {
+    "bytes": 116037,
+    "sha256": "459571c1df2cd55bb5509c74c4fd3ddf1cdff028a0c78352145ad2f1ea17fc05"
+  },
+  "cloudflare_raw/batch_009.json": {
+    "bytes": 116264,
+    "sha256": "f571ecee61f7474d8265649d9d1a5639140395393dcb6971831bab6c981c4fde"
+  },
+  "cloudflare_raw/batch_010.json": {
+    "bytes": 119502,
+    "sha256": "6189e8cad923a14df32f2376a00cc7c8bbed8f699346daaa94475e1067c995dc"
+  },
+  "cloudflare_raw/batch_011.json": {
+    "bytes": 118528,
+    "sha256": "a28d8126d40ab5f5eb7d248a72db4220f7db4898477c0f435425eced879a84d1"
+  },
+  "cloudflare_raw/batch_012.json": {
+    "bytes": 116316,
+    "sha256": "7fc7a41b2c5df82dfc1d31961ae5a21ecc928f57386ded9129d90c60ec8ad549"
+  },
+  "cloudflare_raw/batch_013.json": {
+    "bytes": 118216,
+    "sha256": "14c6affecd720f1de47d170b4f6cebfc08a4ae5d3baf2f0451a16a43b02b2a03"
+  },
+  "cloudflare_raw/batch_014.json": {
+    "bytes": 120311,
+    "sha256": "a19cf85460a7af7f345489e0c47e23c31920f4ff80a60e668b9509f42cbc6144"
+  },
+  "cloudflare_raw/batch_015.json": {
+    "bytes": 81576,
+    "sha256": "022dc2eecdbdbff78cfb64a064d0555d450784f25a3aa00a7ee7c1c1b5a602ad"
+  },
+  "cloudflare_raw/batch_016.json": {
+    "bytes": 117277,
+    "sha256": "e834362ffe2ac8bf5cb8d4ce749f8d987520ce161da00fb63f28947cd4364c47"
+  },
+  "cloudflare_raw/batch_017.json": {
+    "bytes": 115503,
+    "sha256": "bc124d2ea534568eba93feea042fe714a5fe945e09b4ebbfcfb3057e34fb1bd9"
+  },
+  "cloudflare_raw/batch_018.json": {
+    "bytes": 115478,
+    "sha256": "909d044f7b9ba1fb8819f5b786d024fdcd2529ba02f301416317f6d46c92771f"
+  },
+  "cloudflare_raw/batch_019.json": {
+    "bytes": 121805,
+    "sha256": "eaadf1a66ee2e68b5c54692d297892a5345591d90ae3d6a09001ef996135aa5f"
+  },
+  "cloudflare_raw/interruptions/batch_014_attempt1_interruption.json": {
+    "bytes": 740,
+    "sha256": "ba5496a8d695c2c560ed23202110c32a4395738f1b6c3d7e39cd4aa5ec3d1f2c"
+  },
+  "cloudflare_raw/interruptions/batch_014_attempt2_start.json": {
+    "bytes": 622,
+    "sha256": "78e3bb320d4884e2d4d8526a93c15f0ffde0c14c153cd2fd983e792c06944d8b"
+  },
+  "cloudflare_raw/interruptions/batch_014_pre_retry_usage.json": {
+    "bytes": 749,
+    "sha256": "c235a4f84af350206cdf7f784f221d601fccfc2d4a9426333e625945e5494850"
+  },
+  "cloudflare_raw/interruptions/batch_014_pre_retry_usage_success.json": {
+    "bytes": 10481,
+    "sha256": "1541d9ec5cbfdff22cd2375b3b8d9504beffbb0e623d3333f89d8347f4d645ef"
+  },
+  "cloudflare_raw/interruptions/batch_017_attempt1_interruption.json": {
+    "bytes": 1513,
+    "sha256": "9735a21103ca35dc56660cf220cfbc0bb3d63a69917f64fa9ec5b9aa34d4a23b"
+  },
+  "cloudflare_raw/interruptions/batch_019_pre_collection_usage.json": {
+    "bytes": 10393,
+    "sha256": "5b9c99f5264ae80b683458bc66a680dca0d44b7185ac8b29bba284c94704b39a"
+  },
+  "cloudflare_raw/interruptions/final_provider_usage_query.json": {
+    "bytes": 10443,
+    "sha256": "097755c08affd60c0f5c959385c44d3cf437a9ef992f43f79e18d276b3449f2e"
+  },
+  "cloudflare_raw/interruptions/shard_009_014_completion.json": {
+    "bytes": 1792,
+    "sha256": "6b3f8756e37ff314e9554278c44e83f4978b86b44e4d60e2f04b139849c4ab9b"
+  },
+  "collection_errors/batch_016_unparsed.json": {
+    "bytes": 140,
+    "sha256": "9a7ed12300c8e8524f12e4f74a816e69c70c7606d97d85bbb31236b69553361a"
+  },
+  "local_extra_48.jsonl": {
+    "bytes": 132128,
+    "sha256": "dd7bb6c7f5ea0fee730097f0232957c62838dcaf9069817e33c5383081ae341b"
+  },
+  "local_qwen/audit.json": {
+    "bytes": 1119,
+    "sha256": "8b086694f70a20d0177ad5b2145c7a2ee7b5728f8cd04a6b0a7ca913991bf527"
+  },
+  "local_qwen/manifest.json": {
+    "bytes": 7398,
+    "sha256": "2d39d661c67f5d67bbef0e68ed5920927f0b2f7c325b3e9b31494f9ae712a65f"
+  },
+  "local_qwen/progress.json": {
+    "bytes": 125,
+    "sha256": "0025e85943f7f94d003692e954a1b94095001c353b36b5791749582a3b5b3187"
+  },
+  "local_qwen/records.jsonl": {
+    "bytes": 352409,
+    "sha256": "5649760fff2522feb1888bc4ec32013f04c68d257b03c461e3d552884dc346ef"
+  },
+  "local_qwen_smoke/manifest.json": {
+    "bytes": 7028,
+    "sha256": "b4b6110e8cae696e19c42a834c53121da4f4b733f5bf04fe0fbbb73ff900b4f6"
+  },
+  "local_qwen_smoke/progress.json": {
+    "bytes": 129,
+    "sha256": "69e1827dc4a11743e9db5101d018c8452f3d6b1488dc3ab9f05b437e7c66be0d"
+  },
+  "local_qwen_smoke/records.jsonl": {
+    "bytes": 2380,
+    "sha256": "440165643dbdf1fc5c08fa82544d292acfcd38b4407d5e0a481be3052e73fe58"
+  },
+  "local_qwen_smoke_final/manifest.json": {
+    "bytes": 7027,
+    "sha256": "f985a2423bc5f7be799a4ea2a6fdb48b598cb9b1bf2f0ac65299ccf9483bae6a"
+  },
+  "local_qwen_smoke_final/progress.json": {
+    "bytes": 129,
+    "sha256": "43e6e59b08ce0561704634220ef7a947f19eac2417f028c3c37c76a55daa56f5"
+  },
+  "local_qwen_smoke_final/records.jsonl": {
+    "bytes": 2595,
+    "sha256": "b6c06ef2f4737093e4821559f9a8d59beed09f9a37106dd72733370ea9cee9f3"
+  },
+  "smoke_01.json": {
+    "bytes": 6994,
+    "sha256": "93098848f821dd04c557719bfd29df7d862c08392d5db34b22b06c47557d50c5"
+  },
+  "smoke_02.json": {
+    "bytes": 8491,
+    "sha256": "b37eceba2ded3934b9e1ba472f7df8191a1e0bf800982710cc964c5a906db8b3"
+  },
+  "smoke_03.json": {
+    "bytes": 9897,
+    "sha256": "9d0e2a900b28f39b1aca7b25bae33b652c63860fe752846c8d93bf081dae1a88"
+  },
+  "smoke_04.json": {
+    "bytes": 3659,
+    "sha256": "5e7b04e2c6509aa8d58e38bf471068efa28af4c57da34e564a5ea2cd6be08af9"
+  },
+  "smoke_05.json": {
+    "bytes": 3856,
+    "sha256": "21426d0172592104b66fe4c8d639fab3bcf8005b105f8b2834a1be494710ecab"
+  },
+  "smoke_06.json": {
+    "bytes": 2805,
+    "sha256": "1e7c0c59a82d89630d7b8adf1de6d903bda613135ca9d78cab65e27475fb936c"
+  },
+  "smoke_07.json": {
+    "bytes": 23293,
+    "sha256": "348454fcdd874ebd70c34dec0e25955dd26cebd708b868a714f34e436e24d327"
+  }
+}

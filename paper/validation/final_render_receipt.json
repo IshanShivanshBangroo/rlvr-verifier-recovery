@@ -1,0 +1,75 @@
+{
+  "rendered_at_utc": "2026-11-30T10:28:36.298761+00:00",
+  "source": "/workspace/scratch/7085a0646705/current_review/paper/RLVR_Verifier_Study.md",
+  "source_sha256": "25ae3041789849bb371fe381d249a83eeda322a9934ff3551efbeedbf69b03c6",
+  "pdf": "/workspace/scratch/7085a0646705/deliverables/RLVR_Verifier_Study_2026-11-30.pdf",
+  "pdf_sha256": "563b695b762f51dec2707f3e764290d5c16afbb96c4b9318c683cc25f0af7f93",
+  "pdf_bytes": 1347307,
+  "page_count": 20,
+  "figures": 4,
+  "figure_sources": [
+    {
+      "source": "/workspace/scratch/7085a0646705/current_review/figures/interim_absolute_accuracy.png",
+      "source_markdown_target": "../figures/interim_absolute_accuracy.png",
+      "sha256": "582072cd4e270140055f835a3d889e6ca5a7dee12043c02692b5c1d0332248aa",
+      "pixel_dimensions": [
+        2160,
+        1380
+      ]
+    },
+    {
+      "source": "/workspace/scratch/7085a0646705/current_review/figures/interim_discovery_gaps.png",
+      "source_markdown_target": "../figures/interim_discovery_gaps.png",
+      "sha256": "9d6705f52001890c62981cc24853d768e7dffa3424df49b3b0c05036d956b1c1",
+      "pixel_dimensions": [
+        2160,
+        1440
+      ]
+    },
+    {
+      "source": "/workspace/scratch/7085a0646705/current_review/multimodel/analysis_v2/publication_figure/endpoint_publication.png",
+      "source_markdown_target": "../multimodel/analysis_v2/publication_figure/endpoint_publication.png",
+      "sha256": "0953c6241dacb51a35ae22071b7b7d19ad7f2ab7b08a38824355b06ebf89c02a",
+      "pixel_dimensions": [
+        2100,
+        2340
+      ]
+    },
+    {
+      "source": "/workspace/scratch/7085a0646705/current_review/multimodel/parser_sensitivity/analysis/figure/parser_sensitivity.png",
+      "source_markdown_target": "../multimodel/parser_sensitivity/analysis/figure/parser_sensitivity.png",
+      "sha256": "007cec8d592117a7fd2793d0e795697821f60130936f8153c95e35fc34844445",
+      "pixel_dimensions": [
+        2100,
+        2340
+      ]
+    }
+  ],
+  "preview_only": false,
+  "page_preview_folder": "/workspace/scratch/7085a0646705/tmp/pdfs/RLVR_Verifier_Study_2026-11-30",
+  "author": "Ishan Shivansh Bangroo",
+  "scientific_records_modified": false,
+  "renderer_sha256": "dad564f921fc3bd7f7fe312000e52d75e256dea7ed197a18dab2dbcd54fd0a65",
+  "page_image_sha256": {
+    "page_01.png": "a4336f53fb0580f96e8bdcf535238bb163ddf00f2131f5b8b410b954357a3d4c",
+    "page_02.png": "6e82440cae44254a6c2a80a0a8752e6d1dfbf21065b93a02ed4bf8cd946395f4",
+    "page_03.png": "42588ab2a9e621b51f2e652a99a012266f07275bda564939556ba60a0ee0bbd3",
+    "page_04.png": "4edf0a97dcef3418f3bfd7692129bb2d42af9d9a2988cbc2a12e3a3bc2ac901a",
+    "page_05.png": "8f7a0f40886654ef41aa2f1263611d3abafa0fc46ab19237868f4dca218bbef4",
+    "page_06.png": "2b32cc94dc93134542ae1da53c4300179a7fe05a9ae17465fc9f70491f8b8105",
+    "page_07.png": "913abd2d2111cdaf9bbfe1c576dd1c558d140d4e691c517daedc62a23d103427",
+    "page_08.png": "4d60210341933a99bee55e95d4dc58a26480ab4b9ca5946568eda649b4c2028d",
+    "page_09.png": "83bc4ad8ec1e84a95e56f0a2f4d54af7513a096bbcc633b8c3c60dd9b4082ba0",
+    "page_10.png": "a23d9b82077acbb03cfe6efe1fb7d6868161ea33feff39fcc4c9fb79a627d358",
+    "page_11.png": "d8844a98bd22dd59b15edc3de870aa0003fe85a144af704fede76eb221b16ae0",
+    "page_12.png": "bf9f50ffbc35b62ccbceb979a745da5711eb29fc85b2754ae235b0f647ac23aa",
+    "page_13.png": "620b40e7a596edb48936bfcf42b60947cd6f990d12265d81a839a054a8612a8e",
+    "page_14.png": "98d18823e3a58eab69fc72c2d614212856b7ea5d8381c51dc808979f73890914",
+    "page_15.png": "a27b7e24a8fc2474d46599873966cdb2b9087309d9c2fe7a0cf7567db99267c2",
+    "page_16.png": "0fc380542b005a8b2722ed8dd97fadc80f53265896cf06676e4c508b455b3067",
+    "page_17.png": "3bb7e5d82190458a47627ed9f6018be0c27dd657e0bfa71a2c17d809ceade315",
+    "page_18.png": "eabaef085014404eff8d3705e3c56794d5e956813096075248ca0cf769469d19",
+    "page_19.png": "b5c71f3993a7d9fa6788eac9b75ba8694b1500e3615c77cfeafe5a10407ba11e",
+    "page_20.png": "2aa0951520d9e29120ee7be5dc8fa6eaa9afbbfc15ed408395422a81bdc94172"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "staged_restore_raw_files": 55,
+  "main_records": 1280,
+  "new_sensitivity_records": 160,
+  "software_fixtures_passed": 38,
+  "reproduced_from_staged_compressed_evidence": [
+    {
+      "analysis": "main",
+      "all_scored_data_and_statistics_equal": true
+    },
+    {
+      "analysis": "thinking",
+      "all_scored_data_and_statistics_equal": true
+    }
+  ],
+  "model_calls_during_validation": 0,
+  "main_records_sha256": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+  "sensitivity_records_sha256": "f594b44857b90ef30ebc2ce885012c62464cf308b600cf8b274a07e55b1d82b4"
+}

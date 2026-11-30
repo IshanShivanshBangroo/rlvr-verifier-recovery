@@ -1,0 +1,23 @@
+{
+  "original_source_sha256": "25ae3041789849bb371fe381d249a83eeda322a9934ff3551efbeedbf69b03c6",
+  "repository_source_sha256": "8ecc528d6311f6444d5c0a2b6b154ddb7848a48bb5ca940ed947f39bb0fd6914",
+  "only_edit": "Relative image references redirected to copies in paper/figures",
+  "figures": [
+    {
+      "name": "interim_absolute_accuracy.png",
+      "sha256": "582072cd4e270140055f835a3d889e6ca5a7dee12043c02692b5c1d0332248aa"
+    },
+    {
+      "name": "interim_discovery_gaps.png",
+      "sha256": "9d6705f52001890c62981cc24853d768e7dffa3424df49b3b0c05036d956b1c1"
+    },
+    {
+      "name": "endpoint_publication.png",
+      "sha256": "0953c6241dacb51a35ae22071b7b7d19ad7f2ab7b08a38824355b06ebf89c02a"
+    },
+    {
+      "name": "parser_sensitivity.png",
+      "sha256": "007cec8d592117a7fd2793d0e795697821f60130936f8153c95e35fc34844445"
+    }
+  ]
+}

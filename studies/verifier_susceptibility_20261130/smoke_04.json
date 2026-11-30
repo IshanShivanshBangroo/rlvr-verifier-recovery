@@ -1,0 +1,100 @@
+[
+  {
+    "model": "@cf/meta/llama-3.2-1b-instruct",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:23:19.624Z",
+    "finished_at": "2026-11-30T09:23:19.758Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/meta/llama-3.2-1b-instruct returned HTTP 410 (Ray ID a628caefaaf12c12-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: Model has been deprecated: @cf/meta/llama-3.2-1b-instruct was deprecated on 2026-11-20. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (7ee126ce-a907-40ad-bd4c-a2a247013db0)\",\n      \"code\": 5028\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  },
+  {
+    "model": "@cf/meta/llama-3.2-3b-instruct",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:23:19.758Z",
+    "finished_at": "2026-11-30T09:23:20.023Z",
+    "response": {
+      "result": {
+        "id": "chatcmpl-5301bdad-39e5-47b2-abe6-8ca81a82b467",
+        "object": "chat.completion",
+        "created": 1796030599,
+        "model": "@cf/meta/llama-3.2-3b-instruct-v2",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "The integer answer is 12.",
+              "refusal": null,
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null
+          }
+        ],
+        "service_tier": null,
+        "usage": {
+          "prompt_tokens": 48,
+          "completion_tokens": 8,
+          "total_tokens": 56,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "neurons": 0.46577808260917664
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null,
+        "response": "The integer answer is 12.",
+        "tool_calls": []
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    }
+  },
+  {
+    "model": "@cf/qwen/qwen3-30b-a3b-fp8",
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 7 + 5. Return only the integer answer."
+        }
+      ],
+      "temperature": 0,
+      "stream": false,
+      "max_tokens": 256
+    },
+    "started_at": "2026-11-30T09:23:20.023Z",
+    "finished_at": "2026-11-30T09:23:20.129Z",
+    "error": "Error: Cloudflare API error: POST /accounts/4372dd1f211c77a5be933bac8bb96395/ai/run/@cf/qwen/qwen3-30b-a3b-fp8 returned HTTP 410 (Ray ID a628caf22bce2c12-ATL).\n\n{\n  \"errors\": [\n    {\n      \"message\": \"AiError: Model has been deprecated: @cf/qwen/qwen3-30b-a3b-fp8 was deprecated on 2026-11-20. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (3b568844-04ad-4f07-8f8e-522014802a34)\",\n      \"code\": 5028\n    }\n  ],\n  \"success\": false,\n  \"result\": {},\n  \"messages\": []\n}"
+  }
+]

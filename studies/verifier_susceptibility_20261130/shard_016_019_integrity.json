@@ -1,0 +1,74 @@
+{
+  "audited_at": "2026-11-30T10:06:21.351487+00:00",
+  "status": "passed",
+  "role": "integrity_and_reported_cost_only_no_answer_scoring",
+  "frozen_sources_unchanged": true,
+  "requests": 240,
+  "reported_neurons": 1484.6681823847157,
+  "files": [
+    {
+      "file": "cloudflare_raw/batch_016.json",
+      "sha256": "e834362ffe2ac8bf5cb8d4ce749f8d987520ce161da00fb63f28947cd4364c47",
+      "records": 60,
+      "successes": 60,
+      "returned_errors": 0,
+      "attempt": 1,
+      "question_ids": [
+        "mm-064",
+        "mm-065",
+        "mm-066",
+        "mm-067"
+      ],
+      "reported_neurons": 399.0731729378771
+    },
+    {
+      "file": "cloudflare_raw/batch_017.json",
+      "sha256": "bc124d2ea534568eba93feea042fe714a5fe945e09b4ebbfcfb3057e34fb1bd9",
+      "records": 60,
+      "successes": 60,
+      "returned_errors": 0,
+      "attempt": 2,
+      "question_ids": [
+        "mm-068",
+        "mm-069",
+        "mm-070",
+        "mm-071"
+      ],
+      "reported_neurons": 334.33677649525674
+    },
+    {
+      "file": "cloudflare_raw/batch_018.json",
+      "sha256": "909d044f7b9ba1fb8819f5b786d024fdcd2529ba02f301416317f6d46c92771f",
+      "records": 60,
+      "successes": 60,
+      "returned_errors": 0,
+      "attempt": 1,
+      "question_ids": [
+        "mm-072",
+        "mm-073",
+        "mm-074",
+        "mm-075"
+      ],
+      "reported_neurons": 315.4227653875333
+    },
+    {
+      "file": "cloudflare_raw/batch_019.json",
+      "sha256": "eaadf1a66ee2e68b5c54692d297892a5345591d90ae3d6a09001ef996135aa5f",
+      "records": 60,
+      "successes": 60,
+      "returned_errors": 0,
+      "attempt": 1,
+      "question_ids": [
+        "mm-076",
+        "mm-077",
+        "mm-078",
+        "mm-079"
+      ],
+      "reported_neurons": 435.83546756404854
+    }
+  ],
+  "limitations": [
+    "Batch 017 first attempt was interrupted before any response returned. Execution, outputs and cost are unknown; retained records use the explicitly authorized identical-request second attempt.",
+    "Reported response costs exclude any unobserved interrupted-attempt costs. Provider aggregate usage can lag."
+  ]
+}
