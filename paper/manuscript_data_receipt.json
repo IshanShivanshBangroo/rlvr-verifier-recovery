@@ -1,5 +1,5 @@
 {
-  "manuscript_sha256": "25ae3041789849bb371fe381d249a83eeda322a9934ff3551efbeedbf69b03c6",
+  "manuscript_sha256": "bd785eeb6cab06102a553f49ed71fc6374af02dd37ac1540473b6e66803817eb",
   "analysis_sha256": "ee9249de986748d3374811730a531b718c88a124e3b791a93e539f5e6a5a98fe",
   "models": 16,
   "questions_per_model": 80,
@@ -27,5 +27,6 @@
   "original_recovery_endpoint_complete": false,
   "repository_currently_private": true,
   "figure_paths_exist": true,
-  "figure_count": 4
+  "figure_count": 4,
+  "methods_precision_review": "Three reporting clarifications applied; data, frozen analyses, plots and results unchanged. See validation/pdf_validation.json precision_edit_review."
 }

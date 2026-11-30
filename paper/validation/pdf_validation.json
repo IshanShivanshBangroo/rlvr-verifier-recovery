@@ -1,7 +1,7 @@
 {
-  "source_sha256": "25ae3041789849bb371fe381d249a83eeda322a9934ff3551efbeedbf69b03c6",
-  "pdf_sha256": "563b695b762f51dec2707f3e764290d5c16afbb96c4b9318c683cc25f0af7f93",
-  "pdf_bytes": 1347307,
+  "source_sha256": "bd785eeb6cab06102a553f49ed71fc6374af02dd37ac1540473b6e66803817eb",
+  "pdf_sha256": "ec2eec4aef252124badddcd10be49e53dcbad4d793e826ff055881ff9e6a25a2",
+  "pdf_bytes": 1347421,
   "page_count": 20,
   "main_font_points": 10.5,
   "author_metadata": "Ishan Shivansh Bangroo",
@@ -14,10 +14,32 @@
     "pages_1_through_10": "Passed direct page-image inspection by renderer agent.",
     "pages_11_through_20": "Passed independent page-image inspection by pdf_visual_qa agent.",
     "issue_corrected": "Added a dedicated width rule for Table 7 so its implementation and setting names remain readable.",
-    "post_correction_inspection": "Page-image hashes 1 through 14 remained unchanged. Updated pages 15 through 20 were inspected again.",
+    "post_correction_inspection": "After three methods wording corrections, page-image hashes for pages 1-4 and 7-20 remained unchanged. Updated pages 5 and 6 were inspected directly again; no clipping or overflow.",
     "remaining_layout_issues": [],
     "scientific_data_modified": false
   },
-  "figure_pages": [9, 10, 12, 14],
-  "notes": "The manuscript is a readable single-column academic paper, not a claimed conference-specific template. The recovery endpoint remains explicitly incomplete. Both post-hoc diagnostics retain their separate status."
+  "figure_pages": [
+    9,
+    10,
+    12,
+    14
+  ],
+  "notes": "The manuscript is a readable single-column academic paper, not a claimed conference-specific template. The recovery endpoint remains explicitly incomplete. Both post-hoc diagnostics retain their separate status.",
+  "precision_edit_review": {
+    "reviewed_at_utc": "2026-11-30T10:51:26.332010+00:00",
+    "changes": [
+      "Resource-based review replaces outcome-independent resource review.",
+      "Bootstrap retains eight operation-by-digit stratum weights, not a fixed five-positive/five-negative subtraction balance per resample.",
+      "No experimenter-supplied system message; local Qwen chat template inserts its default system text."
+    ],
+    "changed_pages": [
+      5,
+      6
+    ],
+    "other_18_page_images_unchanged": true,
+    "all_figure_hashes_unchanged": true,
+    "renderer_unchanged": true,
+    "out_of_page_text_blocks": 0,
+    "scientific_data_or_analysis_modified": false
+  }
 }

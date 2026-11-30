@@ -1,6 +1,6 @@
 {
-  "original_source_sha256": "25ae3041789849bb371fe381d249a83eeda322a9934ff3551efbeedbf69b03c6",
-  "repository_source_sha256": "8ecc528d6311f6444d5c0a2b6b154ddb7848a48bb5ca940ed947f39bb0fd6914",
+  "original_source_sha256": "bd785eeb6cab06102a553f49ed71fc6374af02dd37ac1540473b6e66803817eb",
+  "repository_source_sha256": "e69949ba86128a1f56dac0da443d4990602b11126f698f041b754f2060937c28",
   "only_edit": "Relative image references redirected to copies in paper/figures",
   "figures": [
     {
