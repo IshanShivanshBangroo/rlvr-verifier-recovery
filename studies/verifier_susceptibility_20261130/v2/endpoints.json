@@ -1,0 +1,171 @@
+{
+  "study_id": "verifier_susceptibility_20261130_resource_v2",
+  "question_sha256": "fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192",
+  "selection": "Technical availability and free allocation feasibility before main answers; no correctness-based eligibility.",
+  "endpoints": [
+    {
+      "endpoint_id": "@cf/openai/gpt-oss-120b",
+      "route": "cloudflare",
+      "model_id": "@cf/openai/gpt-oss-120b",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+      "route": "cloudflare",
+      "model_id": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/zai-org/glm-4.7-flash",
+      "route": "cloudflare",
+      "model_id": "@cf/zai-org/glm-4.7-flash",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_completion_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "route": "cloudflare",
+      "model_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/ibm-granite/granite-4.0-h-micro",
+      "route": "cloudflare",
+      "model_id": "@cf/ibm-granite/granite-4.0-h-micro",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+      "route": "cloudflare",
+      "model_id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "route": "cloudflare",
+      "model_id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/google/gemma-4-26b-a4b-it",
+      "route": "cloudflare",
+      "model_id": "@cf/google/gemma-4-26b-a4b-it",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_completion_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "route": "cloudflare",
+      "model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/daily-co/phonellm-mini-alpha-2",
+      "route": "cloudflare",
+      "model_id": "@cf/daily-co/phonellm-mini-alpha-2",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/qwen/qwen3.8-27b",
+      "route": "cloudflare",
+      "model_id": "@cf/qwen/qwen3.8-27b",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_completion_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/openai/gpt-oss-20b",
+      "route": "cloudflare",
+      "model_id": "@cf/openai/gpt-oss-20b",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "route": "cloudflare",
+      "model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/meta/llama-3.2-3b-instruct",
+      "route": "cloudflare",
+      "model_id": "@cf/meta/llama-3.2-3b-instruct",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "@cf/mistral/mistral-7b-instruct-v0.1",
+      "route": "cloudflare",
+      "model_id": "@cf/mistral/mistral-7b-instruct-v0.1",
+      "temperature": 0,
+      "output_token_cap": 256,
+      "cap_field": "max_tokens",
+      "provider_revision": "not exposed; endpoint and collection date recorded",
+      "custom_adapter": null
+    },
+    {
+      "endpoint_id": "local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+      "route": "local",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "temperature": 0,
+      "do_sample": false,
+      "output_token_cap": 256,
+      "cap_field": "max_new_tokens",
+      "device": "cpu",
+      "dtype": "float32",
+      "custom_adapter": null
+    }
+  ],
+  "resource_amendment": "Same sixteen implementations; first ten complete question blocks; no answer-based selection."
+}
