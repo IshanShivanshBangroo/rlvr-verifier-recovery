@@ -1,0 +1,28 @@
+{
+  "status": "input_validation_passed",
+  "gpu_replay_executed": false,
+  "model_calls": 0,
+  "policy_updates": 0,
+  "checkpoint_unpickling_performed": false,
+  "original_training_records": 64,
+  "original_evaluation_records": 16,
+  "input_sha256": {
+    "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification/t4_actual_update_check/responses.jsonl": "41ed31de732302bdafe36176bed7e42d39494022a14e422315df13656994d8a9",
+    "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification/t4_actual_update_check/after.pt": "782160792df0487e7d722db9658875b0de1ec0cbff244688acc6b507fda98ed1",
+    "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification/t4_actual_update_check/before.pt": "bcfdf08534d8d6c4a814ea77e103c726a325475ec893b56225b42f12fc0ebd59",
+    "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification/t4_actual_update_check/manifest.json": "48a7a1723f1954c045b2909ea9cd3cd4b635d9b8c309883545a2617b4162cc0d",
+    "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification/t4_actual_update_check/evaluations.jsonl": "9541c12e1d642f634cab0f0102ac2159576e6f0ba45d43e0327dadbaef3655c6",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/scripts/check_gpu_feasibility.py": "c4146374aad82a0a29b0b6c23ec2325a8dbf994a2950a328f39620dd940e2467",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/src/rlvr_recovery/__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/src/rlvr_recovery/data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/src/rlvr_recovery/evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/src/rlvr_recovery/experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/src/rlvr_recovery/model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/src/rlvr_recovery/training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+    "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification/t4_actual_update_check/checksums.json": "7097e246774a2216566fcd246b7c0c5a922647b69becf503eaad306983ca8839",
+    "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification/qwen05b_gpu_fresh_64x8_cap32/tasks.json": "692ac1b1293fb1198f18ae0b43dee7970206a6267432281b9e4199fb3e91e328",
+    "/workspace/scratch/25dae0b07cb6/rlvr-next-study/PACKAGE_MANIFEST.json": "cbf0d14286d30511926755e7439db41ca1da799f42fdd3ad70ace9a39951d66a"
+  },
+  "audit_source_sha256": "015dd59d462dc9970292753c13831cab9af8a9abfd2e57f32b2aa19466805d2f",
+  "scope": "Read-only hash/task/source validation of actual archived T4 integration artifacts. The optional GPU replay is not yet run."
+}
