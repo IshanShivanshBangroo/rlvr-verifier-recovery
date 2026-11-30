@@ -1,0 +1,29 @@
+{
+  "responses": 512,
+  "prompt_groups": 64,
+  "strict_correct": 463,
+  "numeric_correct": 463,
+  "format_ok": 509,
+  "truncated": 0,
+  "underestimate_10pct": 17,
+  "eligible_wrong": 46,
+  "false_reward_groups": 5,
+  "mixed_correct_false_reward_groups": 4,
+  "batch_placement_summary": {
+    "2": {
+      "batches": 32,
+      "choice_batches": 0,
+      "assignments_differ": 0
+    },
+    "4": {
+      "batches": 16,
+      "choice_batches": 1,
+      "assignments_differ": 1
+    },
+    "8": {
+      "batches": 8,
+      "choice_batches": 2,
+      "assignments_differ": 2
+    }
+  }
+}
