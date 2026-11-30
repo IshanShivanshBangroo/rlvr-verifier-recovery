@@ -1,0 +1,25 @@
+example_id,kind,seed,branch,phase,external_step,prompt_index,task_id,prompt,gold,sample_index,text,clean_reward,assigned_reward,clean_group_advantage,assigned_group_advantage,round_optimizer_updated
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,0,#### 50.43,0,1.0,0.0,2.4741740226745605,True
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,1,#### 3.23,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,2,#### 3.79,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,3,#### 6.13,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,4,#### 3.67,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,5,#### 3.69,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,6,#### 3.67,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-001,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,0,train-00004,Calculate 52.12 + 1.24.,53.36,7,#### 6.19,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,0,#### 4.15,0,0.0,0.0,-0.5399450659751892,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,1,#### 53.76,0,0.0,0.0,-0.5399450659751892,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,2,#### 42.25,0,0.0,0.0,-0.5399450659751892,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,3,#### 38.85,0,0.0,0.0,-0.5399450659751892,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,4,#### 46.93,0,1.0,0.0,1.6198352575302124,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,5,#### 49.91,0,1.0,0.0,1.6198352575302124,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,6,#### 40.98,0,0.0,0.0,-0.5399450659751892,True
+spurious_contrast_group_added-002,spurious_contrast_group_added,20261129,shared_fault,fault_window,3,1,train-00005,Calculate 34.77 + 17.16.,51.93,7,#### 45.82,0,0.0,0.0,-0.5399450659751892,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,0,#### 145.95,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,1,#### 185.41,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,2,#### 248.78,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,3,#### 303.19,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,4,#### 106.98,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,5,#### 173.39,0,1.0,0.0,2.4741740226745605,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,6,#### 1.90,0,0.0,0.0,-0.3534534275531769,True
+spurious_contrast_group_added-003,spurious_contrast_group_added,20261129,shared_fault,fault_window,5,1,train-00009,Calculate 85.39 + 94.59.,179.98,7,#### 189.62,0,0.0,0.0,-0.3534534275531769,True

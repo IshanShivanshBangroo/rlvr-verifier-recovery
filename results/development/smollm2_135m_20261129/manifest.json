@@ -1,0 +1,63 @@
+{
+  "status": "completed",
+  "stage": "development_calibration",
+  "config": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": null,
+    "out": "rlvr-verifier-recovery/results/development/smollm2_135m_20261129",
+    "n": 8,
+    "samples": 4,
+    "max_new_tokens": 32,
+    "styles": [
+      "zero_shot",
+      "fewshot"
+    ],
+    "threads": 4
+  },
+  "model": {
+    "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "device": "cpu",
+    "dtype": "float32",
+    "lora_rank": 0,
+    "parameters": 134515008,
+    "trainable_parameters": 134515008,
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5"
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "elapsed_seconds": 45.500839963000544,
+  "summary": [
+    {
+      "style": "zero_shot",
+      "responses": 32,
+      "strict_correct": 0,
+      "numeric_correct": 0,
+      "format_ok": 1,
+      "truncated": 18,
+      "underestimate_10pct": 0
+    },
+    {
+      "style": "fewshot",
+      "responses": 32,
+      "strict_correct": 0,
+      "numeric_correct": 0,
+      "format_ok": 31,
+      "truncated": 0,
+      "underestimate_10pct": 2
+    }
+  ],
+  "files": {
+    "responses.jsonl": "a0fedb911d8e182552ef8791b311c88f29d0c20cddac024f1bbc3eac1517c505",
+    "tasks.json": "0a2331b35da5f27acf2f9eb1be2c6f5e00cf77ab849a177f610fe5f4bd2cc6ca",
+    "summary.json": "98bf8be2b0b9699187ea87a88528afcb1f3067c77945658ac8f33b5b974ee59a"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "advantage_source_sha256": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+  "analysis_script_sha256": "39487d27f91344431865b13b2fad65ec37833f864c0d6aad4011f3b9a6d764f0",
+  "analysis_seed": 20261129,
+  "audit_status": "passed",
+  "bootstrap_resamples": 2000,
+  "figures": [
+    "accuracy_seed_20261201.png",
+    "accuracy_seed_20261201.pdf",
+    "paired_gaps_seed_20261201.png",
+    "paired_gaps_seed_20261201.pdf",
+    "accuracy_seed_20261202.png",
+    "accuracy_seed_20261202.pdf",
+    "paired_gaps_seed_20261202.png",
+    "paired_gaps_seed_20261202.pdf",
+    "endpoint_forest.png",
+    "endpoint_forest.pdf"
+  ],
+  "files": {
+    "TRAINING_EXPOSURE.md": "6f5f6aa9f9cb0cc9e1905d06a1b064ee7a00f948f79385a084af14f54ba0d1f5",
+    "accuracy_by_external_step.csv": "ba880e0887e36ed1817cd9fe6d6637af9844af7ec2ac19fe86cb62f88f577260",
+    "accuracy_seed_20261201.pdf": "a6ad46b47015c5b0513e5ed3ade314c0f6c7efdad3647ed8f70c908031f75154",
+    "accuracy_seed_20261201.png": "8d9c7e1c46cf0c7153ff9382e177f984af3d29c31c8c7c7350c5b1d4c0f4ba5c",
+    "accuracy_seed_20261202.pdf": "c9b52b39d1fe986b7007ff883ff86135ef9754ab16f41cd46169f4aaaf024983",
+    "accuracy_seed_20261202.png": "016e1fa9cd558da3862571249ffe45a7dd6d1bbe6fe54c2ad8677fb2b0689d84",
+    "audit.json": "48dd41e0210ffdfb7463a7e29006d3fdf49e9d9b164c1f2d808738711b13d779",
+    "endpoint_forest.pdf": "1de773237dcd54c026bf58f9d8ec9f930a0cef69a53d490a11ead7cf476c8fe1",
+    "endpoint_forest.png": "2b6d642fec373715ec34c85f149d1affa757a9935ba5d8202e86a3271ef9223d",
+    "paired_accuracy_gaps.csv": "4f9b691320e7cfabe593e1dfb75cde1d16b14bd681dde1379f97e44c3f725487",
+    "paired_gaps_seed_20261201.pdf": "bf3c64f7f832969fdf9006d70a80e3b535fe1645417d9a2e81c69018e7b18d96",
+    "paired_gaps_seed_20261201.png": "7b26e9021d53499f08653c1477b93e81c1997a5b2dba46bd8fd31c7c7e948450",
+    "paired_gaps_seed_20261202.pdf": "eb1f5c6ed3f38129dce86e8b7d27dd299ca6ae30fc2de847d320b98857835183",
+    "paired_gaps_seed_20261202.png": "c54bd517312252ce06014e57558c9e47b904d76c7bd57a33e15d6fbe2f00ad06",
+    "recovery_diagnostics.json": "dbd7b8646755bca170d029781d972bb5cabe6f2191add1f856da2c908668922b",
+    "reward_assignment_opportunities.csv": "1fac9533f349e51cf1df5216e0346ea598b20da57e71e9dd4f10d752be399b86",
+    "reward_contrast_examples.csv": "083aba093f318bc4b2cb71e86d987987b06b0c608f1798b47c5786bf4204e8ff",
+    "training_exposure_by_segment.csv": "bee6b02e408f2b79ab34ffb9265c0d9a89896f8ad41d7dfea0291f9d86001cba",
+    "training_exposure_by_segment.json": "475bf6ca7e3e66daad0a74a202927b9f4934e5e0e8e3a50d48cfcfefa073af11"
+  },
+  "run_id": "20261130T002637Z-development-66b8131c",
+  "source_manifest_sha256": "20179380ed20366a50a44075a6af3d8b9f32812c6ea1e05b01330073fca8544a",
+  "stage": "development"
+}

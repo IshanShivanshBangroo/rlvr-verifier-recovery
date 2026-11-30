@@ -1,0 +1,12 @@
+{
+  "candidate_tasks.json": "b7bb306f77a8f74a79224596d3971f2721a32276ac49acf3ccc9a2f2c8327bc6",
+  "after_update.pt": "9dc1c62ae69398064995869d0c96a7b42501a56a00883f645fa2ebd165fbf3d5",
+  "manifest.json": "53eca9ffe6c14d62c982c1cbab03cdd96f98ba84a167d689a792886b524652f6",
+  "responses.jsonl": "d5ab54e34df8f08f84997f02f653934a0975767a683c367c92bee32bbfd710fb",
+  "parameter_changes.json": "1c0c91fde71952a111175a0037971f6f9dcfa9b181ebf43fc797fb635466576c",
+  "sources/check_real_update.py": "f1d9d7ceced5462ee7c050018233ecf887c54ac5d64039577251f109412f0214",
+  "sources/model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+  "sources/evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+  "sources/training.py": "d6f51cad2219e5ebc48b2a255013b0a28597ef03277fedb550be6fd6de713444",
+  "sources/data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b"
+}

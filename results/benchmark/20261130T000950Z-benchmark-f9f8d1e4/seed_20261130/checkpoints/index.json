@@ -1,0 +1,62 @@
+[
+  {
+    "branch": "shared_clean",
+    "external_step": 2,
+    "model_format": "compact_lora",
+    "optimizer_step": 1,
+    "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/pre_fault.pt",
+    "phase": "pre_fault",
+    "sha256": "1f056904d86d65e87aedf0a7ec4afdf01459424f66e75d249359999f8b5a7b96",
+    "size_bytes": 6616878
+  },
+  {
+    "branch": "shared_fault",
+    "external_step": 10,
+    "model_format": "compact_lora",
+    "optimizer_step": 3,
+    "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/faulty.pt",
+    "phase": "discovery",
+    "sha256": "991419ea55eb31d22060197096343318975bb87c89ede921fe58cb18124cf017",
+    "size_bytes": 6616878
+  },
+  {
+    "branch": "continue",
+    "external_step": 20,
+    "model_format": "compact_lora",
+    "optimizer_step": 5,
+    "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000020.pt",
+    "phase": "post_discovery",
+    "sha256": "0779cc1db4570bb928216abdf7b081f3eb1fcdcded0d511175d612a941f10ad3",
+    "size_bytes": 6616878
+  },
+  {
+    "branch": "continue",
+    "external_step": 30,
+    "model_format": "compact_lora",
+    "optimizer_step": 9,
+    "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000030.pt",
+    "phase": "post_discovery",
+    "sha256": "a7cee738aa474805bb32b7600a9218e5de6c940c42ac8bdca12b38d1a6996191",
+    "size_bytes": 6616878
+  },
+  {
+    "branch": "continue",
+    "external_step": 40,
+    "model_format": "compact_lora",
+    "optimizer_step": 12,
+    "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000040.pt",
+    "phase": "post_discovery",
+    "sha256": "c86a5b6f72537a8c1139b03b2072f556c4d1608dfb378cb6a8599988325e4e17",
+    "size_bytes": 6616878
+  },
+  {
+    "branch": "continue",
+    "external_step": 50,
+    "model_format": "compact_lora",
+    "optimizer_step": 14,
+    "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/final.pt",
+    "phase": "final",
+    "sha256": "9460843a3265cb1bbb60b86c24bfe6b9ecdaa1118f2e4ecad0789f73e0c2ef37",
+    "size_bytes": 6616878
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-30T02:42:42.972643+00:00",
+  "command": "python -m pytest -q",
+  "exit_code": 0,
+  "passed": 179,
+  "reported_seconds": 23.79,
+  "source_sha256": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "test_sha256": {
+    "test_analysis_recovery.py": "068228ffc41c06ab4633beaa0b5c7f1a795e71d1a7bbc82db4d8c6e1c2a75ae2",
+    "test_endpoint_sensitivity.py": "01769885051c2891079dbb68b2684e60c3850df1ad8e09cd80293e8d55c90b00",
+    "test_evaluator.py": "607684e8a0075e8897ef1eadf12efab73de427c429bcc00c2141c254f387d6eb",
+    "test_experiment_schedule.py": "ef1f45bfb76575c6272f44278d96daad27cbac98e2b9aeb9d89df63067eb2985",
+    "test_independent_scoring.py": "9f76410c81a30242d3836877c4e9545a989e0839c53909cbcbc3e6eb37fb8896",
+    "test_prepare_research.py": "69ff2ceb82e90270b37113f808d310d5367de55a38ff4e2efba143de8cbeca82",
+    "test_provenance_audit.py": "20a3d3343ddd7bbaef4cc79858b66d6be245b35fbcc7f396a5277c48b6a4b64a",
+    "test_replay_equivalence.py": "a86d3ef34363c1bc03e5290f45919b445e2f61e79e9d6d04e4e63c3c57a86fd6",
+    "test_training.py": "973d15db4961c007e2966cf4b5b6f7625bcd18e3bc4b75c0fea5d61cda7991fb"
+  },
+  "analysis_script_sha256": "b80eb39d2177fbb5e427e1cc1dbd7e7d8e5a5f37c9d9fa209a13dce803e63d98",
+  "scope": "Full current software suite including seven supplementary statistical checks. Constructed fixtures are not model experiment results. The original 172-test validation record is preserved separately.",
+  "supplementary_followup": {
+    "reason": "Clarified the endpoint-family labels to preserve the target-versus-secondary-task hierarchy; statistical calculations unchanged.",
+    "command": "python -m pytest tests/test_endpoint_sensitivity.py -q",
+    "exit_code": 0,
+    "passed": 7,
+    "reported_seconds": 0.78,
+    "analysis_script_sha256": "2649a3e0f6465ea77c9074513c367269aff8f6a18d39dedae35fa1ab5ad87e15",
+    "end_to_end_analysis_exit_code": 0,
+    "endpoint_records_rescored": 640,
+    "paired_comparisons": 20
+  }
+}

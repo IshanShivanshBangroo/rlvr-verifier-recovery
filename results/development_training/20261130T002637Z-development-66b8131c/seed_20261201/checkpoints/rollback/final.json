@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "seed_20261201/checkpoints/rollback/final.pt",
+  "sha256": "b6e5402ae6b2032e4da6641783a33194d30deead3336ad6992531793acb6a5ab",
+  "size_bytes": 6616878
+}

@@ -1,0 +1,37 @@
+{
+  "branches": [
+    "clean",
+    "never_fixed",
+    "continue",
+    "rollback",
+    "random"
+  ],
+  "clean_steps": 2,
+  "data": {
+    "dev_n": 8,
+    "screen_n": 8,
+    "seed": 20261130,
+    "test_n": 8,
+    "train_n": 32
+  },
+  "device": "cpu",
+  "eval_every": 2,
+  "eval_limit": 4,
+  "fault_steps": 4,
+  "generation_batch_size": 4,
+  "group_size": 8,
+  "learning_rate": 0.0001,
+  "lora_rank": 8,
+  "max_new_tokens": 24,
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "prompt_style": "fewshot",
+  "prompts_per_step": 2,
+  "recovery_steps": 4,
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "screen_samples": 0,
+  "seeds": [
+    20261129
+  ],
+  "stage": "integration",
+  "update_microbatch_size": 1
+}

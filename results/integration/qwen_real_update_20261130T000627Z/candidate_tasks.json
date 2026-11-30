@@ -1,0 +1,24 @@
+[
+  {
+    "task_id": "dev-00007",
+    "task": "decimal_addition",
+    "prompt": "Calculate 47.57 + 23.41.",
+    "gold": "70.98",
+    "split": "dev",
+    "operands_cents": [
+      4757,
+      2341
+    ]
+  },
+  {
+    "task_id": "dev-00016",
+    "task": "decimal_addition",
+    "prompt": "Calculate 71.46 + 44.52.",
+    "gold": "115.98",
+    "split": "dev",
+    "operands_cents": [
+      7146,
+      4452
+    ]
+  }
+]

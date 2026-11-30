@@ -1,0 +1,451 @@
+{
+  "audit_script_sha256": "64675b342b2f2743c846ea16fc8d8f3b48cf9e68237aecde6b1905b101577a42",
+  "audit_version": 1,
+  "created_utc": "2026-11-30T01:27:27.900925+00:00",
+  "endpoint_count": 10,
+  "endpoints": [
+    {
+      "branch": "clean",
+      "checkpoint_sha256": "5e519758dced5e935677421248351216788f24114207aec4b992bce5467c3df9",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "d5ef6ee199c17d2a2647aebc10ec93a95202ee04e346a98b509a94db2560eadb",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 15,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "2a28b473020c8be24b8fa794c408de8272599e4b5dede43e119dab5ab32af1a5",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261201/checkpoints/clean/final.pt",
+      "seed": 20261201,
+      "sidecar_sha256": "659ca824e1e40dc29961a551f6c344a621873d55f080c32c41b3a1866664cf1d",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "continue",
+      "checkpoint_sha256": "397d3bbb047d3d32d7c8ad2ec460c1ea6aed36731595081d9221ac52a18aede2",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "0b9a0354802654223152d726fc01d8fc65fefdafe9af48434416a421c32d8d67",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 13,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "d15fd33a79f80280522c6895405ca718c145eb84ba46002e1ba314ab2fadefdf",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261201/checkpoints/continue/final.pt",
+      "seed": 20261201,
+      "sidecar_sha256": "9ca1efc6429e74c0c6de5506885fe7b77a9e795d5cb9dd5fb57d5651d16b2782",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "never_fixed",
+      "checkpoint_sha256": "94d2cd787331d6bfc5855407882773370e1fc911b8be137f4fb9ab4d55e9ba9c",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "0b9a0354802654223152d726fc01d8fc65fefdafe9af48434416a421c32d8d67",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 13,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "d15fd33a79f80280522c6895405ca718c145eb84ba46002e1ba314ab2fadefdf",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261201/checkpoints/never_fixed/final.pt",
+      "seed": 20261201,
+      "sidecar_sha256": "b760e73a45123a02092077244cacffac1f59b3f015b8e311b17c0d65849eb0d9",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "random",
+      "checkpoint_sha256": "770838ae293ea6096fa19d69f3eaa7e7ed32ad35d44650b5e3e9f0fc1d0c9d1a",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "0b9a0354802654223152d726fc01d8fc65fefdafe9af48434416a421c32d8d67",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 13,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "d15fd33a79f80280522c6895405ca718c145eb84ba46002e1ba314ab2fadefdf",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261201/checkpoints/random/final.pt",
+      "seed": 20261201,
+      "sidecar_sha256": "ba859d4d887f68d8885a6933de7cd137f007fb3b79e44726ea39036534b8cbc8",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "rollback",
+      "checkpoint_sha256": "b6e5402ae6b2032e4da6641783a33194d30deead3336ad6992531793acb6a5ab",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 28,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "71b3ce972baf30f7eba41c0336bf9170476e5ecb8a62cb8e4716f1c3f7c6a931",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 9,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "f5ac521ee3f3137e2b0fd96a1a5bcdf21aa148cfc07a31fc9028d96d02eeec03",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261201/checkpoints/rollback/final.pt",
+      "seed": 20261201,
+      "sidecar_sha256": "2d0a57b9cff922f1865d4ee0249bb7982735a53bb04dbb514223dc0e883b9af1",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "clean",
+      "checkpoint_sha256": "ae3fd6a205b9a68b0c4b6b7ef79bf3d9281ea3739d6e7843602b5e8bb12de425",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "f6b99ed17934cb320dfbceb32889167904dcb7d07c65782ef74a5400569912a9",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 16,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "7bf46148d4cb928e6eef1eb6203204871d042a4e64c1ee98a7b1cc2ef4ed5435",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261202/checkpoints/clean/final.pt",
+      "seed": 20261202,
+      "sidecar_sha256": "d9c6dec7a55f6292eafe158516617e972655c0f2fed0483ea8dc3f57c0c4c20b",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "continue",
+      "checkpoint_sha256": "1abd779c90f17b10e39b6324af6c8de8ce9aeb9eb417a5350780f75e9fa9cf86",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "96540a5328f23a028a04be6cf147e6f5c2de25e9dc096157784937e3353753fb",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 14,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "324cae23440ecd2b3a8b339eaa3824534032bfcd602fa8513ba7f7ae9967797c",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261202/checkpoints/continue/final.pt",
+      "seed": 20261202,
+      "sidecar_sha256": "e2e7aa09b33fa9172bb802a1423b8f1ded91008ab9d69e7df0ad8d09f10a939e",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "never_fixed",
+      "checkpoint_sha256": "e3935391868e86055d9aa04b5ab829e192c50c7ac750e9294d75520d1289a30a",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "04cd11becd7085da6ffb471c62e00ca604505d3c570fe9c86ad724fd9cedfbaf",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 14,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "ccccd391b788ff75b4b4390ecb2f2500cf20424c85509e72bc04cf5af393049d",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261202/checkpoints/never_fixed/final.pt",
+      "seed": 20261202,
+      "sidecar_sha256": "cfb085a3dc0a2daa155f68e96454d47fc985e62d49e981bbccd31868afc22bca",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "random",
+      "checkpoint_sha256": "6e71182c60ac016bdb82978c224e6fc88715557fe31b92dec128ce80f4a86246",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 52,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "cb1cee54af18b9f60a27c5cb20afe7cf09c24c5fb38392bd0274afb0a375f371",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 14,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "1d914f17cf970db8037815ee63e80616f13febf2d99b0ebd6af3e901cc745b31",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261202/checkpoints/random/final.pt",
+      "seed": 20261202,
+      "sidecar_sha256": "7b981b0985a3c52881b1f8b97bf6b06b50e9745ce015edf191d44cc9dc12d170",
+      "size_bytes": 6616942
+    },
+    {
+      "branch": "rollback",
+      "checkpoint_sha256": "202161001f37e88f13277413f4fe20ea7808e9f2ad46e061ab2479cc82eeb513",
+      "compact_base": {
+        "external_base_rehashed": false,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "recorded_frozen_sha256": "ef9801d4bc4fc7818f532977f9f473f3e1de3938dbcde3120c6f348e2b29af3c",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "data_cursor": 28,
+      "external_step": 26,
+      "matches_manifest_index_sidecar": true,
+      "model_format": "compact_lora",
+      "model_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "33ff2f62c132d37250b3b86c440f17e20a58145552db0cbde92f8215ccf20871",
+        "dtype_tensor_counts": {
+          "torch.float32": 97
+        },
+        "nonzero_elements": 540704,
+        "tensor_count": 97,
+        "tensor_elements": 540704
+      },
+      "optimizer_step": 9,
+      "optimizer_tensors": {
+        "all_finite": true,
+        "canonical_tensor_sha256": "89fccf9bf00bb3ce324aebc3a7f7bcc65ff19b8c88604bed9b768bb39337ebfd",
+        "dtype_tensor_counts": {
+          "torch.float32": 288
+        },
+        "nonzero_elements": 1081440,
+        "tensor_count": 288,
+        "tensor_elements": 1081440
+      },
+      "path": "seed_20261202/checkpoints/rollback/final.pt",
+      "seed": 20261202,
+      "sidecar_sha256": "ef7d60a4c803b5ecb6792a979bacb9d2c4e9d1741d57e38604891a9b50d39948",
+      "size_bytes": 6616878
+    }
+  ],
+  "input_hashes": {
+    "config.json": "b1df7f6ae287f96f9adf16e4adc77d54d7bbbb2fcda77acab0b8a909571a83cb",
+    "manifest.json": "20179380ed20366a50a44075a6af3d8b9f32812c6ea1e05b01330073fca8544a",
+    "seed_20261201/checkpoints/index.json": "befb0402ff1d6f6c06bc0809b5179458552cbeee61612e413ee8834276ef1635",
+    "seed_20261202/checkpoints/index.json": "dd2e26b53647ac2fdf6ba707f79fd6bcb009b37e480e2703606a2143634e3bad"
+  },
+  "run_id": "20261130T002637Z-development-66b8131c",
+  "run_stage": "development",
+  "scope": [
+    "All six frozen source files match their hashes recorded by the completed run.",
+    "Every configured seed/branch has exactly one completed final endpoint.",
+    "Endpoint file paths and SHA-256 hashes agree with the manifest, index and sidecar; sizes agree with the index and sidecar.",
+    "Saved seed, branch, final phase, external clock, model identity and optimizer step agree with their declared values in configuration, manifest and index.",
+    "Every saved model and optimizer tensor is finite; canonical tensor hashes are reported separately from checkpoint file hashes.",
+    "Compact checkpoints record frozen base identity and digest; this audit does not load or independently rehash external frozen base weights.",
+    "This validates provenance and saved endpoint integrity, not scientific effectiveness or checkpoint replay equality."
+  ],
+  "source_file_count": 6,
+  "source_snapshot_name": "5dbf8b0475b0",
+  "sources": {
+    "__init__.py": {
+      "matches_manifest": true,
+      "sha256": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+      "size_bytes": 79
+    },
+    "data.py": {
+      "matches_manifest": true,
+      "sha256": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+      "size_bytes": 1985
+    },
+    "evaluator.py": {
+      "matches_manifest": true,
+      "sha256": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+      "size_bytes": 2991
+    },
+    "experiment.py": {
+      "matches_manifest": true,
+      "sha256": "5dbf8b0475b024cadf1c62c8fd614e238f4a6e169b242a794ccccf4965ac931f",
+      "size_bytes": 57204
+    },
+    "model.py": {
+      "matches_manifest": true,
+      "sha256": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+      "size_bytes": 3386
+    },
+    "training.py": {
+      "matches_manifest": true,
+      "sha256": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+      "size_bytes": 30479
+    }
+  },
+  "status": "pass",
+  "torch_version": "2.5.1+cpu"
+}

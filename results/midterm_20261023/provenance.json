@@ -1,0 +1,11 @@
+{
+  "run_id": "20261023T204049Z-228c4da0",
+  "original_archive_name": "20261023T204049Z-228c4da0.zip",
+  "original_archive_sha256": "48cb69f5fae2dd843026fbeeef33b87727dc36d737cade087f4ae4154d5bdee8",
+  "original_archive_bytes": 410888,
+  "origin": "User-supplied completed Colab inference run, recovered unchanged from the saved archive.",
+  "preservation": "Original files and their checksum manifest are retained byte-for-byte. Audit outputs are separate files.",
+  "experiment_type": "fixed_weight_inference_and_offline_reward_analysis",
+  "policy_updates": 0,
+  "audit_script": "scripts/audit_midterm.py"
+}

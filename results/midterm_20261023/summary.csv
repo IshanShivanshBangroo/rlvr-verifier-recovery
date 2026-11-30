@@ -1,0 +1,5 @@
+model,dataset,prompts,completions,samples_per_prompt,correct_count,sample_accuracy,pass_at_samples,parse_failures,token_limit_hits,new_false_positives,faulty_positive_count,faulty_positive_rate,affected_prompt_groups,correct_mean_advantage_change,new_false_positive_mean_advantage,generated_tokens
+Qwen/Qwen2.5-0.5B-Instruct,decimal_addition,32,256,8,7,0.02734375,0.09375,84,0,48,55,0.21484375,16,-0.6959163980934043,1.015699064959428,4116
+Qwen/Qwen2.5-0.5B-Instruct,gsm8k_test,32,256,8,1,0.00390625,0.03125,206,5,0,1,0.00390625,0,0.0,,30501
+Qwen/Qwen2.5-1.5B-Instruct,decimal_addition,32,256,8,1,0.00390625,0.03125,253,0,2,3,0.01171875,2,0.0,2.474173932086831,11776
+Qwen/Qwen2.5-1.5B-Instruct,gsm8k_test,32,256,8,35,0.13671875,0.65625,203,3,0,35,0.13671875,0,0.0,,45825

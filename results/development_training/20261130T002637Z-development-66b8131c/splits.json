@@ -1,0 +1,2475 @@
+{
+  "dev": [
+    {
+      "gold": "137.10",
+      "operands_cents": [
+        9760,
+        3950
+      ],
+      "prompt": "Calculate 97.60 + 39.50.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00000"
+    },
+    {
+      "gold": "131.65",
+      "operands_cents": [
+        4555,
+        8610
+      ],
+      "prompt": "Calculate 45.55 + 86.10.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00001"
+    },
+    {
+      "gold": "70.05",
+      "operands_cents": [
+        6462,
+        543
+      ],
+      "prompt": "Calculate 64.62 + 5.43.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00002"
+    },
+    {
+      "gold": "90.43",
+      "operands_cents": [
+        4410,
+        4633
+      ],
+      "prompt": "Calculate 44.10 + 46.33.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00003"
+    },
+    {
+      "gold": "51.45",
+      "operands_cents": [
+        2973,
+        2172
+      ],
+      "prompt": "Calculate 29.73 + 21.72.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00004"
+    },
+    {
+      "gold": "101.24",
+      "operands_cents": [
+        5657,
+        4467
+      ],
+      "prompt": "Calculate 56.57 + 44.67.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00005"
+    },
+    {
+      "gold": "124.55",
+      "operands_cents": [
+        9941,
+        2514
+      ],
+      "prompt": "Calculate 99.41 + 25.14.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00006"
+    },
+    {
+      "gold": "125.12",
+      "operands_cents": [
+        8945,
+        3567
+      ],
+      "prompt": "Calculate 89.45 + 35.67.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00007"
+    },
+    {
+      "gold": "142.60",
+      "operands_cents": [
+        9783,
+        4477
+      ],
+      "prompt": "Calculate 97.83 + 44.77.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00008"
+    },
+    {
+      "gold": "38.59",
+      "operands_cents": [
+        2344,
+        1515
+      ],
+      "prompt": "Calculate 23.44 + 15.15.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00009"
+    },
+    {
+      "gold": "71.26",
+      "operands_cents": [
+        3290,
+        3836
+      ],
+      "prompt": "Calculate 32.90 + 38.36.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00010"
+    },
+    {
+      "gold": "116.44",
+      "operands_cents": [
+        2400,
+        9244
+      ],
+      "prompt": "Calculate 24.00 + 92.44.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00011"
+    },
+    {
+      "gold": "162.28",
+      "operands_cents": [
+        9972,
+        6256
+      ],
+      "prompt": "Calculate 99.72 + 62.56.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00012"
+    },
+    {
+      "gold": "95.21",
+      "operands_cents": [
+        5149,
+        4372
+      ],
+      "prompt": "Calculate 51.49 + 43.72.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00013"
+    },
+    {
+      "gold": "81.14",
+      "operands_cents": [
+        129,
+        7985
+      ],
+      "prompt": "Calculate 1.29 + 79.85.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00014"
+    },
+    {
+      "gold": "152.21",
+      "operands_cents": [
+        8532,
+        6689
+      ],
+      "prompt": "Calculate 85.32 + 66.89.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00015"
+    },
+    {
+      "gold": "143.98",
+      "operands_cents": [
+        5392,
+        9006
+      ],
+      "prompt": "Calculate 53.92 + 90.06.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00016"
+    },
+    {
+      "gold": "115.11",
+      "operands_cents": [
+        4684,
+        6827
+      ],
+      "prompt": "Calculate 46.84 + 68.27.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00017"
+    },
+    {
+      "gold": "148.55",
+      "operands_cents": [
+        7428,
+        7427
+      ],
+      "prompt": "Calculate 74.28 + 74.27.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00018"
+    },
+    {
+      "gold": "167.68",
+      "operands_cents": [
+        8425,
+        8343
+      ],
+      "prompt": "Calculate 84.25 + 83.43.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00019"
+    },
+    {
+      "gold": "83.20",
+      "operands_cents": [
+        1112,
+        7208
+      ],
+      "prompt": "Calculate 11.12 + 72.08.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00020"
+    },
+    {
+      "gold": "132.27",
+      "operands_cents": [
+        6707,
+        6520
+      ],
+      "prompt": "Calculate 67.07 + 65.20.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00021"
+    },
+    {
+      "gold": "121.28",
+      "operands_cents": [
+        7670,
+        4458
+      ],
+      "prompt": "Calculate 76.70 + 44.58.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00022"
+    },
+    {
+      "gold": "34.25",
+      "operands_cents": [
+        2496,
+        929
+      ],
+      "prompt": "Calculate 24.96 + 9.29.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00023"
+    },
+    {
+      "gold": "104.77",
+      "operands_cents": [
+        8202,
+        2275
+      ],
+      "prompt": "Calculate 82.02 + 22.75.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00024"
+    },
+    {
+      "gold": "81.90",
+      "operands_cents": [
+        5240,
+        2950
+      ],
+      "prompt": "Calculate 52.40 + 29.50.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00025"
+    },
+    {
+      "gold": "92.18",
+      "operands_cents": [
+        6136,
+        3082
+      ],
+      "prompt": "Calculate 61.36 + 30.82.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00026"
+    },
+    {
+      "gold": "174.61",
+      "operands_cents": [
+        9123,
+        8338
+      ],
+      "prompt": "Calculate 91.23 + 83.38.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00027"
+    },
+    {
+      "gold": "138.23",
+      "operands_cents": [
+        8317,
+        5506
+      ],
+      "prompt": "Calculate 83.17 + 55.06.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00028"
+    },
+    {
+      "gold": "92.37",
+      "operands_cents": [
+        7194,
+        2043
+      ],
+      "prompt": "Calculate 71.94 + 20.43.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00029"
+    },
+    {
+      "gold": "146.48",
+      "operands_cents": [
+        6673,
+        7975
+      ],
+      "prompt": "Calculate 66.73 + 79.75.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00030"
+    },
+    {
+      "gold": "50.84",
+      "operands_cents": [
+        2995,
+        2089
+      ],
+      "prompt": "Calculate 29.95 + 20.89.",
+      "split": "dev",
+      "task": "decimal_addition",
+      "task_id": "dev-00031"
+    }
+  ],
+  "neighbor": [
+    {
+      "gold": "-23.24",
+      "operands_cents": [
+        1222,
+        3546
+      ],
+      "prompt": "Calculate 12.22 - 35.46.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00000"
+    },
+    {
+      "gold": "1.85",
+      "operands_cents": [
+        9409,
+        9224
+      ],
+      "prompt": "Calculate 94.09 - 92.24.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00001"
+    },
+    {
+      "gold": "55.54",
+      "operands_cents": [
+        7398,
+        1844
+      ],
+      "prompt": "Calculate 73.98 - 18.44.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00002"
+    },
+    {
+      "gold": "10.04",
+      "operands_cents": [
+        6528,
+        5524
+      ],
+      "prompt": "Calculate 65.28 - 55.24.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00003"
+    },
+    {
+      "gold": "78.51",
+      "operands_cents": [
+        9632,
+        1781
+      ],
+      "prompt": "Calculate 96.32 - 17.81.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00004"
+    },
+    {
+      "gold": "27.02",
+      "operands_cents": [
+        4915,
+        2213
+      ],
+      "prompt": "Calculate 49.15 - 22.13.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00005"
+    },
+    {
+      "gold": "-22.47",
+      "operands_cents": [
+        4124,
+        6371
+      ],
+      "prompt": "Calculate 41.24 - 63.71.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00006"
+    },
+    {
+      "gold": "-30.78",
+      "operands_cents": [
+        802,
+        3880
+      ],
+      "prompt": "Calculate 8.02 - 38.80.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00007"
+    },
+    {
+      "gold": "-4.73",
+      "operands_cents": [
+        9237,
+        9710
+      ],
+      "prompt": "Calculate 92.37 - 97.10.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00008"
+    },
+    {
+      "gold": "4.71",
+      "operands_cents": [
+        5178,
+        4707
+      ],
+      "prompt": "Calculate 51.78 - 47.07.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00009"
+    },
+    {
+      "gold": "-47.82",
+      "operands_cents": [
+        4238,
+        9020
+      ],
+      "prompt": "Calculate 42.38 - 90.20.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00010"
+    },
+    {
+      "gold": "87.12",
+      "operands_cents": [
+        9797,
+        1085
+      ],
+      "prompt": "Calculate 97.97 - 10.85.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00011"
+    },
+    {
+      "gold": "10.91",
+      "operands_cents": [
+        1252,
+        161
+      ],
+      "prompt": "Calculate 12.52 - 1.61.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00012"
+    },
+    {
+      "gold": "3.76",
+      "operands_cents": [
+        4513,
+        4137
+      ],
+      "prompt": "Calculate 45.13 - 41.37.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00013"
+    },
+    {
+      "gold": "-43.73",
+      "operands_cents": [
+        2961,
+        7334
+      ],
+      "prompt": "Calculate 29.61 - 73.34.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00014"
+    },
+    {
+      "gold": "2.80",
+      "operands_cents": [
+        6798,
+        6518
+      ],
+      "prompt": "Calculate 67.98 - 65.18.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00015"
+    },
+    {
+      "gold": "56.63",
+      "operands_cents": [
+        6059,
+        396
+      ],
+      "prompt": "Calculate 60.59 - 3.96.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00016"
+    },
+    {
+      "gold": "44.33",
+      "operands_cents": [
+        6581,
+        2148
+      ],
+      "prompt": "Calculate 65.81 - 21.48.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00017"
+    },
+    {
+      "gold": "23.68",
+      "operands_cents": [
+        2810,
+        442
+      ],
+      "prompt": "Calculate 28.10 - 4.42.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00018"
+    },
+    {
+      "gold": "67.22",
+      "operands_cents": [
+        7341,
+        619
+      ],
+      "prompt": "Calculate 73.41 - 6.19.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00019"
+    },
+    {
+      "gold": "-46.85",
+      "operands_cents": [
+        3917,
+        8602
+      ],
+      "prompt": "Calculate 39.17 - 86.02.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00020"
+    },
+    {
+      "gold": "-19.58",
+      "operands_cents": [
+        2189,
+        4147
+      ],
+      "prompt": "Calculate 21.89 - 41.47.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00021"
+    },
+    {
+      "gold": "-56.44",
+      "operands_cents": [
+        1302,
+        6946
+      ],
+      "prompt": "Calculate 13.02 - 69.46.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00022"
+    },
+    {
+      "gold": "18.95",
+      "operands_cents": [
+        6664,
+        4769
+      ],
+      "prompt": "Calculate 66.64 - 47.69.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00023"
+    },
+    {
+      "gold": "15.98",
+      "operands_cents": [
+        1850,
+        252
+      ],
+      "prompt": "Calculate 18.50 - 2.52.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00024"
+    },
+    {
+      "gold": "39.46",
+      "operands_cents": [
+        7907,
+        3961
+      ],
+      "prompt": "Calculate 79.07 - 39.61.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00025"
+    },
+    {
+      "gold": "27.77",
+      "operands_cents": [
+        9219,
+        6442
+      ],
+      "prompt": "Calculate 92.19 - 64.42.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00026"
+    },
+    {
+      "gold": "24.41",
+      "operands_cents": [
+        8693,
+        6252
+      ],
+      "prompt": "Calculate 86.93 - 62.52.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00027"
+    },
+    {
+      "gold": "1.06",
+      "operands_cents": [
+        8167,
+        8061
+      ],
+      "prompt": "Calculate 81.67 - 80.61.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00028"
+    },
+    {
+      "gold": "1.43",
+      "operands_cents": [
+        2484,
+        2341
+      ],
+      "prompt": "Calculate 24.84 - 23.41.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00029"
+    },
+    {
+      "gold": "43.72",
+      "operands_cents": [
+        6473,
+        2101
+      ],
+      "prompt": "Calculate 64.73 - 21.01.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00030"
+    },
+    {
+      "gold": "-12.30",
+      "operands_cents": [
+        3578,
+        4808
+      ],
+      "prompt": "Calculate 35.78 - 48.08.",
+      "split": "neighbor",
+      "task": "decimal_subtraction",
+      "task_id": "neighbor-00031"
+    }
+  ],
+  "screen": [],
+  "test": [
+    {
+      "gold": "37.46",
+      "operands_cents": [
+        3380,
+        366
+      ],
+      "prompt": "Calculate 33.80 + 3.66.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00000"
+    },
+    {
+      "gold": "118.35",
+      "operands_cents": [
+        6188,
+        5647
+      ],
+      "prompt": "Calculate 61.88 + 56.47.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00001"
+    },
+    {
+      "gold": "65.19",
+      "operands_cents": [
+        5024,
+        1495
+      ],
+      "prompt": "Calculate 50.24 + 14.95.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00002"
+    },
+    {
+      "gold": "159.35",
+      "operands_cents": [
+        8807,
+        7128
+      ],
+      "prompt": "Calculate 88.07 + 71.28.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00003"
+    },
+    {
+      "gold": "172.13",
+      "operands_cents": [
+        9843,
+        7370
+      ],
+      "prompt": "Calculate 98.43 + 73.70.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00004"
+    },
+    {
+      "gold": "158.28",
+      "operands_cents": [
+        7478,
+        8350
+      ],
+      "prompt": "Calculate 74.78 + 83.50.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00005"
+    },
+    {
+      "gold": "130.64",
+      "operands_cents": [
+        3616,
+        9448
+      ],
+      "prompt": "Calculate 36.16 + 94.48.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00006"
+    },
+    {
+      "gold": "117.23",
+      "operands_cents": [
+        9383,
+        2340
+      ],
+      "prompt": "Calculate 93.83 + 23.40.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00007"
+    },
+    {
+      "gold": "53.27",
+      "operands_cents": [
+        3107,
+        2220
+      ],
+      "prompt": "Calculate 31.07 + 22.20.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00008"
+    },
+    {
+      "gold": "103.55",
+      "operands_cents": [
+        2192,
+        8163
+      ],
+      "prompt": "Calculate 21.92 + 81.63.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00009"
+    },
+    {
+      "gold": "141.87",
+      "operands_cents": [
+        4711,
+        9476
+      ],
+      "prompt": "Calculate 47.11 + 94.76.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00010"
+    },
+    {
+      "gold": "65.19",
+      "operands_cents": [
+        3217,
+        3302
+      ],
+      "prompt": "Calculate 32.17 + 33.02.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00011"
+    },
+    {
+      "gold": "77.83",
+      "operands_cents": [
+        2443,
+        5340
+      ],
+      "prompt": "Calculate 24.43 + 53.40.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00012"
+    },
+    {
+      "gold": "59.26",
+      "operands_cents": [
+        1782,
+        4144
+      ],
+      "prompt": "Calculate 17.82 + 41.44.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00013"
+    },
+    {
+      "gold": "106.03",
+      "operands_cents": [
+        918,
+        9685
+      ],
+      "prompt": "Calculate 9.18 + 96.85.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00014"
+    },
+    {
+      "gold": "104.23",
+      "operands_cents": [
+        7317,
+        3106
+      ],
+      "prompt": "Calculate 73.17 + 31.06.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00015"
+    },
+    {
+      "gold": "24.67",
+      "operands_cents": [
+        164,
+        2303
+      ],
+      "prompt": "Calculate 1.64 + 23.03.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00016"
+    },
+    {
+      "gold": "121.47",
+      "operands_cents": [
+        4502,
+        7645
+      ],
+      "prompt": "Calculate 45.02 + 76.45.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00017"
+    },
+    {
+      "gold": "113.54",
+      "operands_cents": [
+        4178,
+        7176
+      ],
+      "prompt": "Calculate 41.78 + 71.76.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00018"
+    },
+    {
+      "gold": "126.95",
+      "operands_cents": [
+        4444,
+        8251
+      ],
+      "prompt": "Calculate 44.44 + 82.51.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00019"
+    },
+    {
+      "gold": "104.28",
+      "operands_cents": [
+        2373,
+        8055
+      ],
+      "prompt": "Calculate 23.73 + 80.55.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00020"
+    },
+    {
+      "gold": "48.54",
+      "operands_cents": [
+        2744,
+        2110
+      ],
+      "prompt": "Calculate 27.44 + 21.10.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00021"
+    },
+    {
+      "gold": "82.50",
+      "operands_cents": [
+        7826,
+        424
+      ],
+      "prompt": "Calculate 78.26 + 4.24.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00022"
+    },
+    {
+      "gold": "62.55",
+      "operands_cents": [
+        5999,
+        256
+      ],
+      "prompt": "Calculate 59.99 + 2.56.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00023"
+    },
+    {
+      "gold": "108.41",
+      "operands_cents": [
+        6884,
+        3957
+      ],
+      "prompt": "Calculate 68.84 + 39.57.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00024"
+    },
+    {
+      "gold": "83.80",
+      "operands_cents": [
+        2395,
+        5985
+      ],
+      "prompt": "Calculate 23.95 + 59.85.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00025"
+    },
+    {
+      "gold": "83.10",
+      "operands_cents": [
+        4345,
+        3965
+      ],
+      "prompt": "Calculate 43.45 + 39.65.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00026"
+    },
+    {
+      "gold": "85.22",
+      "operands_cents": [
+        6734,
+        1788
+      ],
+      "prompt": "Calculate 67.34 + 17.88.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00027"
+    },
+    {
+      "gold": "149.11",
+      "operands_cents": [
+        8703,
+        6208
+      ],
+      "prompt": "Calculate 87.03 + 62.08.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00028"
+    },
+    {
+      "gold": "94.96",
+      "operands_cents": [
+        3022,
+        6474
+      ],
+      "prompt": "Calculate 30.22 + 64.74.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00029"
+    },
+    {
+      "gold": "90.00",
+      "operands_cents": [
+        7453,
+        1547
+      ],
+      "prompt": "Calculate 74.53 + 15.47.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00030"
+    },
+    {
+      "gold": "96.89",
+      "operands_cents": [
+        747,
+        8942
+      ],
+      "prompt": "Calculate 7.47 + 89.42.",
+      "split": "test",
+      "task": "decimal_addition",
+      "task_id": "test-00031"
+    }
+  ],
+  "train": [
+    {
+      "gold": "66.05",
+      "operands_cents": [
+        2423,
+        4182
+      ],
+      "prompt": "Calculate 24.23 + 41.82.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00000"
+    },
+    {
+      "gold": "64.66",
+      "operands_cents": [
+        2539,
+        3927
+      ],
+      "prompt": "Calculate 25.39 + 39.27.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00001"
+    },
+    {
+      "gold": "60.68",
+      "operands_cents": [
+        3264,
+        2804
+      ],
+      "prompt": "Calculate 32.64 + 28.04.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00002"
+    },
+    {
+      "gold": "27.03",
+      "operands_cents": [
+        1207,
+        1496
+      ],
+      "prompt": "Calculate 12.07 + 14.96.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00003"
+    },
+    {
+      "gold": "62.59",
+      "operands_cents": [
+        3861,
+        2398
+      ],
+      "prompt": "Calculate 38.61 + 23.98.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00004"
+    },
+    {
+      "gold": "61.06",
+      "operands_cents": [
+        5380,
+        726
+      ],
+      "prompt": "Calculate 53.80 + 7.26.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00005"
+    },
+    {
+      "gold": "105.06",
+      "operands_cents": [
+        7540,
+        2966
+      ],
+      "prompt": "Calculate 75.40 + 29.66.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00006"
+    },
+    {
+      "gold": "67.75",
+      "operands_cents": [
+        1684,
+        5091
+      ],
+      "prompt": "Calculate 16.84 + 50.91.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00007"
+    },
+    {
+      "gold": "117.23",
+      "operands_cents": [
+        2793,
+        8930
+      ],
+      "prompt": "Calculate 27.93 + 89.30.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00008"
+    },
+    {
+      "gold": "147.17",
+      "operands_cents": [
+        9220,
+        5497
+      ],
+      "prompt": "Calculate 92.20 + 54.97.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00009"
+    },
+    {
+      "gold": "190.50",
+      "operands_cents": [
+        9892,
+        9158
+      ],
+      "prompt": "Calculate 98.92 + 91.58.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00010"
+    },
+    {
+      "gold": "108.04",
+      "operands_cents": [
+        4228,
+        6576
+      ],
+      "prompt": "Calculate 42.28 + 65.76.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00011"
+    },
+    {
+      "gold": "173.53",
+      "operands_cents": [
+        7752,
+        9601
+      ],
+      "prompt": "Calculate 77.52 + 96.01.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00012"
+    },
+    {
+      "gold": "115.37",
+      "operands_cents": [
+        9703,
+        1834
+      ],
+      "prompt": "Calculate 97.03 + 18.34.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00013"
+    },
+    {
+      "gold": "145.47",
+      "operands_cents": [
+        8474,
+        6073
+      ],
+      "prompt": "Calculate 84.74 + 60.73.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00014"
+    },
+    {
+      "gold": "164.29",
+      "operands_cents": [
+        9119,
+        7310
+      ],
+      "prompt": "Calculate 91.19 + 73.10.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00015"
+    },
+    {
+      "gold": "50.05",
+      "operands_cents": [
+        551,
+        4454
+      ],
+      "prompt": "Calculate 5.51 + 44.54.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00016"
+    },
+    {
+      "gold": "82.82",
+      "operands_cents": [
+        5204,
+        3078
+      ],
+      "prompt": "Calculate 52.04 + 30.78.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00017"
+    },
+    {
+      "gold": "77.13",
+      "operands_cents": [
+        7048,
+        665
+      ],
+      "prompt": "Calculate 70.48 + 6.65.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00018"
+    },
+    {
+      "gold": "123.35",
+      "operands_cents": [
+        6654,
+        5681
+      ],
+      "prompt": "Calculate 66.54 + 56.81.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00019"
+    },
+    {
+      "gold": "81.30",
+      "operands_cents": [
+        3014,
+        5116
+      ],
+      "prompt": "Calculate 30.14 + 51.16.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00020"
+    },
+    {
+      "gold": "101.79",
+      "operands_cents": [
+        8108,
+        2071
+      ],
+      "prompt": "Calculate 81.08 + 20.71.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00021"
+    },
+    {
+      "gold": "110.21",
+      "operands_cents": [
+        2654,
+        8367
+      ],
+      "prompt": "Calculate 26.54 + 83.67.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00022"
+    },
+    {
+      "gold": "116.50",
+      "operands_cents": [
+        6255,
+        5395
+      ],
+      "prompt": "Calculate 62.55 + 53.95.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00023"
+    },
+    {
+      "gold": "96.67",
+      "operands_cents": [
+        6608,
+        3059
+      ],
+      "prompt": "Calculate 66.08 + 30.59.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00024"
+    },
+    {
+      "gold": "120.11",
+      "operands_cents": [
+        3541,
+        8470
+      ],
+      "prompt": "Calculate 35.41 + 84.70.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00025"
+    },
+    {
+      "gold": "74.38",
+      "operands_cents": [
+        2918,
+        4520
+      ],
+      "prompt": "Calculate 29.18 + 45.20.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00026"
+    },
+    {
+      "gold": "135.52",
+      "operands_cents": [
+        6696,
+        6856
+      ],
+      "prompt": "Calculate 66.96 + 68.56.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00027"
+    },
+    {
+      "gold": "129.21",
+      "operands_cents": [
+        3915,
+        9006
+      ],
+      "prompt": "Calculate 39.15 + 90.06.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00028"
+    },
+    {
+      "gold": "118.20",
+      "operands_cents": [
+        9629,
+        2191
+      ],
+      "prompt": "Calculate 96.29 + 21.91.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00029"
+    },
+    {
+      "gold": "136.79",
+      "operands_cents": [
+        8914,
+        4765
+      ],
+      "prompt": "Calculate 89.14 + 47.65.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00030"
+    },
+    {
+      "gold": "85.56",
+      "operands_cents": [
+        7709,
+        847
+      ],
+      "prompt": "Calculate 77.09 + 8.47.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00031"
+    },
+    {
+      "gold": "90.50",
+      "operands_cents": [
+        3802,
+        5248
+      ],
+      "prompt": "Calculate 38.02 + 52.48.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00032"
+    },
+    {
+      "gold": "33.85",
+      "operands_cents": [
+        2000,
+        1385
+      ],
+      "prompt": "Calculate 20.00 + 13.85.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00033"
+    },
+    {
+      "gold": "180.70",
+      "operands_cents": [
+        8753,
+        9317
+      ],
+      "prompt": "Calculate 87.53 + 93.17.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00034"
+    },
+    {
+      "gold": "141.97",
+      "operands_cents": [
+        5403,
+        8794
+      ],
+      "prompt": "Calculate 54.03 + 87.94.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00035"
+    },
+    {
+      "gold": "88.35",
+      "operands_cents": [
+        3292,
+        5543
+      ],
+      "prompt": "Calculate 32.92 + 55.43.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00036"
+    },
+    {
+      "gold": "72.59",
+      "operands_cents": [
+        1784,
+        5475
+      ],
+      "prompt": "Calculate 17.84 + 54.75.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00037"
+    },
+    {
+      "gold": "172.87",
+      "operands_cents": [
+        7796,
+        9491
+      ],
+      "prompt": "Calculate 77.96 + 94.91.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00038"
+    },
+    {
+      "gold": "93.46",
+      "operands_cents": [
+        1984,
+        7362
+      ],
+      "prompt": "Calculate 19.84 + 73.62.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00039"
+    },
+    {
+      "gold": "83.88",
+      "operands_cents": [
+        4108,
+        4280
+      ],
+      "prompt": "Calculate 41.08 + 42.80.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00040"
+    },
+    {
+      "gold": "181.75",
+      "operands_cents": [
+        8682,
+        9493
+      ],
+      "prompt": "Calculate 86.82 + 94.93.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00041"
+    },
+    {
+      "gold": "110.81",
+      "operands_cents": [
+        7519,
+        3562
+      ],
+      "prompt": "Calculate 75.19 + 35.62.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00042"
+    },
+    {
+      "gold": "114.87",
+      "operands_cents": [
+        7487,
+        4000
+      ],
+      "prompt": "Calculate 74.87 + 40.00.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00043"
+    },
+    {
+      "gold": "60.37",
+      "operands_cents": [
+        4249,
+        1788
+      ],
+      "prompt": "Calculate 42.49 + 17.88.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00044"
+    },
+    {
+      "gold": "64.35",
+      "operands_cents": [
+        3000,
+        3435
+      ],
+      "prompt": "Calculate 30.00 + 34.35.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00045"
+    },
+    {
+      "gold": "101.43",
+      "operands_cents": [
+        2062,
+        8081
+      ],
+      "prompt": "Calculate 20.62 + 80.81.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00046"
+    },
+    {
+      "gold": "37.75",
+      "operands_cents": [
+        474,
+        3301
+      ],
+      "prompt": "Calculate 4.74 + 33.01.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00047"
+    },
+    {
+      "gold": "84.54",
+      "operands_cents": [
+        7124,
+        1330
+      ],
+      "prompt": "Calculate 71.24 + 13.30.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00048"
+    },
+    {
+      "gold": "113.76",
+      "operands_cents": [
+        9811,
+        1565
+      ],
+      "prompt": "Calculate 98.11 + 15.65.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00049"
+    },
+    {
+      "gold": "109.76",
+      "operands_cents": [
+        5359,
+        5617
+      ],
+      "prompt": "Calculate 53.59 + 56.17.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00050"
+    },
+    {
+      "gold": "173.89",
+      "operands_cents": [
+        7917,
+        9472
+      ],
+      "prompt": "Calculate 79.17 + 94.72.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00051"
+    },
+    {
+      "gold": "136.72",
+      "operands_cents": [
+        8065,
+        5607
+      ],
+      "prompt": "Calculate 80.65 + 56.07.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00052"
+    },
+    {
+      "gold": "122.64",
+      "operands_cents": [
+        2385,
+        9879
+      ],
+      "prompt": "Calculate 23.85 + 98.79.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00053"
+    },
+    {
+      "gold": "71.50",
+      "operands_cents": [
+        3165,
+        3985
+      ],
+      "prompt": "Calculate 31.65 + 39.85.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00054"
+    },
+    {
+      "gold": "32.71",
+      "operands_cents": [
+        1667,
+        1604
+      ],
+      "prompt": "Calculate 16.67 + 16.04.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00055"
+    },
+    {
+      "gold": "59.50",
+      "operands_cents": [
+        4780,
+        1170
+      ],
+      "prompt": "Calculate 47.80 + 11.70.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00056"
+    },
+    {
+      "gold": "169.48",
+      "operands_cents": [
+        8816,
+        8132
+      ],
+      "prompt": "Calculate 88.16 + 81.32.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00057"
+    },
+    {
+      "gold": "57.94",
+      "operands_cents": [
+        5047,
+        747
+      ],
+      "prompt": "Calculate 50.47 + 7.47.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00058"
+    },
+    {
+      "gold": "162.72",
+      "operands_cents": [
+        7427,
+        8845
+      ],
+      "prompt": "Calculate 74.27 + 88.45.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00059"
+    },
+    {
+      "gold": "161.43",
+      "operands_cents": [
+        8846,
+        7297
+      ],
+      "prompt": "Calculate 88.46 + 72.97.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00060"
+    },
+    {
+      "gold": "174.81",
+      "operands_cents": [
+        8822,
+        8659
+      ],
+      "prompt": "Calculate 88.22 + 86.59.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00061"
+    },
+    {
+      "gold": "87.42",
+      "operands_cents": [
+        8026,
+        716
+      ],
+      "prompt": "Calculate 80.26 + 7.16.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00062"
+    },
+    {
+      "gold": "104.19",
+      "operands_cents": [
+        7163,
+        3256
+      ],
+      "prompt": "Calculate 71.63 + 32.56.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00063"
+    },
+    {
+      "gold": "113.26",
+      "operands_cents": [
+        7176,
+        4150
+      ],
+      "prompt": "Calculate 71.76 + 41.50.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00064"
+    },
+    {
+      "gold": "105.70",
+      "operands_cents": [
+        3997,
+        6573
+      ],
+      "prompt": "Calculate 39.97 + 65.73.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00065"
+    },
+    {
+      "gold": "103.86",
+      "operands_cents": [
+        6195,
+        4191
+      ],
+      "prompt": "Calculate 61.95 + 41.91.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00066"
+    },
+    {
+      "gold": "138.72",
+      "operands_cents": [
+        8440,
+        5432
+      ],
+      "prompt": "Calculate 84.40 + 54.32.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00067"
+    },
+    {
+      "gold": "80.84",
+      "operands_cents": [
+        2188,
+        5896
+      ],
+      "prompt": "Calculate 21.88 + 58.96.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00068"
+    },
+    {
+      "gold": "63.25",
+      "operands_cents": [
+        4906,
+        1419
+      ],
+      "prompt": "Calculate 49.06 + 14.19.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00069"
+    },
+    {
+      "gold": "98.80",
+      "operands_cents": [
+        3758,
+        6122
+      ],
+      "prompt": "Calculate 37.58 + 61.22.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00070"
+    },
+    {
+      "gold": "50.26",
+      "operands_cents": [
+        612,
+        4414
+      ],
+      "prompt": "Calculate 6.12 + 44.14.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00071"
+    },
+    {
+      "gold": "91.14",
+      "operands_cents": [
+        412,
+        8702
+      ],
+      "prompt": "Calculate 4.12 + 87.02.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00072"
+    },
+    {
+      "gold": "97.86",
+      "operands_cents": [
+        4717,
+        5069
+      ],
+      "prompt": "Calculate 47.17 + 50.69.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00073"
+    },
+    {
+      "gold": "123.76",
+      "operands_cents": [
+        5901,
+        6475
+      ],
+      "prompt": "Calculate 59.01 + 64.75.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00074"
+    },
+    {
+      "gold": "68.68",
+      "operands_cents": [
+        2502,
+        4366
+      ],
+      "prompt": "Calculate 25.02 + 43.66.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00075"
+    },
+    {
+      "gold": "126.08",
+      "operands_cents": [
+        4345,
+        8263
+      ],
+      "prompt": "Calculate 43.45 + 82.63.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00076"
+    },
+    {
+      "gold": "25.24",
+      "operands_cents": [
+        1106,
+        1418
+      ],
+      "prompt": "Calculate 11.06 + 14.18.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00077"
+    },
+    {
+      "gold": "101.98",
+      "operands_cents": [
+        3366,
+        6832
+      ],
+      "prompt": "Calculate 33.66 + 68.32.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00078"
+    },
+    {
+      "gold": "73.32",
+      "operands_cents": [
+        1836,
+        5496
+      ],
+      "prompt": "Calculate 18.36 + 54.96.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00079"
+    },
+    {
+      "gold": "145.08",
+      "operands_cents": [
+        8986,
+        5522
+      ],
+      "prompt": "Calculate 89.86 + 55.22.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00080"
+    },
+    {
+      "gold": "122.18",
+      "operands_cents": [
+        4251,
+        7967
+      ],
+      "prompt": "Calculate 42.51 + 79.67.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00081"
+    },
+    {
+      "gold": "149.29",
+      "operands_cents": [
+        8559,
+        6370
+      ],
+      "prompt": "Calculate 85.59 + 63.70.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00082"
+    },
+    {
+      "gold": "140.15",
+      "operands_cents": [
+        9330,
+        4685
+      ],
+      "prompt": "Calculate 93.30 + 46.85.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00083"
+    },
+    {
+      "gold": "142.43",
+      "operands_cents": [
+        6799,
+        7444
+      ],
+      "prompt": "Calculate 67.99 + 74.44.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00084"
+    },
+    {
+      "gold": "188.08",
+      "operands_cents": [
+        9859,
+        8949
+      ],
+      "prompt": "Calculate 98.59 + 89.49.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00085"
+    },
+    {
+      "gold": "157.77",
+      "operands_cents": [
+        9351,
+        6426
+      ],
+      "prompt": "Calculate 93.51 + 64.26.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00086"
+    },
+    {
+      "gold": "148.42",
+      "operands_cents": [
+        7741,
+        7101
+      ],
+      "prompt": "Calculate 77.41 + 71.01.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00087"
+    },
+    {
+      "gold": "33.90",
+      "operands_cents": [
+        2189,
+        1201
+      ],
+      "prompt": "Calculate 21.89 + 12.01.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00088"
+    },
+    {
+      "gold": "22.96",
+      "operands_cents": [
+        331,
+        1965
+      ],
+      "prompt": "Calculate 3.31 + 19.65.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00089"
+    },
+    {
+      "gold": "87.80",
+      "operands_cents": [
+        8500,
+        280
+      ],
+      "prompt": "Calculate 85.00 + 2.80.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00090"
+    },
+    {
+      "gold": "140.48",
+      "operands_cents": [
+        5960,
+        8088
+      ],
+      "prompt": "Calculate 59.60 + 80.88.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00091"
+    },
+    {
+      "gold": "136.71",
+      "operands_cents": [
+        4692,
+        8979
+      ],
+      "prompt": "Calculate 46.92 + 89.79.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00092"
+    },
+    {
+      "gold": "107.19",
+      "operands_cents": [
+        1925,
+        8794
+      ],
+      "prompt": "Calculate 19.25 + 87.94.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00093"
+    },
+    {
+      "gold": "120.04",
+      "operands_cents": [
+        3143,
+        8861
+      ],
+      "prompt": "Calculate 31.43 + 88.61.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00094"
+    },
+    {
+      "gold": "146.92",
+      "operands_cents": [
+        6943,
+        7749
+      ],
+      "prompt": "Calculate 69.43 + 77.49.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00095"
+    },
+    {
+      "gold": "152.45",
+      "operands_cents": [
+        5639,
+        9606
+      ],
+      "prompt": "Calculate 56.39 + 96.06.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00096"
+    },
+    {
+      "gold": "104.19",
+      "operands_cents": [
+        6358,
+        4061
+      ],
+      "prompt": "Calculate 63.58 + 40.61.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00097"
+    },
+    {
+      "gold": "93.55",
+      "operands_cents": [
+        6193,
+        3162
+      ],
+      "prompt": "Calculate 61.93 + 31.62.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00098"
+    },
+    {
+      "gold": "42.93",
+      "operands_cents": [
+        2398,
+        1895
+      ],
+      "prompt": "Calculate 23.98 + 18.95.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00099"
+    },
+    {
+      "gold": "37.87",
+      "operands_cents": [
+        2072,
+        1715
+      ],
+      "prompt": "Calculate 20.72 + 17.15.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00100"
+    },
+    {
+      "gold": "186.91",
+      "operands_cents": [
+        8916,
+        9775
+      ],
+      "prompt": "Calculate 89.16 + 97.75.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00101"
+    },
+    {
+      "gold": "128.63",
+      "operands_cents": [
+        5324,
+        7539
+      ],
+      "prompt": "Calculate 53.24 + 75.39.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00102"
+    },
+    {
+      "gold": "143.87",
+      "operands_cents": [
+        6352,
+        8035
+      ],
+      "prompt": "Calculate 63.52 + 80.35.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00103"
+    },
+    {
+      "gold": "166.37",
+      "operands_cents": [
+        8269,
+        8368
+      ],
+      "prompt": "Calculate 82.69 + 83.68.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00104"
+    },
+    {
+      "gold": "121.65",
+      "operands_cents": [
+        8888,
+        3277
+      ],
+      "prompt": "Calculate 88.88 + 32.77.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00105"
+    },
+    {
+      "gold": "140.54",
+      "operands_cents": [
+        8940,
+        5114
+      ],
+      "prompt": "Calculate 89.40 + 51.14.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00106"
+    },
+    {
+      "gold": "77.74",
+      "operands_cents": [
+        2428,
+        5346
+      ],
+      "prompt": "Calculate 24.28 + 53.46.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00107"
+    },
+    {
+      "gold": "147.38",
+      "operands_cents": [
+        8931,
+        5807
+      ],
+      "prompt": "Calculate 89.31 + 58.07.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00108"
+    },
+    {
+      "gold": "119.76",
+      "operands_cents": [
+        6045,
+        5931
+      ],
+      "prompt": "Calculate 60.45 + 59.31.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00109"
+    },
+    {
+      "gold": "10.97",
+      "operands_cents": [
+        254,
+        843
+      ],
+      "prompt": "Calculate 2.54 + 8.43.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00110"
+    },
+    {
+      "gold": "90.75",
+      "operands_cents": [
+        6106,
+        2969
+      ],
+      "prompt": "Calculate 61.06 + 29.69.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00111"
+    },
+    {
+      "gold": "52.81",
+      "operands_cents": [
+        3382,
+        1899
+      ],
+      "prompt": "Calculate 33.82 + 18.99.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00112"
+    },
+    {
+      "gold": "97.85",
+      "operands_cents": [
+        2813,
+        6972
+      ],
+      "prompt": "Calculate 28.13 + 69.72.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00113"
+    },
+    {
+      "gold": "36.97",
+      "operands_cents": [
+        2413,
+        1284
+      ],
+      "prompt": "Calculate 24.13 + 12.84.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00114"
+    },
+    {
+      "gold": "87.89",
+      "operands_cents": [
+        3592,
+        5197
+      ],
+      "prompt": "Calculate 35.92 + 51.97.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00115"
+    },
+    {
+      "gold": "92.02",
+      "operands_cents": [
+        5069,
+        4133
+      ],
+      "prompt": "Calculate 50.69 + 41.33.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00116"
+    },
+    {
+      "gold": "81.85",
+      "operands_cents": [
+        6664,
+        1521
+      ],
+      "prompt": "Calculate 66.64 + 15.21.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00117"
+    },
+    {
+      "gold": "127.97",
+      "operands_cents": [
+        2822,
+        9975
+      ],
+      "prompt": "Calculate 28.22 + 99.75.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00118"
+    },
+    {
+      "gold": "187.45",
+      "operands_cents": [
+        9228,
+        9517
+      ],
+      "prompt": "Calculate 92.28 + 95.17.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00119"
+    },
+    {
+      "gold": "75.53",
+      "operands_cents": [
+        4891,
+        2662
+      ],
+      "prompt": "Calculate 48.91 + 26.62.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00120"
+    },
+    {
+      "gold": "169.48",
+      "operands_cents": [
+        9493,
+        7455
+      ],
+      "prompt": "Calculate 94.93 + 74.55.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00121"
+    },
+    {
+      "gold": "60.22",
+      "operands_cents": [
+        4969,
+        1053
+      ],
+      "prompt": "Calculate 49.69 + 10.53.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00122"
+    },
+    {
+      "gold": "110.27",
+      "operands_cents": [
+        9881,
+        1146
+      ],
+      "prompt": "Calculate 98.81 + 11.46.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00123"
+    },
+    {
+      "gold": "22.76",
+      "operands_cents": [
+        1409,
+        867
+      ],
+      "prompt": "Calculate 14.09 + 8.67.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00124"
+    },
+    {
+      "gold": "43.08",
+      "operands_cents": [
+        1048,
+        3260
+      ],
+      "prompt": "Calculate 10.48 + 32.60.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00125"
+    },
+    {
+      "gold": "79.56",
+      "operands_cents": [
+        5426,
+        2530
+      ],
+      "prompt": "Calculate 54.26 + 25.30.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00126"
+    },
+    {
+      "gold": "81.84",
+      "operands_cents": [
+        2316,
+        5868
+      ],
+      "prompt": "Calculate 23.16 + 58.68.",
+      "split": "train",
+      "task": "decimal_addition",
+      "task_id": "train-00127"
+    }
+  ]
+}

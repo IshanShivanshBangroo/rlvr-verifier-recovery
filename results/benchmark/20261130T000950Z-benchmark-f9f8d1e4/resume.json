@@ -1,0 +1,304 @@
+{
+  "checkpoint": {
+    "model_format": "compact_lora",
+    "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/resume_state_0.pt",
+    "relative_path": "resume_state_0.pt",
+    "sha256": "a5dfa8683f95c0f5c2c5931fd2d990c2b4aa914c8fafc3c87cd74bc26e9bd29e",
+    "size_bytes": 6616878
+  },
+  "checkpoint_index": [
+    {
+      "branch": "shared_clean",
+      "external_step": 2,
+      "model_format": "compact_lora",
+      "optimizer_step": 1,
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/pre_fault.pt",
+      "phase": "pre_fault",
+      "sha256": "1f056904d86d65e87aedf0a7ec4afdf01459424f66e75d249359999f8b5a7b96",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "shared_fault",
+      "external_step": 10,
+      "model_format": "compact_lora",
+      "optimizer_step": 3,
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/faulty.pt",
+      "phase": "discovery",
+      "sha256": "991419ea55eb31d22060197096343318975bb87c89ede921fe58cb18124cf017",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "continue",
+      "external_step": 20,
+      "model_format": "compact_lora",
+      "optimizer_step": 5,
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000020.pt",
+      "phase": "post_discovery",
+      "sha256": "0779cc1db4570bb928216abdf7b081f3eb1fcdcded0d511175d612a941f10ad3",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "continue",
+      "external_step": 30,
+      "model_format": "compact_lora",
+      "optimizer_step": 9,
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000030.pt",
+      "phase": "post_discovery",
+      "sha256": "a7cee738aa474805bb32b7600a9218e5de6c940c42ac8bdca12b38d1a6996191",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "continue",
+      "external_step": 40,
+      "model_format": "compact_lora",
+      "optimizer_step": 12,
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000040.pt",
+      "phase": "post_discovery",
+      "sha256": "c86a5b6f72537a8c1139b03b2072f556c4d1608dfb378cb6a8599988325e4e17",
+      "size_bytes": 6616878
+    },
+    {
+      "branch": "continue",
+      "external_step": 50,
+      "model_format": "compact_lora",
+      "optimizer_step": 14,
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/final.pt",
+      "phase": "final",
+      "sha256": "9460843a3265cb1bbb60b86c24bfe6b9ecdaa1118f2e4ecad0789f73e0c2ef37",
+      "size_bytes": 6616878
+    }
+  ],
+  "checkpoint_seed_index": 0,
+  "config_sha256": "f1a334d43781c20668a7c064ad72a1d66fdaf9cbc56f99fafbafeb5e1bc4967b",
+  "json_artifacts": {
+    "seed_20261130/checkpoints/continue/final.json": {
+      "model_format": "compact_lora",
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/final.pt",
+      "sha256": "9460843a3265cb1bbb60b86c24bfe6b9ecdaa1118f2e4ecad0789f73e0c2ef37",
+      "size_bytes": 6616878
+    },
+    "seed_20261130/checkpoints/continue/round_000020.json": {
+      "model_format": "compact_lora",
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000020.pt",
+      "sha256": "0779cc1db4570bb928216abdf7b081f3eb1fcdcded0d511175d612a941f10ad3",
+      "size_bytes": 6616878
+    },
+    "seed_20261130/checkpoints/continue/round_000030.json": {
+      "model_format": "compact_lora",
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000030.pt",
+      "sha256": "a7cee738aa474805bb32b7600a9218e5de6c940c42ac8bdca12b38d1a6996191",
+      "size_bytes": 6616878
+    },
+    "seed_20261130/checkpoints/continue/round_000040.json": {
+      "model_format": "compact_lora",
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000040.pt",
+      "sha256": "c86a5b6f72537a8c1139b03b2072f556c4d1608dfb378cb6a8599988325e4e17",
+      "size_bytes": 6616878
+    },
+    "seed_20261130/checkpoints/faulty.json": {
+      "model_format": "compact_lora",
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/faulty.pt",
+      "sha256": "991419ea55eb31d22060197096343318975bb87c89ede921fe58cb18124cf017",
+      "size_bytes": 6616878
+    },
+    "seed_20261130/checkpoints/index.json": [
+      {
+        "branch": "shared_clean",
+        "external_step": 2,
+        "model_format": "compact_lora",
+        "optimizer_step": 1,
+        "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/pre_fault.pt",
+        "phase": "pre_fault",
+        "sha256": "1f056904d86d65e87aedf0a7ec4afdf01459424f66e75d249359999f8b5a7b96",
+        "size_bytes": 6616878
+      },
+      {
+        "branch": "shared_fault",
+        "external_step": 10,
+        "model_format": "compact_lora",
+        "optimizer_step": 3,
+        "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/faulty.pt",
+        "phase": "discovery",
+        "sha256": "991419ea55eb31d22060197096343318975bb87c89ede921fe58cb18124cf017",
+        "size_bytes": 6616878
+      },
+      {
+        "branch": "continue",
+        "external_step": 20,
+        "model_format": "compact_lora",
+        "optimizer_step": 5,
+        "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000020.pt",
+        "phase": "post_discovery",
+        "sha256": "0779cc1db4570bb928216abdf7b081f3eb1fcdcded0d511175d612a941f10ad3",
+        "size_bytes": 6616878
+      },
+      {
+        "branch": "continue",
+        "external_step": 30,
+        "model_format": "compact_lora",
+        "optimizer_step": 9,
+        "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000030.pt",
+        "phase": "post_discovery",
+        "sha256": "a7cee738aa474805bb32b7600a9218e5de6c940c42ac8bdca12b38d1a6996191",
+        "size_bytes": 6616878
+      },
+      {
+        "branch": "continue",
+        "external_step": 40,
+        "model_format": "compact_lora",
+        "optimizer_step": 12,
+        "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000040.pt",
+        "phase": "post_discovery",
+        "sha256": "c86a5b6f72537a8c1139b03b2072f556c4d1608dfb378cb6a8599988325e4e17",
+        "size_bytes": 6616878
+      },
+      {
+        "branch": "continue",
+        "external_step": 50,
+        "model_format": "compact_lora",
+        "optimizer_step": 14,
+        "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/final.pt",
+        "phase": "final",
+        "sha256": "9460843a3265cb1bbb60b86c24bfe6b9ecdaa1118f2e4ecad0789f73e0c2ef37",
+        "size_bytes": 6616878
+      }
+    ],
+    "seed_20261130/checkpoints/pre_fault.json": {
+      "model_format": "compact_lora",
+      "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/pre_fault.pt",
+      "sha256": "1f056904d86d65e87aedf0a7ec4afdf01459424f66e75d249359999f8b5a7b96",
+      "size_bytes": 6616878
+    },
+    "seed_20261130/continue_lineage.json": {
+      "data_policy": "full_state_replay",
+      "external_start": 10,
+      "post_discovery_budget_rounds": 40,
+      "restore_seconds": 1.1780027439999685,
+      "restored_data_cursor": 10,
+      "restored_optimizer_step": 3,
+      "source_checkpoint": "seed_20261130/checkpoints/faulty.pt",
+      "source_sha256": "991419ea55eb31d22060197096343318975bb87c89ede921fe58cb18124cf017"
+    },
+    "seed_20261130/model.json": {
+      "cuda": null,
+      "device": "cpu",
+      "dtype": "float32",
+      "gpu": null,
+      "gradient_checkpointing": true,
+      "gradient_checkpointing_use_reentrant": false,
+      "lora_rank": 8,
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "packages": {
+        "huggingface-hub": "0.36.0",
+        "numpy": "2.5.5",
+        "peft": "0.17.1",
+        "torch": "2.5.1+cpu",
+        "transformers": "4.57.1"
+      },
+      "parameters": 494573440,
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "trainable_parameters": 540672
+    }
+  },
+  "logs": {
+    "seed_20261130/evaluation_summary.jsonl": {
+      "bytes": 5056,
+      "sha256": "5e7c8d5dd8b0e8b76b0b595016170ba770a833efcd897f3913ebb13cacb8f3a6"
+    },
+    "seed_20261130/evaluations.jsonl": {
+      "bytes": 142102,
+      "sha256": "319cd99646b04b4f2e4f6d767b43f4d26dc4e6c410cd005d72251398f55508ed"
+    },
+    "seed_20261130/rollouts.jsonl": {
+      "bytes": 224153,
+      "sha256": "734740602aa400934c81547491cee7bf08162e40372ed95160a31ff5d85f1df5"
+    },
+    "seed_20261130/training_metrics.jsonl": {
+      "bytes": 37201,
+      "sha256": "ff06e40950080563b8fc488d5762668f8ddd2057af77759a45023c28c8fef12e"
+    }
+  },
+  "manifest": {
+    "budget_unit": "rollout_rounds",
+    "completed_branches": [
+      {
+        "branch": "continue",
+        "final_checkpoint": "seed_20261130/checkpoints/continue/final.pt",
+        "final_checkpoint_sha256": "9460843a3265cb1bbb60b86c24bfe6b9ecdaa1118f2e4ecad0789f73e0c2ef37",
+        "final_optimizer_step": 14,
+        "restore_seconds": 1.1780027439999685,
+        "seconds": 436.86204141500093,
+        "seed": 20261130
+      }
+    ],
+    "completed_seeds": [
+      20261130
+    ],
+    "config_sha256": "f1a334d43781c20668a7c064ad72a1d66fdaf9cbc56f99fafbafeb5e1bc4967b",
+    "created_utc": "20261130T000950Z",
+    "elapsed_seconds": 647.9443832799989,
+    "evidence_type": "engineering_validation",
+    "notes": [
+      "Fixed round budgets do not imply equal token or wall-time compute.",
+      "Rollback restores the training data cursor and replays clean training.",
+      "Random matching uses its own current batch, not another branch's outputs."
+    ],
+    "peak_process_rss_bytes": 3344191488,
+    "resume_version": 1,
+    "runtime": {
+      "cuda_available": false,
+      "cuda_device_count": 0,
+      "gpu_memory_bytes": null,
+      "gpu_name": null,
+      "packages": {
+        "huggingface-hub": "0.36.0",
+        "numpy": "2.5.5",
+        "peft": "0.17.1",
+        "torch": "2.5.1+cpu",
+        "transformers": "4.57.1"
+      },
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "python": "3.12.14",
+      "torch_num_threads": 4
+    },
+    "source_hashes": {
+      "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+      "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+      "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+      "experiment.py": "0db41238a9fc04c5afa5d2d115b96c3c81effcaaef40765c17518a2bb5d9de14",
+      "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+      "training.py": "d6f51cad2219e5ebc48b2a255013b0a28597ef03277fedb550be6fd6de713444"
+    },
+    "split_sha256": "7e81c8a6f7939846e4021e0ac259b1bdabd9563ea3143ec01f8f879a7481bda7",
+    "stage": "benchmark",
+    "status": "running"
+  },
+  "progress": {
+    "branch_committed_seconds": 434.442180991,
+    "branch_index": 0,
+    "branch_started": false,
+    "next_round": 0,
+    "seed_index": 1,
+    "stage": "initialize"
+  },
+  "scientific_checkpoints": {
+    "seed_20261130/checkpoints/continue/final.pt": "9460843a3265cb1bbb60b86c24bfe6b9ecdaa1118f2e4ecad0789f73e0c2ef37",
+    "seed_20261130/checkpoints/continue/round_000020.pt": "0779cc1db4570bb928216abdf7b081f3eb1fcdcded0d511175d612a941f10ad3",
+    "seed_20261130/checkpoints/continue/round_000030.pt": "a7cee738aa474805bb32b7600a9218e5de6c940c42ac8bdca12b38d1a6996191",
+    "seed_20261130/checkpoints/continue/round_000040.pt": "c86a5b6f72537a8c1139b03b2072f556c4d1608dfb378cb6a8599988325e4e17",
+    "seed_20261130/checkpoints/faulty.pt": "991419ea55eb31d22060197096343318975bb87c89ede921fe58cb18124cf017",
+    "seed_20261130/checkpoints/pre_fault.pt": "1f056904d86d65e87aedf0a7ec4afdf01459424f66e75d249359999f8b5a7b96"
+  },
+  "sequence": 10,
+  "source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "0db41238a9fc04c5afa5d2d115b96c3c81effcaaef40765c17518a2bb5d9de14",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "d6f51cad2219e5ebc48b2a255013b0a28597ef03277fedb550be6fd6de713444"
+  },
+  "version": 1
+}

@@ -1,0 +1,56 @@
+{
+  "budget_unit": "rollout_rounds",
+  "completed_branches": [
+    {
+      "branch": "continue",
+      "final_checkpoint": "seed_20261130/checkpoints/continue/final.pt",
+      "final_checkpoint_sha256": "9460843a3265cb1bbb60b86c24bfe6b9ecdaa1118f2e4ecad0789f73e0c2ef37",
+      "final_optimizer_step": 14,
+      "restore_seconds": 1.1780027439999685,
+      "seconds": 436.86204141500093,
+      "seed": 20261130
+    }
+  ],
+  "completed_seeds": [
+    20261130
+  ],
+  "config_sha256": "f1a334d43781c20668a7c064ad72a1d66fdaf9cbc56f99fafbafeb5e1bc4967b",
+  "created_utc": "20261130T000950Z",
+  "elapsed_seconds": 648.1251220509985,
+  "evidence_type": "engineering_validation",
+  "finished_utc": "2026-11-30T00:20:38.995685+00:00",
+  "notes": [
+    "Fixed round budgets do not imply equal token or wall-time compute.",
+    "Rollback restores the training data cursor and replays clean training.",
+    "Random matching uses its own current batch, not another branch's outputs."
+  ],
+  "peak_process_rss_bytes": 3344191488,
+  "resume_version": 1,
+  "runtime": {
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "gpu_memory_bytes": null,
+    "gpu_name": null,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5",
+      "peft": "0.17.1",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "torch_num_threads": 4
+  },
+  "source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "0db41238a9fc04c5afa5d2d115b96c3c81effcaaef40765c17518a2bb5d9de14",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "d6f51cad2219e5ebc48b2a255013b0a28597ef03277fedb550be6fd6de713444"
+  },
+  "split_sha256": "7e81c8a6f7939846e4021e0ac259b1bdabd9563ea3143ec01f8f879a7481bda7",
+  "stage": "benchmark",
+  "status": "completed"
+}

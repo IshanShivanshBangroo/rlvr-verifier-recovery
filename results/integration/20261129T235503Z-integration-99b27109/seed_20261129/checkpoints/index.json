@@ -1,0 +1,162 @@
+[
+  {
+    "branch": "shared_clean",
+    "external_step": 2,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/pre_fault.pt",
+    "phase": "pre_fault",
+    "sha256": "e4fadceb2e647f1e8eb69eb4b2f1fa5e94e9a33aefd6f666f9a2e1c2ac870b89",
+    "size_bytes": 1902398
+  },
+  {
+    "branch": "shared_fault",
+    "external_step": 6,
+    "model_format": "compact_lora",
+    "optimizer_step": 3,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/faulty.pt",
+    "phase": "discovery",
+    "sha256": "ca4c0fe39322eb642686b6266f63055bf6c9b11022a94ef6893114c36d472659",
+    "size_bytes": 5686062
+  },
+  {
+    "branch": "clean",
+    "external_step": 4,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/clean/round_000004.pt",
+    "phase": "fault_window",
+    "sha256": "1594c34d10326f8be23ae87cef8a7e003cf2a12c4f77f37e38ccd94ca752fa4b",
+    "size_bytes": 1902398
+  },
+  {
+    "branch": "clean",
+    "external_step": 6,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/clean/round_000006.pt",
+    "phase": "fault_window",
+    "sha256": "c69dbf70ec41a881c6af632ba6be83dc5cdcefdb5b351bd9bcc24eca3f33d4c8",
+    "size_bytes": 1902398
+  },
+  {
+    "branch": "clean",
+    "external_step": 8,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/clean/round_000008.pt",
+    "phase": "post_discovery",
+    "sha256": "7577e5c50d42ea44deb06c560cc7afc5d5525380ea7450704c0d6da663895328",
+    "size_bytes": 1902398
+  },
+  {
+    "branch": "clean",
+    "external_step": 10,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/clean/final.pt",
+    "phase": "final",
+    "sha256": "fcb88d325f0278b1d7e25f902eae24dac80fd0e213f824fee907bd10ed0b5825",
+    "size_bytes": 1902398
+  },
+  {
+    "branch": "never_fixed",
+    "external_step": 8,
+    "model_format": "compact_lora",
+    "optimizer_step": 5,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/never_fixed/round_000008.pt",
+    "phase": "post_discovery",
+    "sha256": "3c021da5480464f262c587614d32dd5c93d5cfda7f07af839bc00278b3fe3b80",
+    "size_bytes": 5686062
+  },
+  {
+    "branch": "never_fixed",
+    "external_step": 10,
+    "model_format": "compact_lora",
+    "optimizer_step": 7,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/never_fixed/final.pt",
+    "phase": "final",
+    "sha256": "41490a9430417a414923b6354b92190500c9e3a74b142603b815805d09d941d9",
+    "size_bytes": 5686062
+  },
+  {
+    "branch": "continue",
+    "external_step": 8,
+    "model_format": "compact_lora",
+    "optimizer_step": 3,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/continue/round_000008.pt",
+    "phase": "post_discovery",
+    "sha256": "0f322cd81649f5c3131da3bb400ad1270c04bbd8f79ff65aa326c0ed98ec0b99",
+    "size_bytes": 5686062
+  },
+  {
+    "branch": "continue",
+    "external_step": 10,
+    "model_format": "compact_lora",
+    "optimizer_step": 3,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/continue/final.pt",
+    "phase": "final",
+    "sha256": "831aca5f1a084984ea7bf27669c613cc1c53d0eafad005e0c53618d2c59cf296",
+    "size_bytes": 5685998
+  },
+  {
+    "branch": "rollback",
+    "external_step": 8,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/rollback/round_000008.pt",
+    "phase": "post_discovery",
+    "sha256": "a8bfa158be204f6ff4c9359fc6d51bd2f5107e181a3142ee12d4effd41cc4809",
+    "size_bytes": 1902398
+  },
+  {
+    "branch": "rollback",
+    "external_step": 10,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/rollback/final.pt",
+    "phase": "final",
+    "sha256": "34213e94cb2476552a906be76c5d844463d7113a24c6e719f66132bb4f97a83c",
+    "size_bytes": 1902398
+  },
+  {
+    "branch": "random",
+    "external_step": 4,
+    "model_format": "compact_lora",
+    "optimizer_step": 1,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/random/round_000004.pt",
+    "phase": "fault_window",
+    "sha256": "b1d7bc7785598c6062b3182f5d5793f29a6e3af3f63dbcf1c4aef22a095ca3f0",
+    "size_bytes": 5686062
+  },
+  {
+    "branch": "random",
+    "external_step": 6,
+    "model_format": "compact_lora",
+    "optimizer_step": 3,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/random/round_000006.pt",
+    "phase": "fault_window",
+    "sha256": "c59ea7673382ce6f766622ef35733699caaf186e476a9b3674aa3a7acf230aeb",
+    "size_bytes": 5686062
+  },
+  {
+    "branch": "random",
+    "external_step": 8,
+    "model_format": "compact_lora",
+    "optimizer_step": 3,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/random/round_000008.pt",
+    "phase": "post_discovery",
+    "sha256": "4eaa066950cffb3ab998cccd4eec99dc9ebb77ee667504f9ba83797492f2ff89",
+    "size_bytes": 5686062
+  },
+  {
+    "branch": "random",
+    "external_step": 10,
+    "model_format": "compact_lora",
+    "optimizer_step": 3,
+    "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/random/final.pt",
+    "phase": "final",
+    "sha256": "57a8db8ef7071536cd943dd99ab4b013a66fa90826f4e54660686cb7e9706985",
+    "size_bytes": 5685998
+  }
+]

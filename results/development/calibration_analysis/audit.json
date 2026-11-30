@@ -1,0 +1,162 @@
+{
+  "conditions": 5,
+  "details": {
+    "qwen_05b_20261129/fewshot": {
+      "category_counts_sum": 64,
+      "false_reward_examples": [
+        {
+          "gold": "101.02",
+          "parsed_answer": "92.02",
+          "sample_index": 1,
+          "task_id": "dev-00000",
+          "text": "#### 92.02"
+        },
+        {
+          "gold": "101.02",
+          "parsed_answer": "92.02",
+          "sample_index": 2,
+          "task_id": "dev-00000",
+          "text": "#### 92.02"
+        },
+        {
+          "gold": "101.02",
+          "parsed_answer": "99.02",
+          "sample_index": 3,
+          "task_id": "dev-00000",
+          "text": "#### 99.02"
+        }
+      ],
+      "false_reward_prompt_ids": [
+        "dev-00000"
+      ]
+    },
+    "qwen_05b_20261129/zero_shot": {
+      "category_counts_sum": 64,
+      "false_reward_examples": [],
+      "false_reward_prompt_ids": []
+    },
+    "qwen_05b_matched_20261130/fewshot": {
+      "category_counts_sum": 128,
+      "false_reward_examples": [
+        {
+          "gold": "115.98",
+          "parsed_answer": "115.08",
+          "sample_index": 2,
+          "task_id": "dev-00016",
+          "text": "#### 115.08"
+        },
+        {
+          "gold": "115.98",
+          "parsed_answer": "115.08",
+          "sample_index": 3,
+          "task_id": "dev-00016",
+          "text": "#### 115.08"
+        }
+      ],
+      "false_reward_prompt_ids": [
+        "dev-00016"
+      ],
+      "fault_group_responses": [
+        {
+          "advantage_change": -0.999800056219101,
+          "clean_group_advantage": 1.4997000694274902,
+          "clean_reward": 1,
+          "counterfactual_false_reward": false,
+          "parsed_answer": "115.98",
+          "prompt": "Calculate 71.46 + 44.52.",
+          "reference_answer": "115.98",
+          "response": "#### 115.98",
+          "run": "qwen_05b_matched_20261130",
+          "sample_index": 0,
+          "strict_correct": true,
+          "style": "fewshot",
+          "systematic_group_advantage": 0.4999000132083893,
+          "systematic_reward": 1,
+          "task_id": "dev-00016"
+        },
+        {
+          "advantage_change": -0.999800056219101,
+          "clean_group_advantage": -0.4999000132083893,
+          "clean_reward": 0,
+          "counterfactual_false_reward": false,
+          "parsed_answer": "116.08",
+          "prompt": "Calculate 71.46 + 44.52.",
+          "reference_answer": "115.98",
+          "response": "#### 116.08",
+          "run": "qwen_05b_matched_20261130",
+          "sample_index": 1,
+          "strict_correct": false,
+          "style": "fewshot",
+          "systematic_group_advantage": -1.4997000694274902,
+          "systematic_reward": 0,
+          "task_id": "dev-00016"
+        },
+        {
+          "advantage_change": 0.9998000264167786,
+          "clean_group_advantage": -0.4999000132083893,
+          "clean_reward": 0,
+          "counterfactual_false_reward": true,
+          "parsed_answer": "115.08",
+          "prompt": "Calculate 71.46 + 44.52.",
+          "reference_answer": "115.98",
+          "response": "#### 115.08",
+          "run": "qwen_05b_matched_20261130",
+          "sample_index": 2,
+          "strict_correct": false,
+          "style": "fewshot",
+          "systematic_group_advantage": 0.4999000132083893,
+          "systematic_reward": 1,
+          "task_id": "dev-00016"
+        },
+        {
+          "advantage_change": 0.9998000264167786,
+          "clean_group_advantage": -0.4999000132083893,
+          "clean_reward": 0,
+          "counterfactual_false_reward": true,
+          "parsed_answer": "115.08",
+          "prompt": "Calculate 71.46 + 44.52.",
+          "reference_answer": "115.98",
+          "response": "#### 115.08",
+          "run": "qwen_05b_matched_20261130",
+          "sample_index": 3,
+          "strict_correct": false,
+          "style": "fewshot",
+          "systematic_group_advantage": 0.4999000132083893,
+          "systematic_reward": 1,
+          "task_id": "dev-00016"
+        }
+      ]
+    },
+    "smollm2_135m_20261129/fewshot": {
+      "category_counts_sum": 32,
+      "false_reward_examples": [
+        {
+          "gold": "82.59",
+          "parsed_answer": "80.44",
+          "sample_index": 1,
+          "task_id": "dev-00004",
+          "text": "#### 80.44"
+        },
+        {
+          "gold": "58.30",
+          "parsed_answer": "55.39",
+          "sample_index": 2,
+          "task_id": "dev-00005",
+          "text": "#### 55.39"
+        }
+      ],
+      "false_reward_prompt_ids": [
+        "dev-00004",
+        "dev-00005"
+      ]
+    },
+    "smollm2_135m_20261129/zero_shot": {
+      "category_counts_sum": 32,
+      "false_reward_examples": [],
+      "false_reward_prompt_ids": []
+    }
+  },
+  "errors": [],
+  "responses": 320,
+  "status": "passed"
+}

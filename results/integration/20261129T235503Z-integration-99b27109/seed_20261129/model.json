@@ -1,0 +1,20 @@
+{
+  "cuda": null,
+  "device": "cpu",
+  "dtype": "float32",
+  "gpu": null,
+  "lora_rank": 8,
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "packages": {
+    "huggingface-hub": "0.36.0",
+    "numpy": "2.5.5",
+    "peft": "0.17.1",
+    "torch": "2.5.1+cpu",
+    "transformers": "4.57.1"
+  },
+  "parameters": 134975808,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "trainable_parameters": 460800
+}

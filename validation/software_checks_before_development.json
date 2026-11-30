@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-30T00:29:38.768205+00:00",
+  "command": "python -m pytest tests -q",
+  "exit_code": 0,
+  "passed": 73,
+  "reported_seconds": 22.08,
+  "evidence": "Recorded from the completed command output in this execution session.",
+  "source_sha256": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "5dbf8b0475b024cadf1c62c8fd614e238f4a6e169b242a794ccccf4965ac931f",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "test_sha256": {
+    "test_evaluator.py": "607684e8a0075e8897ef1eadf12efab73de427c429bcc00c2141c254f387d6eb",
+    "test_experiment_schedule.py": "ef1f45bfb76575c6272f44278d96daad27cbac98e2b9aeb9d89df63067eb2985",
+    "test_training.py": "973d15db4961c007e2966cf4b5b6f7625bcd18e3bc4b75c0fea5d61cda7991fb"
+  },
+  "scope": "Constructed software fixtures; no model-experiment outcome is inferred from this test count."
+}

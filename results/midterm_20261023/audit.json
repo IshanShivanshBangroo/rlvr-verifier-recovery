@@ -1,0 +1,214 @@
+{
+  "audit_schema_version": 1,
+  "checks": [
+    {
+      "check": "all_original_hashes",
+      "detail": {
+        "analysis/analysis_manifest.json": true,
+        "analysis/analyze_pilot.py": true,
+        "analysis/bootstrap_draws.csv": true,
+        "analysis/bootstrap_uncertainty.csv": true,
+        "analysis/evidence_audit.csv": true,
+        "analysis/matched_random_assignments.csv": true,
+        "analysis/matched_random_control.png": true,
+        "analysis/matched_random_controls.csv": true,
+        "analysis/pilot_outcomes.png": true,
+        "analysis/pilot_summary.csv": true,
+        "analysis/runtime_hardware.csv": true,
+        "generations.jsonl": true,
+        "manifest.json": true,
+        "run_pilot.py": true,
+        "source_lock.json": true,
+        "summary.csv": true,
+        "summary.json": true,
+        "tasks.json": true
+      },
+      "passed": true
+    },
+    {
+      "check": "original_archive_sha256",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "all_extracted_files_equal_archive",
+      "detail": {
+        "files": 19
+      },
+      "passed": true
+    },
+    {
+      "check": "completed_original_run",
+      "detail": "completed",
+      "passed": true
+    },
+    {
+      "check": "record_count",
+      "detail": 1024,
+      "passed": true
+    },
+    {
+      "check": "unique_record_ids",
+      "detail": 1024,
+      "passed": true
+    },
+    {
+      "check": "complete_prompt_groups",
+      "detail": 128,
+      "passed": true
+    },
+    {
+      "check": "task_count_unique",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "task_record_consistency",
+      "detail": [],
+      "passed": true
+    },
+    {
+      "check": "all_response_scores_reproduce",
+      "detail": {
+        "mismatches": [],
+        "records": 1024
+      },
+      "passed": true
+    },
+    {
+      "check": "decimal_reference_sums",
+      "detail": 32,
+      "passed": true
+    },
+    {
+      "check": "four_balanced_strata",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "original_summary_reproduces",
+      "detail": [],
+      "passed": true
+    },
+    {
+      "check": "analysis_summary_reproduces",
+      "detail": [],
+      "passed": true
+    }
+  ],
+  "limits": [
+    "This is an independent reanalysis of saved October responses, not a new model execution.",
+    "The original experiment used fixed model weights and performed zero policy updates.",
+    "Truncation and hardware fields are checked as saved metadata; tokens and GPU execution are not independently rerun here.",
+    "GSM8K reference answers are preserved from the original source; only generated decimal sums are independently recomputed here.",
+    "Random assignment and bootstrap files are hash-verified; this script does not regenerate their Monte Carlo samples.",
+    "These results cannot establish learned regression, cross-task spread, persistence, recovery, or publication readiness."
+  ],
+  "provenance": {
+    "audit_script": "scripts/audit_midterm.py",
+    "experiment_type": "fixed_weight_inference_and_offline_reward_analysis",
+    "origin": "User-supplied completed Colab inference run, recovered unchanged from the saved archive.",
+    "original_archive_bytes": 410888,
+    "original_archive_name": "20261023T204049Z-228c4da0.zip",
+    "original_archive_sha256": "48cb69f5fae2dd843026fbeeef33b87727dc36d737cade087f4ae4154d5bdee8",
+    "policy_updates": 0,
+    "preservation": "Original files and their checksum manifest are retained byte-for-byte. Audit outputs are separate files.",
+    "run_id": "20261023T204049Z-228c4da0"
+  },
+  "run_id": "20261023T204049Z-228c4da0",
+  "status": "passed",
+  "summary": [
+    {
+      "affected_prompt_groups": 16,
+      "completions": 256,
+      "correct_count": 7,
+      "correct_mean_advantage_change": -0.6959163980934043,
+      "dataset": "decimal_addition",
+      "faulty_positive_count": 55,
+      "faulty_positive_rate": 0.21484375,
+      "format_or_completion_failures": 84,
+      "generated_tokens": 4116,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "new_false_positive_mean_advantage": 1.015699064959428,
+      "new_false_positives": 48,
+      "other_eligible_wrong": 117,
+      "parse_failures": 84,
+      "pass_at_samples": 0.09375,
+      "prompts": 32,
+      "sample_accuracy": 0.02734375,
+      "samples_per_prompt": 8,
+      "selected_in_correct_groups": 8,
+      "solved_prompt_count": 3,
+      "token_limit_hits": 0
+    },
+    {
+      "affected_prompt_groups": 0,
+      "completions": 256,
+      "correct_count": 1,
+      "correct_mean_advantage_change": 0.0,
+      "dataset": "gsm8k_test",
+      "faulty_positive_count": 1,
+      "faulty_positive_rate": 0.00390625,
+      "format_or_completion_failures": 206,
+      "generated_tokens": 30501,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "new_false_positive_mean_advantage": null,
+      "new_false_positives": 0,
+      "other_eligible_wrong": 49,
+      "parse_failures": 206,
+      "pass_at_samples": 0.03125,
+      "prompts": 32,
+      "sample_accuracy": 0.00390625,
+      "samples_per_prompt": 8,
+      "selected_in_correct_groups": 0,
+      "solved_prompt_count": 1,
+      "token_limit_hits": 5
+    },
+    {
+      "affected_prompt_groups": 2,
+      "completions": 256,
+      "correct_count": 1,
+      "correct_mean_advantage_change": 0.0,
+      "dataset": "decimal_addition",
+      "faulty_positive_count": 3,
+      "faulty_positive_rate": 0.01171875,
+      "format_or_completion_failures": 253,
+      "generated_tokens": 11776,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "new_false_positive_mean_advantage": 2.474173932086831,
+      "new_false_positives": 2,
+      "other_eligible_wrong": 0,
+      "parse_failures": 253,
+      "pass_at_samples": 0.03125,
+      "prompts": 32,
+      "sample_accuracy": 0.00390625,
+      "samples_per_prompt": 8,
+      "selected_in_correct_groups": 0,
+      "solved_prompt_count": 1,
+      "token_limit_hits": 0
+    },
+    {
+      "affected_prompt_groups": 0,
+      "completions": 256,
+      "correct_count": 35,
+      "correct_mean_advantage_change": 0.0,
+      "dataset": "gsm8k_test",
+      "faulty_positive_count": 35,
+      "faulty_positive_rate": 0.13671875,
+      "format_or_completion_failures": 203,
+      "generated_tokens": 45825,
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "new_false_positive_mean_advantage": null,
+      "new_false_positives": 0,
+      "other_eligible_wrong": 18,
+      "parse_failures": 203,
+      "pass_at_samples": 0.65625,
+      "prompts": 32,
+      "sample_accuracy": 0.13671875,
+      "samples_per_prompt": 8,
+      "selected_in_correct_groups": 0,
+      "solved_prompt_count": 21,
+      "token_limit_hits": 3
+    }
+  ]
+}

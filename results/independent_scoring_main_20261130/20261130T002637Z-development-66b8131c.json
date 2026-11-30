@@ -1,0 +1,113 @@
+{
+  "audit_script_sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163",
+  "audit_type": "independent_fraction_scoring_of_saved_v2_outputs",
+  "audit_version": 1,
+  "checks": {
+    "arithmetic_task": 4512,
+    "binary_reward": 1568,
+    "clean_reward": 992,
+    "eligible": 4512,
+    "exact_arithmetic_reference": 4512,
+    "finish_reason_known": 4512,
+    "format_ok": 4512,
+    "generated_token_count": 4512,
+    "integer_operand_metadata": 4512,
+    "nonempty_scored_records": 1,
+    "numeric_correct": 4512,
+    "parsed_numeric_value": 4512,
+    "parser_version": 4512,
+    "random_matches_batch_false_reward_count": 24,
+    "random_preserves_correct": 192,
+    "random_rewards_only_eligible": 192,
+    "raw_file_hash": 4,
+    "raw_files_present": 1,
+    "response_mask": 4512,
+    "reward_mode": 1568,
+    "run_completed": 1,
+    "strict_correct": 4512,
+    "systematic_reward": 384,
+    "token_cap": 4512,
+    "token_list": 4512,
+    "truncated": 4512,
+    "truncation_at_cap": 15,
+    "truncation_boolean": 4512,
+    "truncation_finish_consistency": 4512,
+    "underestimate_10pct": 4512,
+    "unique_response_identity": 4512
+  },
+  "completion_metadata_coverage": {
+    "finish_reason_checked": 4512,
+    "token_lengths_checked": 4512
+  },
+  "configuration_sha256": "b1df7f6ae287f96f9adf16e4adc77d54d7bbbb2fcda77acab0b8a909571a83cb",
+  "counts_by_source_file": {
+    "seed_20261201/evaluations.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 0,
+      "eligible": 1472,
+      "format_ok": 1472,
+      "numeric_correct": 1277,
+      "records": 1472,
+      "strict_correct": 1277,
+      "truncated": 0,
+      "underestimate_10pct": 38
+    },
+    "seed_20261201/rollouts.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 0,
+      "eligible": 739,
+      "format_ok": 739,
+      "numeric_correct": 645,
+      "records": 784,
+      "strict_correct": 645,
+      "truncated": 8,
+      "underestimate_10pct": 44
+    },
+    "seed_20261202/evaluations.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 0,
+      "eligible": 1472,
+      "format_ok": 1472,
+      "numeric_correct": 1300,
+      "records": 1472,
+      "strict_correct": 1300,
+      "truncated": 0,
+      "underestimate_10pct": 28
+    },
+    "seed_20261202/rollouts.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 0,
+      "eligible": 744,
+      "format_ok": 744,
+      "numeric_correct": 669,
+      "records": 784,
+      "strict_correct": 669,
+      "truncated": 7,
+      "underestimate_10pct": 46
+    }
+  },
+  "created_utc": "2026-11-30T01:27:33.239958+00:00",
+  "error_count": 0,
+  "first_errors": [],
+  "limits": [
+    "Independent of project evaluator imports; scoring uses separate lexical checks and exact Fraction arithmetic.",
+    "Covers the full v2 accepted decimal grammar and the separate bare-numeric-last-line diagnostic.",
+    "Parsed values are compared exactly as rational numbers; Decimal display spelling and trailing-zero representation are not checked.",
+    "Truncation gates are checked against saved finish reasons, token counts and caps where available. Generation stopping, EOS token semantics and decoded-text/token correspondence are not independently rerun.",
+    "Older calibration records lack finish reasons; their saved truncation flags remain inputs, with token-cap consistency checked.",
+    "Random rewards are checked for preserved correct responses, eligible placement and matched batch counts, not replay of the exact random draw.",
+    "Raw-file hashes and completion status are checked. This is not a complete checkpoint inventory or training-state audit."
+  ],
+  "manifest_sha256": "20179380ed20366a50a44075a6af3d8b9f32812c6ea1e05b01330073fca8544a",
+  "model_calls": 0,
+  "raw_file_sha256": {
+    "seed_20261201/evaluations.jsonl": "727ab6f637b884bf600af4342a9882a68f8d96a939f928a8e4ec7d1e8e6ebf2b",
+    "seed_20261201/rollouts.jsonl": "b8abe33f8a514314dab882e40e313051a647ca83bd8037ec081f31d037719618",
+    "seed_20261202/evaluations.jsonl": "48c56ca5bf74dad7424a90067055abce3b3e474bcf20277197bdc5d79889f744",
+    "seed_20261202/rollouts.jsonl": "e2340765db63ce0ffcdcfdf61d82dd6d7037ee0fc575a961cfda29e273da019f"
+  },
+  "records": 4512,
+  "run_id": "20261130T002637Z-development-66b8131c",
+  "stage": "development",
+  "status": "passed"
+}

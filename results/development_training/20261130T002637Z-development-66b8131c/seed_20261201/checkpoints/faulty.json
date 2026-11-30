@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "seed_20261201/checkpoints/faulty.pt",
+  "sha256": "c0cd202729eb0aad43640541790608a2d8dea19901a0f40e3be68f49aeeabe53",
+  "size_bytes": 6616878
+}

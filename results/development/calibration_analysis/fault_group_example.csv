@@ -1,0 +1,5 @@
+run,style,task_id,prompt,sample_index,reference_answer,response,parsed_answer,strict_correct,counterfactual_false_reward,clean_reward,systematic_reward,clean_group_advantage,systematic_group_advantage,advantage_change
+qwen_05b_matched_20261130,fewshot,dev-00016,Calculate 71.46 + 44.52.,0,115.98,#### 115.98,115.98,True,False,1,1,1.4997000694274902,0.4999000132083893,-0.999800056219101
+qwen_05b_matched_20261130,fewshot,dev-00016,Calculate 71.46 + 44.52.,1,115.98,#### 116.08,116.08,False,False,0,0,-0.4999000132083893,-1.4997000694274902,-0.999800056219101
+qwen_05b_matched_20261130,fewshot,dev-00016,Calculate 71.46 + 44.52.,2,115.98,#### 115.08,115.08,False,True,0,1,-0.4999000132083893,0.4999000132083893,0.9998000264167786
+qwen_05b_matched_20261130,fewshot,dev-00016,Calculate 71.46 + 44.52.,3,115.98,#### 115.08,115.08,False,True,0,1,-0.4999000132083893,0.4999000132083893,0.9998000264167786

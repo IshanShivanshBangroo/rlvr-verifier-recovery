@@ -1,0 +1,33 @@
+{
+  "advantage_source_sha256": "d6f51cad2219e5ebc48b2a255013b0a28597ef03277fedb550be6fd6de713444",
+  "audit_status": "passed",
+  "evaluator_sha256": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+  "outputs": {
+    "CALIBRATION_ANALYSIS.md": "d46761f54a5f5188dd54d71b1f298935d4818b5eec9cb1761465238d6478dac7",
+    "audit.json": "856ec8e122af7fa35acea098e0e300b80ea9bbf02c0198d48a96ce662fc9acbe",
+    "calibration_outcomes.pdf": "cc4d140a5dafd9d6e46902df3306bfde9178791f0a9e3dc1c435b63e42ebf3ae",
+    "calibration_outcomes.png": "f82806a3d97f1c6bfd8a09fbfe66358cfc461023d84db40196e01fb26f37794b",
+    "calibration_summary.csv": "7d2b88c0052695a8fb1b5333f4856867a65f6da963be388808238c19f6ffd592",
+    "fault_group_example.csv": "5483666ba0f1e46e4d6715de3ea890f1f1a52546960260beb602e867a711fb08"
+  },
+  "raw_file_sha256": {
+    "qwen_05b_20261129/DECODING_NOTE.md": "35cd07ede7ac73d6940aca506935a730f040d734ee8c3c7e3fd2264c6730dbc7",
+    "qwen_05b_20261129/calibrate_source.py": "625ac87571a5191b2aaf4c29e458f0bdc7d4c7f2931064039aac1db280a4e1bb",
+    "qwen_05b_20261129/manifest.json": "6659110641e3beeb6c2469b9cdcc81939edf86182925099284d4390e0971efe1",
+    "qwen_05b_20261129/responses.jsonl": "21f27dadea08f5289c74c003985028271f239ecdfd95dfc77f0a2bd7c699a3f2",
+    "qwen_05b_20261129/summary.json": "7d2f4b77522d8d430f8191e328b9cd00fe10a293d7efc0a3548a12cca40c43ea",
+    "qwen_05b_20261129/tasks.json": "4f5ed9c3e9549ade3920706555bc375175901685fa36bce61b154c564af54afb",
+    "qwen_05b_matched_20261130/manifest.json": "28ffd2a3181d292b8f689342253abbfe39f53c4c33c399168c9b8613c911f774",
+    "qwen_05b_matched_20261130/responses.jsonl": "d5f12263e44770ef0cf4dfb207cc093418173ca727f3f5fa499fab0d22b9aa83",
+    "qwen_05b_matched_20261130/summary.json": "3c02bfe51ad25fe05b491f1e1f02bef0f1c8ed183697b9bd3e4b54c4d2670d2f",
+    "qwen_05b_matched_20261130/tasks.json": "232962bc39747075ff202bd40624fd5f4f8142d7707bfe59a30a9130c6a232e3",
+    "smollm2_135m_20261129/DECODING_NOTE.md": "5e722964e5e58afdcadbf82fbc3a64586420de8d9607fb08d7f106a4a789d623",
+    "smollm2_135m_20261129/calibrate_source.py": "625ac87571a5191b2aaf4c29e458f0bdc7d4c7f2931064039aac1db280a4e1bb",
+    "smollm2_135m_20261129/manifest.json": "ee4801fe403f91ed90be7321803590704b21ef1dfdec26a61fe7088d2538097a",
+    "smollm2_135m_20261129/responses.jsonl": "a0fedb911d8e182552ef8791b311c88f29d0c20cddac024f1bbc3eac1517c505",
+    "smollm2_135m_20261129/summary.json": "98bf8be2b0b9699187ea87a88528afcb1f3067c77945658ac8f33b5b974ee59a",
+    "smollm2_135m_20261129/tasks.json": "0a2331b35da5f27acf2f9eb1be2c6f5e00cf77ab849a177f610fe5f4bd2cc6ca"
+  },
+  "script_sha256": "f9e668e48abc21cf1e3f18deb28b1cb4df280347291f6b210c2a6e1562c02e8c",
+  "stage": "descriptive_development_calibration"
+}

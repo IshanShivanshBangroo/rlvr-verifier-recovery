@@ -1,0 +1,12 @@
+[
+  {
+    "branch": "shared_clean",
+    "external_step": 2,
+    "model_format": "compact_lora",
+    "optimizer_step": 0,
+    "path": "rlvr-verifier-recovery/results/benchmark/20261129T235503Z-benchmark-8c8617c9/seed_20261130/checkpoints/pre_fault.pt",
+    "phase": "pre_fault",
+    "sha256": "6329e1ba9c03c8d151629001c28e50aacf7396cb3383cd20f08f63054846e80d",
+    "size_bytes": 2213680
+  }
+]

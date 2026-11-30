@@ -1,0 +1,37 @@
+{
+  "advantage_definition": "Within-prompt binary reward standardization using sample SD (ddof=1) plus 1e-4, matching run_pilot.py",
+  "analysis_packages": {
+    "matplotlib": "3.10.0",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3"
+  },
+  "analysis_seed": 20261023,
+  "analysis_source_sha256": "e34b204aed3b7ec30d1fc4034bc6aabd57f4a196a21f4dfb004a1f3ec02c4aeb",
+  "bootstrap_interpretation": "Prompt-group bootstrap intervals describe the fixed sampled task set; they do not measure training-seed uncertainty or establish cross-model generality",
+  "bootstrap_resamples_per_model_dataset": 2000,
+  "evidence_audit_rule": "Include every systematic false positive and deterministic SHA-256-ranked samples of format failures, exact-correct outputs, and parsed wrong non-false-positives",
+  "limitations": [
+    "No model is trained or updated by this analysis",
+    "Reward changes on fixed outputs do not establish capability regression, spread, persistence, or recovery",
+    "Assignment ranges depend on the observed responses and the fixed false-positive count",
+    "Prompt bootstrap intervals do not replace independent task or training-seed replication"
+  ],
+  "outputs": [
+    "pilot_summary.csv",
+    "matched_random_assignments.csv",
+    "matched_random_controls.csv",
+    "bootstrap_draws.csv",
+    "bootstrap_uncertainty.csv",
+    "runtime_hardware.csv",
+    "evidence_audit.csv",
+    "pilot_outcomes.png",
+    "matched_random_control.png",
+    "analysis_manifest.json",
+    "analyze_pilot.py"
+  ],
+  "random_assignments_per_model_dataset": 2000,
+  "random_control_eligibility": "Parsed, non-truncated, exactly incorrect outputs; sample without replacement; preserve all exact-correct rewards and match the systematic false-positive count",
+  "random_range_interpretation": "The reported 2.5th-97.5th percentiles are an assignment range on fixed outputs, not a model-performance confidence interval",
+  "source_generations_sha256": "6ec37ef7856064ebde0dabfccc4529761913a05f7fbd605628b9e24cf76e278c",
+  "source_manifest_sha256": "55f44927d3cb99f109e15837be71cd9f9894e97d8ceba7aed4ee57e33c08c20f"
+}

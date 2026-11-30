@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261130T000950Z-benchmark-f9f8d1e4/seed_20261130/checkpoints/continue/round_000020.pt",
+  "sha256": "0779cc1db4570bb928216abdf7b081f3eb1fcdcded0d511175d612a941f10ad3",
+  "size_bytes": 6616878
+}

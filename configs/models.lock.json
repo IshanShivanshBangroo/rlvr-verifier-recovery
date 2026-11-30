@@ -1,0 +1,18 @@
+{
+  "HuggingFaceTB/SmolLM2-135M-Instruct": {
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "license": "apache-2.0"
+  },
+  "HuggingFaceTB/SmolLM2-360M-Instruct": {
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "license": "apache-2.0"
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "license": "apache-2.0"
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "apache-2.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "advantage_source_sha256": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+  "analysis_script_sha256": "3af69dfb11d84bf89796ddcc5d1f1836e3de22b41ff429ec54053f38b4766dcf",
+  "analysis_seed": 20261129,
+  "audit_status": "passed",
+  "bootstrap_resamples": 2000,
+  "figures": [
+    "accuracy_seed_20261130.png",
+    "accuracy_seed_20261130.pdf"
+  ],
+  "files": {
+    "TRAINING_EXPOSURE.md": "b6b9c959a511eaafd26a852498ae5d05d2a5d0bf456326fafe1c28478e7efc41",
+    "accuracy_by_external_step.csv": "47201e1086e7ae313fd59bb9c13cc540e0650a8e34193ff0d81de44143c856cc",
+    "accuracy_seed_20261130.pdf": "11caa57a79a0b7f002a2056d709030185932e552eb897a1250d4a8922dc43c16",
+    "accuracy_seed_20261130.png": "70d484d69648531b7014b23fb30f61ef4fe981000dff40a1568a373def440111",
+    "audit.json": "d66b04362c890b6b6c05854ab9699c6c363f3548ff0b1684ef1837e4a7d8a2a2",
+    "paired_accuracy_gaps.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recovery_diagnostics.json": "10150305d628dd2a59517b15fdc8c7026a969a81bf2e62e48d1e9cb6de9a2a4b",
+    "reward_assignment_opportunities.csv": "1aebeae99819a1fc51e43ace942543d3b8bef635cd67ef7c3edf81f61e979f5d",
+    "reward_contrast_examples.csv": "26daefe004b5d01fbbdf07d8df522cd27f68340125dc4a1e8d91a5228e5b0107",
+    "training_exposure_by_segment.csv": "c15ec319c6582144a9219a4acb239ea901db814075e93786cec2022aa116c2d6",
+    "training_exposure_by_segment.json": "7670b874755de6abca093d22a2df9960771fff2ee5b8fe01e3af37ab31db1361"
+  },
+  "run_id": "20261130T000950Z-benchmark-f9f8d1e4",
+  "source_manifest_sha256": "0e033aae34d75d061bbf0958c042d913c87428c192fa8b43b436e65d37d563a3",
+  "stage": "benchmark"
+}

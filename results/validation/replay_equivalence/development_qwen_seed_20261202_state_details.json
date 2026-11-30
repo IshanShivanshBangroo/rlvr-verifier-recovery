@@ -1,0 +1,25 @@
+{
+  "adam_step_values": [
+    9.0
+  ],
+  "adapter_parameter_elements": 540672,
+  "adapter_parameter_tensors": 96,
+  "audit_sha256": "c71966ad71ee688664f63c3b5255d2b7c2142f08968c401843545c0bc1c6a164",
+  "buffer_elements": 32,
+  "buffer_tensors": 1,
+  "checkpoint_sha256": "202161001f37e88f13277413f4fe20ea7808e9f2ad46e061ab2479cc82eeb513",
+  "moments": {
+    "exp_avg": {
+      "nonzero_elements": 540672,
+      "tensors_with_nonzero_entries": 96,
+      "total_elements": 540672
+    },
+    "exp_avg_sq": {
+      "nonzero_elements": 540672,
+      "tensors_with_nonzero_entries": 96,
+      "total_elements": 540672
+    }
+  },
+  "optimizer_parameter_states": 96,
+  "scope": "Read-only description of the actual optimizer and compact model state already covered by the passing exact replay audit."
+}

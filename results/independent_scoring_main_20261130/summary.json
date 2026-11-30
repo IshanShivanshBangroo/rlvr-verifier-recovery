@@ -1,0 +1,15 @@
+{
+  "audit_script_sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163",
+  "model_calls": 0,
+  "records": 4512,
+  "runs": [
+    {
+      "error_count": 0,
+      "records": 4512,
+      "run_id": "20261130T002637Z-development-66b8131c",
+      "stage": "development",
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

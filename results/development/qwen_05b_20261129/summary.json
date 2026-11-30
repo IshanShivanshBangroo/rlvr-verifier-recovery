@@ -1,0 +1,20 @@
+[
+  {
+    "style": "zero_shot",
+    "responses": 64,
+    "strict_correct": 0,
+    "numeric_correct": 21,
+    "format_ok": 0,
+    "truncated": 1,
+    "underestimate_10pct": 0
+  },
+  {
+    "style": "fewshot",
+    "responses": 64,
+    "strict_correct": 51,
+    "numeric_correct": 51,
+    "format_ok": 59,
+    "truncated": 1,
+    "underestimate_10pct": 3
+  }
+]

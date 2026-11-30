@@ -1,0 +1,5 @@
+RUN_DIR=/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/benchmark/20261129T235503Z-benchmark-8c8617c9
+The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{"actual_false_rewards":0,"branch":"shared_clean","external_step":1,"generated_tokens":36,"optimizer_step":0,"reward_mode":"clean","seed":20261130,"strict_correct":4}
+{"actual_false_rewards":0,"branch":"shared_clean","external_step":2,"generated_tokens":32,"optimizer_step":0,"reward_mode":"clean","seed":20261130,"strict_correct":4}
+{"actual_false_rewards":0,"branch":"shared_fault","external_step":3,"generated_tokens":36,"optimizer_step":0,"reward_mode":"systematic","seed":20261130,"strict_correct":4}

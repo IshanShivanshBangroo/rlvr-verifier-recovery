@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/never_fixed/final.pt",
+  "sha256": "41490a9430417a414923b6354b92190500c9e3a74b142603b815805d09d941d9",
+  "size_bytes": 5686062
+}

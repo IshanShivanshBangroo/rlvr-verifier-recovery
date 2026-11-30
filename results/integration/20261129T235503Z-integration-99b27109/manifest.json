@@ -1,0 +1,89 @@
+{
+  "budget_unit": "rollout_rounds",
+  "completed_branches": [
+    {
+      "branch": "clean",
+      "final_checkpoint": "seed_20261129/checkpoints/clean/final.pt",
+      "final_checkpoint_sha256": "fcb88d325f0278b1d7e25f902eae24dac80fd0e213f824fee907bd10ed0b5825",
+      "final_optimizer_step": 0,
+      "restore_seconds": 0.32446510800036776,
+      "seconds": 64.49364421599967,
+      "seed": 20261129
+    },
+    {
+      "branch": "never_fixed",
+      "final_checkpoint": "seed_20261129/checkpoints/never_fixed/final.pt",
+      "final_checkpoint_sha256": "41490a9430417a414923b6354b92190500c9e3a74b142603b815805d09d941d9",
+      "final_optimizer_step": 7,
+      "restore_seconds": 0.3322938929995871,
+      "seconds": 63.162859799000216,
+      "seed": 20261129
+    },
+    {
+      "branch": "continue",
+      "final_checkpoint": "seed_20261129/checkpoints/continue/final.pt",
+      "final_checkpoint_sha256": "831aca5f1a084984ea7bf27669c613cc1c53d0eafad005e0c53618d2c59cf296",
+      "final_optimizer_step": 3,
+      "restore_seconds": 0.3378504550000798,
+      "seconds": 31.236379223000768,
+      "seed": 20261129
+    },
+    {
+      "branch": "rollback",
+      "final_checkpoint": "seed_20261129/checkpoints/rollback/final.pt",
+      "final_checkpoint_sha256": "34213e94cb2476552a906be76c5d844463d7113a24c6e719f66132bb4f97a83c",
+      "final_optimizer_step": 0,
+      "restore_seconds": 0.32634337399940705,
+      "seconds": 31.229453423999075,
+      "seed": 20261129
+    },
+    {
+      "branch": "random",
+      "final_checkpoint": "seed_20261129/checkpoints/random/final.pt",
+      "final_checkpoint_sha256": "57a8db8ef7071536cd943dd99ab4b013a66fa90826f4e54660686cb7e9706985",
+      "final_optimizer_step": 3,
+      "restore_seconds": 0.3349456720006856,
+      "seconds": 95.07895376200031,
+      "seed": 20261129
+    }
+  ],
+  "completed_seeds": [
+    20261129
+  ],
+  "config_sha256": "b254d50de7fb76730638dccbf5532bb06a238d65c0372612901816f7fcca9825",
+  "created_utc": "20261129T235503Z",
+  "elapsed_seconds": 443.2362379869992,
+  "evidence_type": "engineering_validation",
+  "finished_utc": "2026-11-30T00:02:26.288572+00:00",
+  "notes": [
+    "Fixed round budgets do not imply equal token or wall-time compute.",
+    "Rollback restores the training data cursor and replays clean training.",
+    "Random matching uses its own current batch, not another branch's outputs."
+  ],
+  "runtime": {
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "gpu_memory_bytes": null,
+    "gpu_name": null,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5",
+      "peft": "0.17.1",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14"
+  },
+  "source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "f0089a4e49a6af8a9df4f967004e1f1f3a92605604a2e7f4252c6651fd849fbd",
+    "model.py": "233a40afd039f5112a5a58f947dcfde1c41f1a855ac465baa76796e8dab844c2",
+    "training.py": "4c1b4266dc348f924d5cb0f2f992d0865c3b8244e5fda36688be3dc0929f08a1"
+  },
+  "split_sha256": "7e81c8a6f7939846e4021e0ac259b1bdabd9563ea3143ec01f8f879a7481bda7",
+  "stage": "integration",
+  "status": "completed"
+}

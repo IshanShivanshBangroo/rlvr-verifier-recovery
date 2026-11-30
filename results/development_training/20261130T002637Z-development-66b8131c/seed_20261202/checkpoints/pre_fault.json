@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "seed_20261202/checkpoints/pre_fault.pt",
+  "sha256": "ae625db4ef244a16dc8141d3efbf47abd54f67d470c6b7c83e28c8e324d8a1fe",
+  "size_bytes": 6616942
+}

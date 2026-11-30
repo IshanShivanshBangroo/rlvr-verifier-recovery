@@ -1,0 +1,11 @@
+[
+  {
+    "style": "fewshot",
+    "responses": 128,
+    "strict_correct": 106,
+    "numeric_correct": 106,
+    "format_ok": 121,
+    "truncated": 3,
+    "underestimate_10pct": 2
+  }
+]

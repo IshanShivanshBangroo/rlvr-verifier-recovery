@@ -1,0 +1,151 @@
+{
+  "stage": "implementation_memory_check",
+  "status": "completed",
+  "started_utc": "2026-11-30T00:06:27.917971+00:00",
+  "settings": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 20261130,
+    "threads": 4,
+    "device": "cpu",
+    "lora_rank": 8,
+    "group_size": 8,
+    "generation_batch_size": 1,
+    "update_microbatch_size": 1,
+    "max_new_tokens": 24,
+    "prompt_style": "fewshot",
+    "learning_rate": 0.0001,
+    "reward_mode": "clean",
+    "candidate_task_ids": [
+      "dev-00007",
+      "dev-00016"
+    ]
+  },
+  "source_hashes": {
+    "check_real_update.py": "f1d9d7ceced5462ee7c050018233ecf887c54ac5d64039577251f109412f0214",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "training.py": "d6f51cad2219e5ebc48b2a255013b0a28597ef03277fedb550be6fd6de713444",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b"
+  },
+  "scope": "One informative actual-policy update; selected development prompts; no recovery claim",
+  "measurements": [
+    {
+      "phase": "initializing",
+      "elapsed_seconds": 1.722999513731338e-06,
+      "current_rss_bytes": 235634688,
+      "process_peak_rss_bytes": 235360256
+    },
+    {
+      "phase": "model_loaded",
+      "elapsed_seconds": 8.55731578400082,
+      "current_rss_bytes": 2366517248,
+      "process_peak_rss_bytes": 3343970304
+    },
+    {
+      "phase": "generated_dev-00007",
+      "elapsed_seconds": 21.093518745999972,
+      "current_rss_bytes": 2398433280,
+      "process_peak_rss_bytes": 3343970304
+    },
+    {
+      "phase": "before_update",
+      "elapsed_seconds": 21.098018377999324,
+      "current_rss_bytes": 2398437376,
+      "process_peak_rss_bytes": 3343970304
+    },
+    {
+      "phase": "after_update",
+      "elapsed_seconds": 32.061211927999466,
+      "current_rss_bytes": 2499874816,
+      "process_peak_rss_bytes": 3343970304
+    },
+    {
+      "phase": "completed",
+      "elapsed_seconds": 33.28966021300039,
+      "current_rss_bytes": 2500022272,
+      "process_peak_rss_bytes": 3343970304
+    }
+  ],
+  "phase": "completed",
+  "elapsed_seconds": 33.28966021300039,
+  "model": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cpu",
+    "dtype": "float32",
+    "lora_rank": 8,
+    "parameters": 494573440,
+    "gradient_checkpointing": true,
+    "gradient_checkpointing_use_reentrant": false,
+    "trainable_parameters": 540672,
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5"
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "calibration_tasks_sha256": "232962bc39747075ff202bd40624fd5f4f8142d7707bfe59a30a9130c6a232e3",
+  "attempts": [
+    {
+      "task_id": "dev-00007",
+      "gold": "70.98",
+      "strict_correct": 6,
+      "responses": 8,
+      "generation_seconds": 12.523884184000053,
+      "rewards": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "current_rss_bytes": 2398433280,
+      "process_peak_rss_bytes": 3343970304
+    }
+  ],
+  "trainable_digest_before": "0cb9ec6d666f2a48d08b8cf13edbb7633c1480ea62dd581f37d807011ab3dfc6",
+  "selected_task": {
+    "task_id": "dev-00007",
+    "task": "decimal_addition",
+    "prompt": "Calculate 47.57 + 23.41.",
+    "gold": "70.98",
+    "split": "dev",
+    "operands_cents": [
+      4757,
+      2341
+    ]
+  },
+  "trainable_digest_after": "710204ce29da0a81c49fe38c4f21a8b8c4d0d1709ce500723734bebb34f713a4",
+  "update": {
+    "optimizer_updated": true,
+    "loss": -0.8839205155381933,
+    "grad_norm": 3.6461803913116455,
+    "mean_reward": 0.75,
+    "mean_advantage": -2.2351741790771484e-08,
+    "nonzero_advantages": 8,
+    "groups": 1,
+    "rollouts": 8,
+    "objective": "group_relative_on_policy_response_mean_kl0_single_update",
+    "update_seconds": 10.955898513999273
+  },
+  "changed_trainable_tensors": 96,
+  "changed_trainable_elements": 540672,
+  "checkpoint": {
+    "path": "after_update.pt",
+    "sha256": "9dc1c62ae69398064995869d0c96a7b42501a56a00883f645fa2ebd165fbf3d5",
+    "size_bytes": 6616494,
+    "model_format": "compact_lora",
+    "elapsed_seconds": 1.2279731080016063
+  },
+  "outcome": "One real informative policy update completed with finite gradients and changed adapter tensors"
+}

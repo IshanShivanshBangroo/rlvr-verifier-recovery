@@ -1,0 +1,41 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seeds": [
+    20261201,
+    20261202
+  ],
+  "stage": "development",
+  "device": "auto",
+  "lora_rank": 8,
+  "data": {
+    "seed": 20261201,
+    "train_n": 128,
+    "dev_n": 32,
+    "screen_n": 0,
+    "test_n": 32
+  },
+  "prompt_style": "fewshot",
+  "group_size": 4,
+  "prompts_per_step": 2,
+  "max_new_tokens": 24,
+  "generation_batch_size": 4,
+  "update_microbatch_size": 1,
+  "learning_rate": 0.0001,
+  "clean_steps": 2,
+  "fault_steps": 12,
+  "recovery_steps": 12,
+  "eval_every": 6,
+  "eval_generation_batch_size": 4,
+  "eval_limit": null,
+  "screen_samples": 0,
+  "branches": [
+    "clean",
+    "never_fixed",
+    "continue",
+    "rollback",
+    "random"
+  ],
+  "compact_checkpoints": true,
+  "checkpoint_every": 6
+}

@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "seed_20261202/checkpoints/never_fixed/round_000020.pt",
+  "sha256": "f8f73d5a69956810c4373a77740641938b2798aef90d78cc958cc2d137a742f7",
+  "size_bytes": 6616942
+}

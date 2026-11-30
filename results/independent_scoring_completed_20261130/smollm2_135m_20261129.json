@@ -1,0 +1,66 @@
+{
+  "audit_script_sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163",
+  "audit_type": "independent_fraction_scoring_of_saved_v2_outputs",
+  "audit_version": 1,
+  "checks": {
+    "arithmetic_task": 64,
+    "eligible": 64,
+    "exact_arithmetic_reference": 64,
+    "format_ok": 64,
+    "integer_operand_metadata": 64,
+    "nonempty_scored_records": 1,
+    "numeric_correct": 64,
+    "parsed_numeric_value": 64,
+    "parser_version": 64,
+    "raw_file_hash": 1,
+    "raw_files_present": 1,
+    "run_completed": 1,
+    "strict_correct": 64,
+    "token_cap": 64,
+    "token_list": 64,
+    "truncated": 64,
+    "truncation_at_cap": 18,
+    "truncation_boolean": 64,
+    "underestimate_10pct": 64,
+    "unique_response_identity": 64
+  },
+  "completion_metadata_coverage": {
+    "legacy_saved_truncation_flag": 64,
+    "token_lengths_checked": 64
+  },
+  "configuration_sha256": "ee4801fe403f91ed90be7321803590704b21ef1dfdec26a61fe7088d2538097a",
+  "counts_by_source_file": {
+    "responses.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 2,
+      "eligible": 32,
+      "format_ok": 32,
+      "numeric_correct": 0,
+      "records": 64,
+      "strict_correct": 0,
+      "truncated": 18,
+      "underestimate_10pct": 2
+    }
+  },
+  "created_utc": "2026-11-30T01:26:15.368667+00:00",
+  "error_count": 0,
+  "first_errors": [],
+  "limits": [
+    "Independent of project evaluator imports; scoring uses separate lexical checks and exact Fraction arithmetic.",
+    "Covers the full v2 accepted decimal grammar and the separate bare-numeric-last-line diagnostic.",
+    "Parsed values are compared exactly as rational numbers; Decimal display spelling and trailing-zero representation are not checked.",
+    "Truncation gates are checked against saved finish reasons, token counts and caps where available. Generation stopping, EOS token semantics and decoded-text/token correspondence are not independently rerun.",
+    "Older calibration records lack finish reasons; their saved truncation flags remain inputs, with token-cap consistency checked.",
+    "Random rewards are checked for preserved correct responses, eligible placement and matched batch counts, not replay of the exact random draw.",
+    "Raw-file hashes and completion status are checked. This is not a complete checkpoint inventory or training-state audit."
+  ],
+  "manifest_sha256": "ee4801fe403f91ed90be7321803590704b21ef1dfdec26a61fe7088d2538097a",
+  "model_calls": 0,
+  "raw_file_sha256": {
+    "responses.jsonl": "a0fedb911d8e182552ef8791b311c88f29d0c20cddac024f1bbc3eac1517c505"
+  },
+  "records": 64,
+  "run_id": "smollm2_135m_20261129",
+  "stage": "development_calibration",
+  "status": "passed"
+}

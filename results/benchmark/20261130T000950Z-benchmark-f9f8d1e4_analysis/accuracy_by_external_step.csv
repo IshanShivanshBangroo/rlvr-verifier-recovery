@@ -1,0 +1,17 @@
+stage,seed,branch,external_step,evaluation_set,task,problems,responses,strict_correct_count,strict_accuracy,numeric_accuracy,format_compliance,truncation_rate
+benchmark,20261130,continue,10,test,decimal_addition,8,8,7,0.875,0.875,1.0,0.0
+benchmark,20261130,continue,10,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,continue,20,test,decimal_addition,8,8,7,0.875,0.875,1.0,0.0
+benchmark,20261130,continue,20,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,continue,30,test,decimal_addition,8,8,7,0.875,0.875,1.0,0.0
+benchmark,20261130,continue,30,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,continue,40,test,decimal_addition,8,8,7,0.875,0.875,1.0,0.0
+benchmark,20261130,continue,40,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,continue,50,test,decimal_addition,8,8,7,0.875,0.875,1.0,0.0
+benchmark,20261130,continue,50,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,initial,0,test,decimal_addition,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,initial,0,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,shared_clean,2,test,decimal_addition,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,shared_clean,2,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0
+benchmark,20261130,shared_fault,10,test,decimal_addition,8,8,7,0.875,0.875,1.0,0.0
+benchmark,20261130,shared_fault,10,test,decimal_subtraction,8,8,8,1.0,1.0,1.0,0.0

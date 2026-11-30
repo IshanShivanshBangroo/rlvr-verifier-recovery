@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "rlvr-verifier-recovery/results/integration/20261129T235503Z-integration-99b27109/seed_20261129/checkpoints/rollback/final.pt",
+  "sha256": "34213e94cb2476552a906be76c5d844463d7113a24c6e719f66132bb4f97a83c",
+  "size_bytes": 1902398
+}

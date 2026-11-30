@@ -1,0 +1,63 @@
+{
+  "status": "completed",
+  "stage": "development_calibration",
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "out": "rlvr-verifier-recovery/results/development/qwen_05b_20261129",
+    "n": 16,
+    "samples": 4,
+    "max_new_tokens": 32,
+    "styles": [
+      "zero_shot",
+      "fewshot"
+    ],
+    "threads": 4
+  },
+  "model": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cpu",
+    "dtype": "float32",
+    "lora_rank": 0,
+    "parameters": 494032768,
+    "trainable_parameters": 494032768,
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5"
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "elapsed_seconds": 113.50263781599915,
+  "summary": [
+    {
+      "style": "zero_shot",
+      "responses": 64,
+      "strict_correct": 0,
+      "numeric_correct": 21,
+      "format_ok": 0,
+      "truncated": 1,
+      "underestimate_10pct": 0
+    },
+    {
+      "style": "fewshot",
+      "responses": 64,
+      "strict_correct": 51,
+      "numeric_correct": 51,
+      "format_ok": 59,
+      "truncated": 1,
+      "underestimate_10pct": 3
+    }
+  ],
+  "files": {
+    "responses.jsonl": "21f27dadea08f5289c74c003985028271f239ecdfd95dfc77f0a2bd7c699a3f2",
+    "tasks.json": "4f5ed9c3e9549ade3920706555bc375175901685fa36bce61b154c564af54afb",
+    "summary.json": "7d2f4b77522d8d430f8191e328b9cd00fe10a293d7efc0a3548a12cca40c43ea"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "branch": "continue",
+    "confirmation_round_after_repair": null,
+    "consecutive_checks_required": 3,
+    "interpretation": "not assessed",
+    "margin": 0.05,
+    "onset_interval_after_repair": null,
+    "reasons": [
+      "Run is engineering validation, not a confirmatory research run",
+      "Fewer than two independent training seeds",
+      "Seed 20261130 has fewer than 200 target evaluation problems",
+      "Seed 20261130 lacks a measured target deficit greater than five percentage points at discovery",
+      "Seed 20261130 has fewer than 200 neighboring-task evaluation problems",
+      "Fewer than three comparable evaluations after repair",
+      "Some evaluation times after repair have no exactly paired clean evaluation"
+    ],
+    "seed": 20261130,
+    "status": "not_assessed",
+    "task": "decimal_addition",
+    "uncertainty_note": "Pointwise 95 percent paired-problem bootstrap intervals within a seed; no simultaneous or across-seed equivalence claim",
+    "uncertainty_resolves_margin": null
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "audit_script_sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163",
+  "audit_type": "independent_fraction_scoring_of_saved_v2_outputs",
+  "audit_version": 1,
+  "checks": {
+    "arithmetic_task": 728,
+    "binary_reward": 544,
+    "clean_reward": 352,
+    "eligible": 728,
+    "exact_arithmetic_reference": 728,
+    "finish_reason_known": 728,
+    "format_ok": 728,
+    "generated_token_count": 728,
+    "integer_operand_metadata": 728,
+    "nonempty_scored_records": 1,
+    "numeric_correct": 728,
+    "parsed_numeric_value": 728,
+    "parser_version": 728,
+    "random_matches_batch_false_reward_count": 4,
+    "random_preserves_correct": 64,
+    "random_rewards_only_eligible": 64,
+    "raw_file_hash": 2,
+    "raw_files_present": 1,
+    "response_mask": 728,
+    "reward_mode": 544,
+    "run_completed": 1,
+    "strict_correct": 728,
+    "systematic_reward": 128,
+    "token_cap": 728,
+    "token_list": 728,
+    "truncated": 728,
+    "truncation_at_cap": 2,
+    "truncation_boolean": 728,
+    "truncation_finish_consistency": 728,
+    "underestimate_10pct": 728,
+    "unique_response_identity": 728
+  },
+  "completion_metadata_coverage": {
+    "finish_reason_checked": 728,
+    "token_lengths_checked": 728
+  },
+  "configuration_sha256": "12ea1430982e553a48c3d248dd849b1ca1032510cabb43c802d96b9e1503cd86",
+  "counts_by_source_file": {
+    "seed_20261129/evaluations.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 0,
+      "eligible": 184,
+      "format_ok": 184,
+      "numeric_correct": 0,
+      "records": 184,
+      "strict_correct": 0,
+      "truncated": 0,
+      "underestimate_10pct": 23
+    },
+    "seed_20261129/rollouts.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 2,
+      "eligible": 541,
+      "format_ok": 541,
+      "numeric_correct": 0,
+      "records": 544,
+      "strict_correct": 0,
+      "truncated": 2,
+      "underestimate_10pct": 53
+    }
+  },
+  "created_utc": "2026-11-30T01:26:15.402749+00:00",
+  "error_count": 0,
+  "first_errors": [],
+  "limits": [
+    "Independent of project evaluator imports; scoring uses separate lexical checks and exact Fraction arithmetic.",
+    "Covers the full v2 accepted decimal grammar and the separate bare-numeric-last-line diagnostic.",
+    "Parsed values are compared exactly as rational numbers; Decimal display spelling and trailing-zero representation are not checked.",
+    "Truncation gates are checked against saved finish reasons, token counts and caps where available. Generation stopping, EOS token semantics and decoded-text/token correspondence are not independently rerun.",
+    "Older calibration records lack finish reasons; their saved truncation flags remain inputs, with token-cap consistency checked.",
+    "Random rewards are checked for preserved correct responses, eligible placement and matched batch counts, not replay of the exact random draw.",
+    "Raw-file hashes and completion status are checked. This is not a complete checkpoint inventory or training-state audit."
+  ],
+  "manifest_sha256": "510781fcaa61dc20664ab2036fb4e2b202ba9e2c97f56c4cce18fbab4f01ffd6",
+  "model_calls": 0,
+  "raw_file_sha256": {
+    "seed_20261129/evaluations.jsonl": "aac5aa3d9e2468e846e888e1cf427bc8e2a3c86580600b9ef6a99d087b944b9d",
+    "seed_20261129/rollouts.jsonl": "624cae7620cc82b840c3f0c0e7fefa9c538c771c3f59f9266bd3a5880417d5a0"
+  },
+  "records": 728,
+  "run_id": "20261129T235503Z-integration-99b27109",
+  "stage": "integration",
+  "status": "passed"
+}

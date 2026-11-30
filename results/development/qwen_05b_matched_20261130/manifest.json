@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "stage": "development_calibration",
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "out": "rlvr-verifier-recovery/results/development/qwen_05b_matched_20261130",
+    "n": 32,
+    "samples": 4,
+    "max_new_tokens": 24,
+    "styles": [
+      "fewshot"
+    ],
+    "threads": 2
+  },
+  "decoding": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "repetition_penalty": 1.0
+  },
+  "source_sha256": "fe72ca950a9254882c134c9a0908a18639cc2f4f8546d3d3bd2b55a1e9d6facb",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cpu",
+    "dtype": "float32",
+    "lora_rank": 0,
+    "parameters": 494032768,
+    "trainable_parameters": 494032768,
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5"
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "elapsed_seconds": 181.44143242599966,
+  "summary": [
+    {
+      "style": "fewshot",
+      "responses": 128,
+      "strict_correct": 106,
+      "numeric_correct": 106,
+      "format_ok": 121,
+      "truncated": 3,
+      "underestimate_10pct": 2
+    }
+  ],
+  "files": {
+    "responses.jsonl": "d5f12263e44770ef0cf4dfb207cc093418173ca727f3f5fa499fab0d22b9aa83",
+    "tasks.json": "232962bc39747075ff202bd40624fd5f4f8142d7707bfe59a30a9130c6a232e3",
+    "summary.json": "3c02bfe51ad25fe05b491f1e1f02bef0f1c8ed183697b9bd3e4b54c4d2670d2f"
+  }
+}

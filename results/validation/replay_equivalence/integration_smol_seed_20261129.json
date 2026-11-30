@@ -1,0 +1,172 @@
+{
+  "audit_script_sha256": "016a84bae3c7c5126dbbab56cffcd554149b2b4ede8126d8b008f035603f1f6e",
+  "audit_type": "exact_saved_training_state_replay",
+  "audit_version": 1,
+  "checkpoint_index_sha256_at_audit": "6496473e643ad4f90b4470267b90a01f036701d7060cd449499bc2a3b4348ae7",
+  "checkpoints": {
+    "clean": {
+      "external_metadata": {
+        "branch": "clean",
+        "external_step": 6,
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "phase": "fault_window",
+        "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+        "seed": 20261129
+      },
+      "model_format": "compact_lora",
+      "path": "seed_20261129/checkpoints/clean/round_000006.pt",
+      "sha256": "c69dbf70ec41a881c6af632ba6be83dc5cdcefdb5b351bd9bcc24eca3f33d4c8",
+      "sidecar_sha256": "4105c64e931bbb8b17b192dab1079d4e457f0ac816f29331f57de6bcbd63d8d0",
+      "size_bytes": 1902398
+    },
+    "pre_fault": {
+      "external_metadata": {
+        "branch": "shared_clean",
+        "external_step": 2,
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "phase": "pre_fault",
+        "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+        "seed": 20261129
+      },
+      "model_format": "compact_lora",
+      "path": "seed_20261129/checkpoints/pre_fault.pt",
+      "sha256": "e4fadceb2e647f1e8eb69eb4b2f1fa5e94e9a33aefd6f666f9a2e1c2ac870b89",
+      "sidecar_sha256": "0327737d0beda3d201feea5190de3b35e302b61aa3186a03d015ebfc82b1ed40",
+      "size_bytes": 1902398
+    },
+    "rollback": {
+      "external_metadata": {
+        "branch": "rollback",
+        "external_step": 10,
+        "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "phase": "final",
+        "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+        "seed": 20261129
+      },
+      "model_format": "compact_lora",
+      "path": "seed_20261129/checkpoints/rollback/final.pt",
+      "sha256": "34213e94cb2476552a906be76c5d844463d7113a24c6e719f66132bb4f97a83c",
+      "sidecar_sha256": "bf1089b35bb3aebf9071039c104cf81fd7e74999153cd5731040efbde5783201",
+      "size_bytes": 1902398
+    }
+  },
+  "clean_external_step": 6,
+  "comparison_environment": {
+    "array_comparison": "numpy.array_equal with dtype/shape checks",
+    "numpy": "2.5.5",
+    "tensor_comparison": "torch.equal with dtype/shape/layout checks",
+    "torch": "2.5.1+cpu"
+  },
+  "components": {
+    "checkpoint_version": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "data_cursor": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "model": {
+      "compared": {
+        "scalar_leaves": 5,
+        "tensor_elements": 460832,
+        "tensor_leaves": 121
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "model_format": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "optimizer": {
+      "compared": {
+        "scalar_leaves": 132
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "optimizer_step": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "rng": {
+      "compared": {
+        "array_leaves": 1,
+        "scalar_leaves": 632,
+        "tensor_elements": 5056,
+        "tensor_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "scheduler": {
+      "compared": {
+        "scalar_leaves": 7
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    }
+  },
+  "core_state_equal": true,
+  "created_utc": "2026-11-30T00:40:25.181174+00:00",
+  "data_cursor": 12,
+  "excluded_top_level_fields": [
+    "extra"
+  ],
+  "external_clock_difference": 4,
+  "input_hashes": {
+    "config.json": "12ea1430982e553a48c3d248dd849b1ca1032510cabb43c802d96b9e1503cd86",
+    "manifest.json": "510781fcaa61dc20664ab2036fb4e2b202ba9e2c97f56c4cce18fbab4f01ffd6"
+  },
+  "limitations": [
+    "This checks saved core-state equality at one matched replay length, not every intermediate transition.",
+    "This is evidence about replay implementation, not capability recovery or equal total compute.",
+    "External branch/phase/budget metadata is intentionally excluded from state equality and reported separately.",
+    "Frozen base weights are not loaded here: their recorded identity and SHA-256 must match exactly; all saved adapter tensors and buffers are compared.",
+    "No optimizer updates occurred during this replay segment; it does not exercise replay of nonzero Adam state."
+  ],
+  "lineages": {
+    "clean": {
+      "path": "seed_20261129/clean_lineage.json",
+      "sha256": "36fc49d1e461a08f32ee1ec5a38c7f5985bffe57d66de9e4cb5dab871acb5a12",
+      "source_checkpoint_sha256": "e4fadceb2e647f1e8eb69eb4b2f1fa5e94e9a33aefd6f666f9a2e1c2ac870b89"
+    },
+    "rollback": {
+      "path": "seed_20261129/rollback_lineage.json",
+      "sha256": "29cc7c90dde35894f94c0218a64245b2bbdce07858a8c4429da990734a32ee73",
+      "source_checkpoint_sha256": "e4fadceb2e647f1e8eb69eb4b2f1fa5e94e9a33aefd6f666f9a2e1c2ac870b89"
+    }
+  },
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "nonempty_optimizer_state": false,
+  "optimizer_step": 0,
+  "optimizer_updates_after_prefix": 0,
+  "replayed_rounds_after_prefix": 4,
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "rollback_external_step": 10,
+  "run_id": "20261129T235503Z-integration-99b27109",
+  "run_stage": "integration",
+  "seed": 20261129,
+  "status": "pass"
+}

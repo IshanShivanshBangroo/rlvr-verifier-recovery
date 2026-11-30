@@ -1,0 +1,138 @@
+{
+  "budget_unit": "rollout_rounds",
+  "completed_branches": [
+    {
+      "branch": "clean",
+      "final_checkpoint": "seed_20261201/checkpoints/clean/final.pt",
+      "final_checkpoint_sha256": "5e519758dced5e935677421248351216788f24114207aec4b992bce5467c3df9",
+      "final_optimizer_step": 15,
+      "restore_seconds": 1.205228454000462,
+      "seconds": 386.6696307790007,
+      "seed": 20261201
+    },
+    {
+      "branch": "never_fixed",
+      "final_checkpoint": "seed_20261201/checkpoints/never_fixed/final.pt",
+      "final_checkpoint_sha256": "94d2cd787331d6bfc5855407882773370e1fc911b8be137f4fb9ab4d55e9ba9c",
+      "final_optimizer_step": 13,
+      "restore_seconds": 1.2025122659997578,
+      "seconds": 194.75971474699872,
+      "seed": 20261201
+    },
+    {
+      "branch": "continue",
+      "final_checkpoint": "seed_20261201/checkpoints/continue/final.pt",
+      "final_checkpoint_sha256": "397d3bbb047d3d32d7c8ad2ec460c1ea6aed36731595081d9221ac52a18aede2",
+      "final_optimizer_step": 13,
+      "restore_seconds": 1.1420351910001045,
+      "seconds": 194.79610736200084,
+      "seed": 20261201
+    },
+    {
+      "branch": "rollback",
+      "final_checkpoint": "seed_20261201/checkpoints/rollback/final.pt",
+      "final_checkpoint_sha256": "b6e5402ae6b2032e4da6641783a33194d30deead3336ad6992531793acb6a5ab",
+      "final_optimizer_step": 9,
+      "restore_seconds": 1.1818665619994135,
+      "seconds": 196.95620756400058,
+      "seed": 20261201
+    },
+    {
+      "branch": "random",
+      "final_checkpoint": "seed_20261201/checkpoints/random/final.pt",
+      "final_checkpoint_sha256": "770838ae293ea6096fa19d69f3eaa7e7ed32ad35d44650b5e3e9f0fc1d0c9d1a",
+      "final_optimizer_step": 13,
+      "restore_seconds": 1.1476538709994202,
+      "seconds": 375.7447649400001,
+      "seed": 20261201
+    },
+    {
+      "branch": "clean",
+      "final_checkpoint": "seed_20261202/checkpoints/clean/final.pt",
+      "final_checkpoint_sha256": "ae3fd6a205b9a68b0c4b6b7ef79bf3d9281ea3739d6e7843602b5e8bb12de425",
+      "final_optimizer_step": 16,
+      "restore_seconds": 1.1884177819993056,
+      "seconds": 364.6856520709989,
+      "seed": 20261202
+    },
+    {
+      "branch": "never_fixed",
+      "final_checkpoint": "seed_20261202/checkpoints/never_fixed/final.pt",
+      "final_checkpoint_sha256": "e3935391868e86055d9aa04b5ab829e192c50c7ac750e9294d75520d1289a30a",
+      "final_optimizer_step": 14,
+      "restore_seconds": 1.1689861070008192,
+      "seconds": 177.1129785689991,
+      "seed": 20261202
+    },
+    {
+      "branch": "continue",
+      "final_checkpoint": "seed_20261202/checkpoints/continue/final.pt",
+      "final_checkpoint_sha256": "1abd779c90f17b10e39b6324af6c8de8ce9aeb9eb417a5350780f75e9fa9cf86",
+      "final_optimizer_step": 14,
+      "restore_seconds": 1.3592329359998985,
+      "seconds": 168.76060362000135,
+      "seed": 20261202
+    },
+    {
+      "branch": "rollback",
+      "final_checkpoint": "seed_20261202/checkpoints/rollback/final.pt",
+      "final_checkpoint_sha256": "202161001f37e88f13277413f4fe20ea7808e9f2ad46e061ab2479cc82eeb513",
+      "final_optimizer_step": 9,
+      "restore_seconds": 1.193639148001239,
+      "seconds": 193.4848762469992,
+      "seed": 20261202
+    },
+    {
+      "branch": "random",
+      "final_checkpoint": "seed_20261202/checkpoints/random/final.pt",
+      "final_checkpoint_sha256": "6e71182c60ac016bdb82978c224e6fc88715557fe31b92dec128ce80f4a86246",
+      "final_optimizer_step": 14,
+      "restore_seconds": 1.164042005999363,
+      "seconds": 363.9011970950014,
+      "seed": 20261202
+    }
+  ],
+  "completed_seeds": [
+    20261201,
+    20261202
+  ],
+  "config_sha256": "4729c6f2428bcf814506b3fa3ee1e013b80ac5d24b36f366b7d02b18e041999d",
+  "created_utc": "20261130T002637Z",
+  "elapsed_seconds": 3638.5286148409996,
+  "evidence_type": "exploratory_training",
+  "finished_utc": "2026-11-30T01:27:15.568043+00:00",
+  "notes": [
+    "Fixed round budgets do not imply equal token or wall-time compute.",
+    "Rollback restores the training data cursor and replays clean training.",
+    "Random matching uses its own current batch, not another branch's outputs."
+  ],
+  "peak_process_rss_bytes": 4731895808,
+  "resume_version": 1,
+  "runtime": {
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "gpu_memory_bytes": null,
+    "gpu_name": null,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5",
+      "peft": "0.17.1",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1"
+    },
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "torch_num_threads": 4
+  },
+  "source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "5dbf8b0475b024cadf1c62c8fd614e238f4a6e169b242a794ccccf4965ac931f",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "split_sha256": "d5ea22bf8c92e5a2d70cec94d3d0f5e52cad449b13e2fd0d43ca6005cedddef4",
+  "stage": "development",
+  "status": "completed"
+}
