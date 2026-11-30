@@ -1,0 +1,44 @@
+{
+  "status": "ready",
+  "ready": true,
+  "research_executed": false,
+  "created_utc": "2026-11-30T05:33:16.185544+00:00",
+  "checks": {
+    "declared_qualification_gates": "passed after recomputation from raw records",
+    "precision": {
+      "paired_difference_variance_upper_bound": 1.0,
+      "planned_half_width": 0.05,
+      "normal_approximation_minimum": 1537,
+      "frozen_questions_per_task": 2048,
+      "basis": "Worst-case paired-difference variance, not qualification contrast discordance",
+      "limit": "Planning approximation within each training seed; actual interval width and coverage are not guaranteed."
+    },
+    "derived_baseline_provenance": {
+      "export_receipt_sha256": "0be8a277840ac062310363ce9a15c1d2c3f4f793233a4ab162aef55213c8952a",
+      "original_manifest_sha256": "d76009a11c39e77861e4756fb6da6a9d7c8e2b36640dbf40872262fd955a4e5a",
+      "retained_files": 17
+    },
+    "all_prior_identity_separation": {
+      "prior_unique_pairs": 1568,
+      "proposed_unique_pairs": 4768,
+      "overlap": 0,
+      "identity_files_sha256": {
+        "/content/rlvr-recovery-followup/data/qualification_prior/tasks.json": "e24f2718152d4c51a9c96e7bf21d18192d663b84722350dd612d9aa9134802df",
+        "/content/rlvr-verifier-recovery-t4/results/qualification_training_t4/20261130T033115Z-development-33bc4814/splits.json": "3cd1915a25bd9674e35440137267388b6de128a305681350e118d1171fa17cb3",
+        "/content/rlvr-recovery-followup/data/qualification_prior/cpu_fresh_64/tasks.json": "41ecab866372d0c745edef1bb0cab0414c67e8123c113da0e23e44ea3d524189"
+      }
+    }
+  },
+  "frozen_directory": "/content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen",
+  "run_command": "python /content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/scripts/run_experiment.py --config /content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/config.json --confirmatory",
+  "note": "Both the stronger declared gates and legacy evidence checks passed; no research run was executed.",
+  "scientific_source_hashes": {
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a"
+  },
+  "preparation_script_sha256": "36171774101d073d9ef82e8ebc62cff2e83c167d6a3701fd8cc1aea3f756204d",
+  "future_precision_addendum_sha256": "45588e8c110cb385243c54ab71dda8a38ec0f2d08cc4b99b629a316b201915bc"
+}

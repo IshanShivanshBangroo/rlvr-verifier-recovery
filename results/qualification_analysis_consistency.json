@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "scope": "Declared gate decisions, every seed result, assignment opportunities, training segments, and inventory checks",
+  "sources": {
+    "results/qualification_analysis_t4/qualification_analysis.json": "fa6182d7f29bfd4c3326ea41caa740418ab91b2c10ab41bec40455f49daef541",
+    "results/qualification_analysis_t4_local/qualification_analysis.json": "dcb0b900a56dcad7be1502b82bd6734c980fcfe92fd51e011d93067ede568932"
+  },
+  "counts_and_decisions_exact": true,
+  "floating_tolerance": 1e-12,
+  "retained_floating_differences": [
+    {
+      "path": "seed_results[0].contrasts.decimal_addition.initial_minus_faulty.strict_correct.discordance_one_sided_95_upper",
+      "colab": 0.24058961490738023,
+      "local": 0.2405896149073802,
+      "absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "path": "seed_results[0].contrasts.decimal_addition.initial_minus_faulty.numeric_correct.discordance_one_sided_95_upper",
+      "colab": 0.24058961490738023,
+      "local": 0.2405896149073802,
+      "absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "path": "seed_results[0].reliable_comparisons.pre_fault_minus_faulty.format_ok.discordance_one_sided_95_upper",
+      "colab": 0.02951304960703993,
+      "local": 0.029513049607039925,
+      "absolute_difference": 3.469446951953614e-18
+    },
+    {
+      "path": "seed_results[0].reliable_comparisons.clean_minus_faulty.format_ok.discordance_one_sided_95_upper",
+      "colab": 0.02951304960703993,
+      "local": 0.029513049607039925,
+      "absolute_difference": 3.469446951953614e-18
+    },
+    {
+      "path": "seed_results[1].contrasts.decimal_addition.initial_minus_faulty.strict_correct.discordance_one_sided_95_upper",
+      "colab": 0.23640988238408384,
+      "local": 0.23640988238408378,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "seed_results[1].contrasts.decimal_addition.initial_minus_faulty.numeric_correct.discordance_one_sided_95_upper",
+      "colab": 0.23640988238408384,
+      "local": 0.23640988238408378,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "seed_results[1].reliable_comparisons.pre_fault_minus_faulty.format_ok.discordance_one_sided_95_upper",
+      "colab": 0.029225153539039064,
+      "local": 0.02922515353903906,
+      "absolute_difference": 3.469446951953614e-18
+    },
+    {
+      "path": "seed_results[1].reliable_comparisons.clean_minus_faulty.format_ok.discordance_one_sided_95_upper",
+      "colab": 0.029225153539039064,
+      "local": 0.02922515353903906,
+      "absolute_difference": 3.469446951953614e-18
+    }
+  ],
+  "note": "Independent analyses ran in Colab and locally. The recorded differences are beta-quantile floating-point rounding only."
+}

@@ -1,0 +1,18 @@
+{
+  "archive_name": "rlvr_t4_followup_code.zip",
+  "archive_sha256": "a1b9d065be2b18c98c7a6a9b1f54eda89d95ab702da6f8e78989b2ee5dd80211",
+  "archive_bytes": 268516,
+  "root_folder": "rlvr-recovery-followup",
+  "base_git_commit": "dc379f140ecbce52dd5f1662df5a57594dd5063c",
+  "manifest_sha256": "81f055b05c4190d31fecb332351907ae778d67f1d2bc6d619af38f37f2402419",
+  "files_including_manifest": 83,
+  "scientific_sources_match_original_qualification_package": true,
+  "copied_identity_sources": {
+    "data/qualification_prior/cpu_fresh_64/tasks.json": {
+      "git_commit": "dc379f140ecbce52dd5f1662df5a57594dd5063c",
+      "source_path": "results/qualification/qwen05b_fresh_64x8_cap32/tasks.json",
+      "sha256": "41ecab866372d0c745edef1bb0cab0414c67e8123c113da0e23e44ea3d524189"
+    }
+  },
+  "scope": "Code, configuration, documentation, licenses and generated development question identities only. No experimental results, checkpoints, model weights or git metadata."
+}

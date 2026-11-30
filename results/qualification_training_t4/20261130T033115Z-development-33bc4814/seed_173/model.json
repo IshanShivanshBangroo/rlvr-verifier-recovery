@@ -1,0 +1,22 @@
+{
+  "cuda": "13.0",
+  "device": "cuda",
+  "dtype": "float32",
+  "gpu": "Tesla T4",
+  "gradient_checkpointing": true,
+  "gradient_checkpointing_use_reentrant": false,
+  "lora_rank": 8,
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "packages": {
+    "huggingface-hub": "0.36.0",
+    "numpy": "2.4.6",
+    "peft": "0.17.1",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1"
+  },
+  "parameters": 494573440,
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "trainable_parameters": 540672
+}

@@ -1,0 +1,10 @@
+{
+  "data_policy": "full_state_replay",
+  "external_start": 35,
+  "post_discovery_budget_rounds": 0,
+  "restore_seconds": 6.543260638999982,
+  "restored_data_cursor": 280,
+  "restored_optimizer_step": 17,
+  "source_checkpoint": "seed_271/checkpoints/faulty.pt",
+  "source_sha256": "15288cee23e95996f4e89a48f2c35678d10dee43d004cc4d3db8fdbc9611ff92"
+}

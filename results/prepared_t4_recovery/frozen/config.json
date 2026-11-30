@@ -1,0 +1,48 @@
+{
+  "branches": [
+    "clean",
+    "never_fixed",
+    "continue",
+    "rollback",
+    "random"
+  ],
+  "checkpoint_every": 10,
+  "clean_steps": 5,
+  "compact_checkpoints": true,
+  "data": {
+    "dev_n": 32,
+    "screen_n": 128,
+    "seed": 871032,
+    "test_n": 2048,
+    "train_n": 512
+  },
+  "development_gate_path": "/content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/gate.json",
+  "device": "cuda",
+  "eval_every": 10,
+  "eval_generation_batch_size": 16,
+  "eval_limit": null,
+  "eval_max_new_tokens": 32,
+  "fault_steps": 30,
+  "generation_batch_size": 4,
+  "group_size": 8,
+  "learning_rate": 0.0001,
+  "lora_rank": 8,
+  "max_new_tokens": 32,
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "prompt_style": "fewshot",
+  "prompts_per_step": 8,
+  "protocol_path": "/content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/protocol.md",
+  "protocol_sha256": "f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee",
+  "recovery_steps": 30,
+  "resume_every": 5,
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "screen_samples": 8,
+  "screen_threshold": 7,
+  "seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "stage": "research",
+  "update_microbatch_size": 1
+}

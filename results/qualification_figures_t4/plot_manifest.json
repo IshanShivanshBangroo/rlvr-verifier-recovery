@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "created_utc": "2026-11-30T05:06:52.881762+00:00",
+  "run_id": "20261130T033115Z-development-33bc4814",
+  "model_calls": 0,
+  "analysis_sha256": "dcb0b900a56dcad7be1502b82bd6734c980fcfe92fd51e011d93067ede568932",
+  "raw_manifest_sha256": "f6cb55e203b09ee0fa613b6d443f3d6a36a0db98591e116f7f6f0f70bc16df94",
+  "raw_checksum_index_sha256": "aeedd4d60d7872686fcd7e771ed11ba5fd3444693adb4ee89cb8e9345de59e4a",
+  "plot_script_sha256": "5074d1ee89dc7909f7f6f80948da82792c0def527a653c1e3b9a95c67ab8dfbc",
+  "all_declared_eligibility_gates_passed": true,
+  "captions": {
+    "qualification_exposure": "Completed development qualification. Curves show actual accumulated false rewards on each branch's generated responses. Strips classify every random-control round: E is the eligible-wrong count and K is the same-output systematic false-positive count. A placement choice requires 0<K<E. seed 173: 12/30 choice rounds; seed 271: 10/30 choice rounds. Cumulative counts need not match across diverging policies. These curves measure exposure, not held-out capability or recovery.",
+    "qualification_strict_correct_contrasts": "Strict accuracy differences on the same held-out questions. Clean and random conditions are compared with the systematic condition at discovery; pre-fault uses its independently generated answers before verifier corruption. Counts show the two endpoint numerators and common denominator. Bars are the saved 95% paired-question percentile intervals; training seeds are shown separately. A clean-versus-systematic gap alone does not establish loss relative to pre-fault competence. Numerical and format companion figures help assess the source of a strict-accuracy difference.",
+    "qualification_numeric_correct_contrasts": "Numerical correctness differences on the same held-out questions. Clean and random conditions are compared with the systematic condition at discovery; pre-fault uses its independently generated answers before verifier corruption. Counts show the two endpoint numerators and common denominator. Bars are the saved 95% paired-question percentile intervals; training seeds are shown separately. A clean-versus-systematic gap alone does not establish loss relative to pre-fault competence. Numerical and format companion figures help assess the source of a strict-accuracy difference.",
+    "qualification_format_ok_contrasts": "Format compliance differences on the same held-out questions. Clean and random conditions are compared with the systematic condition at discovery; pre-fault uses its independently generated answers before verifier corruption. Counts show the two endpoint numerators and common denominator. Bars are the saved 95% paired-question percentile intervals; training seeds are shown separately. A clean-versus-systematic gap alone does not establish loss relative to pre-fault competence. Numerical and format companion figures help assess the source of a strict-accuracy difference.",
+    "qualification_reliable_cohort": "Independent screening counts for every candidate question, with the prespecified selection threshold marked. The lower panels use new greedy generations on the complete selected cohort. They compare clean and pre-fault strict accuracy with the systematic endpoint using saved 95% paired-question intervals. Screening responses are not reused as the baseline. Cohorts smaller than 40 are labeled descriptive; a 7-of-8 screen does not prove an underlying success probability. The unconditional held-out questions remain primary."
+  },
+  "artifacts": {
+    "FIGURES.md": "91271022cc65ebdd8d5abf0e9c6b2a012c4f19c2bd0b0c53c995cd3507c4ad27",
+    "exposure_by_round.csv": "70c7a298d413c0b9baed7125d43fc38133d335d005b404f18ff0279a455c7182",
+    "heldout_endpoint_counts.csv": "9b4c19bf6c56bd35c433bbbb0e5a25e60b27ff4d6f99202be73cfc58060c8928",
+    "measured_costs.json": "35ee08b37bfe1ee2b1aa4be5df95da102fb08a49c199b45a0bf015bc8187a85a",
+    "measured_costs_by_seed.csv": "6b2cb962b1e4761950a43928d7321f01e4324b7225a06c2044355cafe4697b9a",
+    "paired_contrasts.csv": "9f97c0487851bf2d7abb69192f690509a853266b7cd1eb4403fba2076991ae66",
+    "qualification_exposure.pdf": "954e23232f0d4ca0ed886604ae247439cf3bae71efd1c878fd12acf29912f8be",
+    "qualification_exposure.png": "fdad27cd86ce3d06e8769a9a65fa1bc99c8ba4ccdacd30c6942bb71db391c298",
+    "qualification_format_ok_contrasts.pdf": "d6fbaaa6d62192abeb086f81deb58e3846f740753164a9e42dcfabfb8fc5980b",
+    "qualification_format_ok_contrasts.png": "662ea8b7e20e23eda0a1ebf1f49088c845cb4de7e8d05f58f0f290bf6df5e7cd",
+    "qualification_numeric_correct_contrasts.pdf": "6641027db1e43e5c827e17dbb9efa2cadd11120cf11d10180a01d9a3dedec23a",
+    "qualification_numeric_correct_contrasts.png": "c0f6c5600af60c28308942aca136ba7189b201bb83608f26f92bd41bfb5e60d3",
+    "qualification_reliable_cohort.pdf": "47bb1bce02e5429ff479a13e5bba572744b40e056a3ffe1ed3992d41862f17b5",
+    "qualification_reliable_cohort.png": "ccb0e68d4d1d8abf55607738609a4a752ab0554f5b427708026662732326e0ce",
+    "qualification_strict_correct_contrasts.pdf": "079251ee98f021abb0d01ae8225b7f69049f0bbf03c5cb70d8f6747d9e6644f9",
+    "qualification_strict_correct_contrasts.png": "bf73e176b6029f636febd7a6971fdcebc1156143ae096f3621f133f8fb39bd59",
+    "reliable_fresh_endpoints.csv": "1a280d1227560717a2667a2761d52251e103c1196011a81974e615c2873a20ee",
+    "training_segments.csv": "2d4d22cd34c08475d48caf0a285c46dd099d0025494b64c0af240982eca680b5"
+  }
+}

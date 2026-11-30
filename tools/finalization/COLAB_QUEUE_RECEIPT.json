@@ -1,0 +1,15 @@
+{
+  "observed_date": "2026-11-30",
+  "observation": "Active monitor cell12 running; separate finalization cell13 visibly pending.",
+  "research_run_id": "20261130T053915Z-research-4cdace5f",
+  "last_observed_seed": 1173,
+  "last_observed_branch": "random",
+  "last_observed_external_step": 49,
+  "archive_name": "rlvr_finalization_tools_20261130.zip",
+  "archive_bytes": 38547,
+  "archive_sha256": "c1a44253050c77a29c9e43f55b47f373ce52aae60e40b12a50fd94e0b3209570",
+  "extract_path": "/content/rlvr-finalization-tools-20261130",
+  "output_path": "/content/rlvr-finalization-output-20261130",
+  "final_audit_status": "pending_training_completion",
+  "scope": "Queue observation does not certify final execution or analysis success."
+}

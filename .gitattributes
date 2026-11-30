@@ -1,0 +1,2 @@
+# Python's CSV writer emits CRLF; retain the generated evidence bytes and hashes.
+*.csv whitespace=cr-at-eol

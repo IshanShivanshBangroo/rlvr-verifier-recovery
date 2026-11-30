@@ -1,0 +1,95 @@
+{
+  "kind": "planning_projection_not_an_experimental_result",
+  "model_calls": 0,
+  "source_run": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results/qualification_training_t4/20261130T033115Z-development-33bc4814",
+  "source_manifest_sha256": "f6cb55e203b09ee0fa613b6d443f3d6a36a0db98591e116f7f6f0f70bc16df94",
+  "source_resume_sha256": "ef79c702906aea1ed425802e1e4237d0a89cea35c91e45f6f5713ae21c4eb662",
+  "future_template_sha256": "f66dada3b74fa288780caece191d36f48e81964e365f8473dbf2e2900aa012f7",
+  "estimator_sha256": "8a3f56d1808af5ece71a088ec3d388324372db722d1709278ec3a08f06447ada",
+  "observed_design": {
+    "rounds_per_seed": 95,
+    "evaluation_points_per_seed": 8,
+    "resume_checkpoint_saves_per_seed": 30,
+    "scientific_checkpoint_saves_per_seed": 5,
+    "branch_restores_per_seed": 3
+  },
+  "future_design": {
+    "rounds_per_seed": 245,
+    "evaluation_points_per_seed": 31,
+    "resume_checkpoint_saves_per_seed": 64,
+    "scientific_checkpoint_saves_per_seed": 23,
+    "branch_restores_per_seed": 5
+  },
+  "measured": {
+    "training_rounds": 190,
+    "training_responses": 12160,
+    "optimizer_updates": 117,
+    "training_seconds": 1787.3864584650005,
+    "generation_seconds": 1440.8673518460007,
+    "update_seconds": 346.43701282000166,
+    "mean_round_seconds": 9.407297149815792,
+    "round_seconds_range": [
+      6.817394160000276,
+      16.375419919000024
+    ],
+    "unique_evaluation_calls": 16,
+    "evaluation_responses": 9800,
+    "evaluation_seconds": 534.8537413929998,
+    "mean_evaluation_call_seconds": 33.42835883706249,
+    "greedy_seconds_per_response": 0.0545769123870408,
+    "mean_reliable_questions": 100.5,
+    "active_committed_seconds": 3136.9806747370003,
+    "mean_empty_branch_checkpoint_seconds": 7.257564219499841,
+    "mean_restore_seconds": 7.307667079666733,
+    "hardware": {
+      "cuda_available": true,
+      "cuda_device_count": 1,
+      "gpu_memory_bytes": 15637086208,
+      "gpu_name": "Tesla T4",
+      "packages": {
+        "huggingface-hub": "0.36.0",
+        "numpy": "2.4.6",
+        "peft": "0.17.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.1"
+      },
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "torch_num_threads": 1
+    }
+  },
+  "inferred_current_overhead_seconds": {
+    "screening": 242.67239610037907,
+    "remaining_model_and_other": 20.192580935631668
+  },
+  "future": {
+    "seeds": 3,
+    "training_rounds": 735,
+    "training_responses": 47040,
+    "evaluation_calls": 93,
+    "required_test_responses": 380928,
+    "expected_reliable_responses": 9346.5,
+    "screening_responses": 3072,
+    "checkpoint_saves": 261,
+    "components_seconds": {
+      "training": 6914.363405114606,
+      "greedy_evaluation": 21299.977193396157,
+      "screening": 364.0085941505686,
+      "checkpoint_saves": 1894.2242612894584,
+      "branch_restoration": 109.615006195001,
+      "model_loading_and_remaining_overhead": 30.2888714034475
+    },
+    "total_seconds": 30612.47733154924,
+    "total_hours": 8.503465925430344
+  },
+  "assumptions": [
+    "Same T4, software, batching and comparable answer lengths/update activity.",
+    "Evaluation time is counted once per seed/branch/checkpoint, not once per repeated summary row.",
+    "Reliable-cohort size uses the observed mean; future screening selection is not yet known.",
+    "Screening time is inferred from measured stochastic-generation throughput, not separately timed.",
+    "Checkpoint-save cost is estimated from two zero-round continue branches; larger logs can add overhead.",
+    "Model/loading residual is inferred after measured and estimated components, not directly instrumented.",
+    "Drive upload/download, interruptions, quota loss and extra audits are excluded.",
+    "These are point projections, not confidence intervals or guaranteed completion times."
+  ]
+}

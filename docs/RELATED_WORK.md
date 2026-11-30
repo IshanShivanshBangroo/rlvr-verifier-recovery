@@ -1,10 +1,62 @@
-# Related work and the remaining question
+# Related work and the research contribution
+
+Updated 30 November 2026, America/New_York. The papers below were reopened during the current review. This is a focused comparison, not an exhaustive priority claim. The earlier review is retained at the end as a dated record.
+
+## The question this project can answer
+
+After a known numerical verifier fault is permanently corrected, does continued training or restoration of the complete last-clean training state give higher independently checked arithmetic accuracy after the same additional rollout rounds?
+
+The potential contribution is empirical evidence about this choice. Rollback is an existing operational response, not a new algorithm introduced here. Numerical verifier faults, corrective feedback and post-corruption persistence have already been studied. The current comparison must therefore be positioned as a controlled extension of that work.
+
+The frozen T4 study uses one small model, one numerical fault rule, one repair time and three training seeds. Its primary uncertainty concerns sampled questions conditional on those trained policy pairs. This supports a case-specific comparison; it does not establish a general recovery law, a validated predictor, or expected performance on another training seed or model. Completion and audit status are maintained in [ACTIVE_T4_STUDY.md](ACTIVE_T4_STUDY.md). This literature review does not certify that the study is complete.
+
+## Closest verified comparisons
+
+| Study | What it establishes | Relation to the current comparison |
+|---|---|---|
+| Egashira et al., *Delay, Plateau, or Collapse* [1] | Arithmetic RLVR experiments include asymmetric numerical false positives in Section 4.4 and alternating imperfect and exact verification in Section 4.6. Error structure and correction frequency matter. | The numerical fault and access to exact feedback after faulty updates are prior work. Permanent correction versus complete last-clean-state restoration is a narrower operational comparison than periodic verifier alternation. |
+| Lu et al., *Online Environment Repair for Coding Agents* [2] | Section 6.3 starts a repair intervention from an already corrupted checkpoint. Training exploitation falls rapidly, while exploitation on unpatched held-out coding environments persists. | Mid-training repair and post-corruption persistence are not unstudied. The present project differs in its arithmetic setting, exact evaluation and direct full-state rollback arm. This November 2026 paper belongs in the final comparison. |
+| Shao et al., *Spurious Rewards* [3] | Nonzero random rewards can improve some Qwen models, with substantial dependence on the model and optimization setup. | Active random training is a meaningful control. Their Bernoulli rewards differ from preserving correct rewards while randomly assigning matched false positives. The current online control matches a counterfactual on its own responses, not the realized exposure of another trained arm. |
+| Cai et al., *Reinforcement Learning with Verifiable yet Noisy Rewards under Imperfect Verifiers* [4] | Develops learning corrections for a stochastic reward channel. Section 3.1 states class-conditional independence assumptions and discusses content-dependent violations. | Correction during noisy training is established. The present deterministic answer-dependent fault and later checkpoint choice pose a different empirical question. The theory does not guarantee recovery in this experiment. |
+| Moya, Thornley and Lin, *Verifier Errors in RLVR* [5] | Shows limits of detecting accepted errors from verifier feedback alone and uses independent correctness audits to correct learning. | Independent checking is a study safeguard, not a new contribution by itself. This project tests a particular checkpoint decision rather than resolving the general feedback limitation. |
+| Nikishin et al., *The Primacy Bias in Deep Reinforcement Learning* [6] | Studies persistent effects of early experience and periodic partial agent resets. | Partial reinitialization differs from restoring a historical model, optimizer, scheduler, random state and data cursor. The paper motivates attention to training history; it does not establish the mechanism behind any effect observed here. |
+
+No direct comparison of the same full-state strategies was identified in these papers. That statement is limited to the inspected work. Do not claim the first study of recovery, repair, numerical faults, independent audits, or rollback in RLVR.
+
+## Interpretation required by the design
+
+Full-state rollback restores random state and data order as well as model and optimizer state. Under exact replay, rollback at external round 65 should match clean training at round 35. Checking that identity validates the implementation. It is not an additional finding that rollback recovers better than continuation.
+
+The two strategies retain different training histories. Their equal post-discovery rollout rounds do not equalize token counts, optimizer updates, wall time or cumulative useful experience. The endpoint comparison estimates the effect of choosing the complete strategy. An explanation involving weights alone, optimizer state alone or replayed examples requires separate ablations.
+
+A clean-minus-faulty accuracy gap can arise because faulty training improves less, even when it does not lose pre-fault competence. Claims of capability regression therefore require the independent pre-fault measurements as well as the clean comparator. Recovery time is subject to the frozen discovery gate. A failed gate must not be bypassed by choosing another metric or a favorable checkpoint.
+
+## Suggested final positioning
+
+We provide a reproducible controlled comparison of continuation and complete-state rollback after a systematic numerical verifier fault. The evaluation separates clean-control gaps from loss of pre-fault competence, retains a random-error control, and reports conditional question uncertainty and actual resource use. Conclusions apply to the tested model, error rule and training schedule.
+
+This statement describes the intended contribution. It must be paired with the actual completed results and limitations, once verified. A null result is retained. A broader recovery rule would require separately specified replication across settings and independent evaluation of the rule.
+
+## Current primary sources
+
+1. Egashira et al. 2026. *Delay, Plateau, or Collapse: Evaluating the Impact of Systematic Verification Error on RLVR*. [Full text, v2](https://arxiv.org/html/2605.02909v2). See Sections 4.4 and 4.6.
+2. Lu et al. 2026. *Online Environment Repair for Coding Agents*. Submitted 24 November 2026. [Full text, v1](https://arxiv.org/html/2611.32037v1). See Section 6.3 and Table 3.
+3. Shao et al. 2026. *Spurious Rewards: Rethinking Training Signals in RLVR*. [Full text, v2](https://arxiv.org/html/2506.10947v2). See Section 2.2 and Appendix B.
+4. Cai et al. 2026 revision. *Reinforcement Learning with Verifiable yet Noisy Rewards under Imperfect Verifiers*. [Full text, v5](https://arxiv.org/html/2510.00915v5). See Section 3.1.
+5. Moya, Thornley and Lin. 2026. *Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control*. [Author full text](https://www.elliott-thornley.com/src/writing/verifier-errors-rlvr/), [arXiv record](https://arxiv.org/abs/2609.35677).
+6. Nikishin et al. 2022. *The Primacy Bias in Deep Reinforcement Learning*. ICML. [Primary paper](https://proceedings.mlr.press/v162/nikishin22a/nikishin22a.pdf).
+
+## Preserved earlier review
+
+The following is the earlier literature record. Its access dates, model plans and implementation-stage statements describe that review, not current run status. Its numbered references belong to that record only. The current framing above supersedes any broader interpretation of its novelty language.
+
+## Related work and the remaining question
 
 Literature check updated 30 November 2026 (UTC; 29 November in America/New_York). This note separates findings in prior papers from experiments in this repository. It is a focused search, not evidence that no other study exists.
 
 The project asks whether continuing from an affected policy or restoring its last clean training state gives better recovery after a systematic verifier error is permanently removed. The comparison includes retained performance on an independently evaluated task that never receives training rewards.
 
-## Closest studies
+### Closest studies
 
 | Study | Relevant evidence | Relation to this project |
 | --- | --- | --- |
@@ -20,13 +72,13 @@ The result in Lu et al. matters for the final framing. In its Mid-Extinction exp
 
 Moya et al. also provides a small-compute precedent. Its language-model experiment uses Qwen2-0.5B with LoRA, two prompts and eight responses per prompt, 20 RL rounds, and five seeds. Its supervised initialization creates both correct and exploitable response modes. That setup is different from our pretrained arithmetic policy and does not guarantee that a short arithmetic run will expose an informative deficit [2].
 
-## Method choices
+### Method choices
 
 The group-relative comparison follows the idea introduced in DeepSeekMath [6]. Our implementation uses one fresh on-policy batch per update, a fixed KL coefficient of zero, and response-length-normalized token log probabilities. It does not reproduce every element of the original GRPO system, DAPO, or the upstream verifier-noise experiments. Length normalization can matter, as discussed by Liu et al. [7], so this objective must stay fixed across the comparison.
 
 The current model list uses pinned public Qwen2.5-Instruct and SmolLM2-Instruct checkpoints [8, 9]. Multiple sizes of Qwen are useful for continuity with the midterm but do not constitute independent model families. The smallest SmolLM2 model can check execution; it becomes a research model only if it passes the same competence and fault-exposure checks as the others. Open weights do not imply free hosted compute or useful arithmetic accuracy.
 
-## Claims that remain open
+### Claims that remain open
 
 - Does the numerical fault cause an actual decline in previously demonstrated competence, a gap in further learning, or neither?
 - After exact verification is restored, does continuation close the gap within the observed budget?
@@ -36,7 +88,7 @@ The current model list uses pinned public Qwen2.5-Instruct and SmolLM2-Instruct 
 
 The evidence may support a positive effect, a null effect, or an inconclusive comparison. No particular outcome or publication result is assured. Any novelty statement in the final report should describe the comparison actually completed and acknowledge the recent repair experiments above.
 
-## Sources
+### Sources
 
 1. Kazuki Egashira, Mark Vero, Jasper Dekoninck, Florian E. Dorner, Robin Staab, and Martin Vechev. 2026. *Delay, Plateau, or Collapse: Evaluating the Impact of Systematic Verification Error on RLVR*. COLM 2026. [arXiv:2605.02909](https://arxiv.org/abs/2605.02909), [conference PDF, v2 checked](https://arxiv.org/pdf/2605.02909), [official publication page](https://www.sri.inf.ethz.ch/publications/egashira2026delay), [earlier author-hosted paper](https://files.sri.inf.ethz.ch/website/papers/egashira2026delay.pdf), and [code](https://github.com/eth-sri/llm-verifier-noise). See Section 3 for reward saturation and Section 4 for the controlled experiments.
 2. Christian Moya, Elliott Thornley, and Guang Lin. 2026. *Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control*. [arXiv:2609.35677](https://arxiv.org/abs/2609.35677), [primary PDF, v1 checked](https://arxiv.org/pdf/2609.35677). Language-model settings and comparisons are in Appendix D.3.

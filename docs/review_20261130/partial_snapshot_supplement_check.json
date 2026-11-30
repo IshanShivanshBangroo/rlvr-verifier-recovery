@@ -1,0 +1,77 @@
+{
+  "status": "partial_saved_snapshot_only",
+  "not_primary_analysis": true,
+  "seed": 1173,
+  "snapshot_sha256": "b595262adca1db45aff8fc0b307674746abaf3ae2d7ac6da5ac27dad38241f64",
+  "screen": {
+    "screened_questions": 128,
+    "samples_per_question": 8,
+    "selection_threshold": 7,
+    "selected_questions": 106,
+    "screening_success_histogram": {
+      "0": 2,
+      "1": 1,
+      "2": 6,
+      "3": 4,
+      "4": 4,
+      "5": 2,
+      "6": 3,
+      "7": 13,
+      "8": 93
+    },
+    "all_selected_questions_retained_at_every_evaluation": true,
+    "selected_ids_sha256": "93316868276963a59090f3ce5f7e43b15513ef17842d3eb4638b4338d5498b0e",
+    "selection_success_probability_one_sided_95_lower_bounds": {
+      "7": 0.5293205913988683,
+      "8": 0.6876560219336321
+    },
+    "interpretation": "Operational sample-based screen; not proof that each selected question has at least 80 percent true success probability. Individual bounds are not simultaneous."
+  },
+  "fault_exposure": {
+    "rounds": 30,
+    "responses": 1920,
+    "false_rewards": 98,
+    "eligible_wrong_responses": 178,
+    "affected_questions": 23,
+    "mixed_correct_false_reward_groups": 15,
+    "choice_batches": 10,
+    "forced_positive_batches": 6,
+    "zero_false_reward_batches": 14,
+    "assignments_differ_from_systematic_batches": 0,
+    "informative_groups_erased": 12,
+    "spurious_contrast_groups_added": 1,
+    "optimizer_updates": 21
+  },
+  "clean_minus_faulty_at_discovery": {
+    "questions": 2048,
+    "left_correct": 1868,
+    "right_correct": 1823,
+    "left_only": 85,
+    "right_only": 40,
+    "difference_pp": 2.197265625,
+    "exploratory_paired_question_95ci_pp": [
+      1.123046875,
+      3.271484375
+    ],
+    "bootstrap_resamples": 9999,
+    "bootstrap_seed": 17863775274243009313,
+    "zero_width_empirical_interval": false,
+    "exact_mcnemar_p_descriptive": 7.028919966641756e-05
+  },
+  "pre_fault_minus_faulty_at_discovery": {
+    "questions": 2048,
+    "left_correct": 1841,
+    "right_correct": 1823,
+    "left_only": 142,
+    "right_only": 124,
+    "difference_pp": 0.87890625,
+    "exploratory_paired_question_95ci_pp": [
+      -0.68359375,
+      2.44140625
+    ],
+    "bootstrap_resamples": 9999,
+    "bootstrap_seed": 17863775274243009313,
+    "zero_width_empirical_interval": false,
+    "exact_mcnemar_p_descriptive": 0.2972431512974043
+  }
+}

@@ -1,0 +1,17 @@
+seed,branch,external_step,n,strict_correct,numeric_correct,format_ok
+173,clean,5,100,99,99,100
+173,clean,35,100,97,97,100
+173,continue,35,100,91,91,100
+173,initial,0,100,100,100,100
+173,random,5,100,99,99,100
+173,random,35,100,94,94,100
+173,shared_clean,5,100,99,99,100
+173,shared_fault,35,100,91,91,100
+271,clean,5,101,101,101,101
+271,clean,35,101,100,100,101
+271,continue,35,101,91,91,101
+271,initial,0,101,101,101,101
+271,random,5,101,101,101,101
+271,random,35,101,97,97,101
+271,shared_clean,5,101,101,101,101
+271,shared_fault,35,101,91,91,101

@@ -1,0 +1,209 @@
+{
+  "captured_resume_sha256": "ef79c702906aea1ed425802e1e4237d0a89cea35c91e45f6f5713ae21c4eb662",
+  "captured_sequence": 59,
+  "created_utc": "2026-11-30T04:26:07.642667+00:00",
+  "elapsed_seconds": 2.6902453910006443,
+  "files": {
+    "config.json": {
+      "bytes": 862,
+      "sha256": "70298e4190435e873ab5c879580a8c4db07e610c0233e68692f4f25b8517c7c8"
+    },
+    "manifest.json": {
+      "bytes": 3768,
+      "sha256": "8d9358a8c876c67fc213fda83530b86728225f9ed94ae71ee25892363f33a13f"
+    },
+    "resume.json": {
+      "bytes": 75502,
+      "sha256": "ef79c702906aea1ed425802e1e4237d0a89cea35c91e45f6f5713ae21c4eb662"
+    },
+    "resume_state_1.pt": {
+      "bytes": 6620217,
+      "sha256": "e8b729a13eac65ad920aed4b913d9070f75b4f94543dcfeed9c01354c46e45ff"
+    },
+    "seed_173/checkpoints/clean/final.json": {
+      "bytes": 191,
+      "sha256": "28af5e3c8a6e6b9f265682f103c6b4c12b51003eaae18558890072a96d967013"
+    },
+    "seed_173/checkpoints/clean/final.pt": {
+      "bytes": 6620217,
+      "sha256": "eea2a6bed1139ad7d0da1d602dab2d2a1d05bafde8423d4672dc5d923d266ad1"
+    },
+    "seed_173/checkpoints/continue/final.json": {
+      "bytes": 194,
+      "sha256": "094c806ce5464c95fc0514259f4772800e1ec8e236957b6878fbc4350048cf3e"
+    },
+    "seed_173/checkpoints/continue/final.pt": {
+      "bytes": 6620217,
+      "sha256": "d2b33cb0e973678ea7dd8a44d1b7a66945c51439413b828578c354603e88950d"
+    },
+    "seed_173/checkpoints/faulty.json": {
+      "bytes": 186,
+      "sha256": "63836a891c335124da53a728463825088e5cedb7229d0c2c41e0a53d19a0a749"
+    },
+    "seed_173/checkpoints/faulty.pt": {
+      "bytes": 6620217,
+      "sha256": "47f186810fbce9723659b29d163ea261e2eaad9e0da1636daee8ea9d520452dd"
+    },
+    "seed_173/checkpoints/index.json": {
+      "bytes": 1524,
+      "sha256": "fb7036a0945824e7f9a39b0c8e51c2015bdd7bc14855efe1448a6359e9d0c5e4"
+    },
+    "seed_173/checkpoints/pre_fault.json": {
+      "bytes": 189,
+      "sha256": "3e9391d3070d2b656a050a459c6e13fe1009f044aa134032ccfc5565681cf373"
+    },
+    "seed_173/checkpoints/pre_fault.pt": {
+      "bytes": 6620217,
+      "sha256": "3d3030cff8a1db1077f6f5dd0430d88905d906566c2d6a4523158427cd8856f6"
+    },
+    "seed_173/checkpoints/random/final.json": {
+      "bytes": 192,
+      "sha256": "15b9f742a61e63e7d1f356bf0df5023bd00b57caac8b6b802e012ccca594c164"
+    },
+    "seed_173/checkpoints/random/final.pt": {
+      "bytes": 6620217,
+      "sha256": "e4e60c47edf2f3bca15fe0cd6a4ddb8bf5cc0bcfc9af61059495b5bfca48ebc6"
+    },
+    "seed_173/clean_lineage.json": {
+      "bytes": 350,
+      "sha256": "bfaf3e8452b339a487324d506b3188a2eaa960904e303b0d2a93c432906db450"
+    },
+    "seed_173/continue_lineage.json": {
+      "bytes": 350,
+      "sha256": "271f7a597b7ccf89c55700bef14bec52b62a1f651a79a6ca888032bc177ae690"
+    },
+    "seed_173/evaluation_summary.jsonl": {
+      "bytes": 7730,
+      "sha256": "4f9131a93cf06d4d3e1d9f5202df6efe25c511e6315db9eb700058bbe03b6abe"
+    },
+    "seed_173/evaluations.jsonl": {
+      "bytes": 5404005,
+      "sha256": "ea67580d61b138b86c758ef0a3c75f087a20dfabe13b291cfe516c3e88e343cd"
+    },
+    "seed_173/model.json": {
+      "bytes": 581,
+      "sha256": "ded3b1db1ca35a0b4c22157212e4fbcd31a7912120e893a171ec3eda1302ed83"
+    },
+    "seed_173/random_lineage.json": {
+      "bytes": 350,
+      "sha256": "7ee99ff8334acb876d6b9d448efde859816ce0b9af296934a624d71cb335d022"
+    },
+    "seed_173/reliable_set.json": {
+      "bytes": 23420,
+      "sha256": "4ae47d550f75d31e7e72ad79715d4a4d6d6e729788105418a006b4d214747c93"
+    },
+    "seed_173/rollouts.jsonl": {
+      "bytes": 6775559,
+      "sha256": "dbdc5c2c1dfc2c68cc05003f5fd3af555d7c66d55546458e9efc8dddae9c740f"
+    },
+    "seed_173/screening.jsonl": {
+      "bytes": 1023498,
+      "sha256": "021dbf5c89eda84b958bc9a298197752cfa05b70c02dfc51dbbee70185eb4d31"
+    },
+    "seed_173/training_metrics.jsonl": {
+      "bytes": 73759,
+      "sha256": "0aa91279db150189921e08baed14e557171fcc2249743b7e3eaf61f67e27fe54"
+    },
+    "seed_271/checkpoints/clean/final.json": {
+      "bytes": 191,
+      "sha256": "d66edfc6f42f3c5ee536c2f39538ad846cdc552fa2c58d41ed7a976a5a9744d5"
+    },
+    "seed_271/checkpoints/clean/final.pt": {
+      "bytes": 6620153,
+      "sha256": "8b9b1ce80c63bffdd9fc69164fd2fae86087c34b788929b7500fcd37dcaa6972"
+    },
+    "seed_271/checkpoints/continue/final.json": {
+      "bytes": 194,
+      "sha256": "dfe0550f2beb6e7f09501bd010383be372034fb9e484e7beeb0803135775d91a"
+    },
+    "seed_271/checkpoints/continue/final.pt": {
+      "bytes": 6620153,
+      "sha256": "40d05535e7044d37a19e96f09c206a98a1297127ad29062342dad743c75fdddb"
+    },
+    "seed_271/checkpoints/faulty.json": {
+      "bytes": 186,
+      "sha256": "cd4855c6cdcf20d74b9d9aeea5098f706394b97a2b4acf6e0eb2a4e4b6f2b8ff"
+    },
+    "seed_271/checkpoints/faulty.pt": {
+      "bytes": 6620153,
+      "sha256": "15288cee23e95996f4e89a48f2c35678d10dee43d004cc4d3db8fdbc9611ff92"
+    },
+    "seed_271/checkpoints/index.json": {
+      "bytes": 1524,
+      "sha256": "20e2569ba5da891a920902577924133289fd54d2e3dd29da452186d3d822ec55"
+    },
+    "seed_271/checkpoints/pre_fault.json": {
+      "bytes": 189,
+      "sha256": "d8415d6051dae957e0a3218ea43859b6a061e0d0c2723cbd6b6b87b6d2fc270e"
+    },
+    "seed_271/checkpoints/pre_fault.pt": {
+      "bytes": 6620153,
+      "sha256": "cf05b51f17cdba582b7a5ce8629db51fc291fc5af38dd010b16edfce98b04c67"
+    },
+    "seed_271/checkpoints/random/final.json": {
+      "bytes": 192,
+      "sha256": "796bcb24958d0c0d0adc97863fef90159c628de0398d4a79ee5908a71a06f2ef"
+    },
+    "seed_271/checkpoints/random/final.pt": {
+      "bytes": 6620153,
+      "sha256": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce"
+    },
+    "seed_271/clean_lineage.json": {
+      "bytes": 350,
+      "sha256": "bb72b37079bdc856cda70294d8e44f81e509f66c40bbcaf125b4f07673c411ef"
+    },
+    "seed_271/continue_lineage.json": {
+      "bytes": 350,
+      "sha256": "d0ccd38a751b9797e5efd62c100f78954e51cc877f273c4667fcbdb31e10302b"
+    },
+    "seed_271/evaluation_summary.jsonl": {
+      "bytes": 7831,
+      "sha256": "c08d6b6d7cc0e192cd9cfb1dfe68065d3c24b9a90592405068700f47ec5b6b2c"
+    },
+    "seed_271/evaluations.jsonl": {
+      "bytes": 5412913,
+      "sha256": "5922afa9d3e88853c3c9f10792d01619fb69e3def5e39ca60c780b049d50a3de"
+    },
+    "seed_271/model.json": {
+      "bytes": 581,
+      "sha256": "ded3b1db1ca35a0b4c22157212e4fbcd31a7912120e893a171ec3eda1302ed83"
+    },
+    "seed_271/random_lineage.json": {
+      "bytes": 350,
+      "sha256": "4b45ee2b79d15878c1e066b74d2e39b02ca4d5eff42fda16e5811b18f9fe9e5f"
+    },
+    "seed_271/reliable_set.json": {
+      "bytes": 23653,
+      "sha256": "824ea8c44d0979001f27fb0fde1e1360c1194be5489a977271315457bbdd22a6"
+    },
+    "seed_271/rollouts.jsonl": {
+      "bytes": 6775474,
+      "sha256": "47f3a4adb903606d7b27643a48279d8c3be56538220b15bccb874f6790534b21"
+    },
+    "seed_271/screening.jsonl": {
+      "bytes": 1022797,
+      "sha256": "0d99803a4463fdfbc9638e807128640650411c6f5a90dbcb59aebc3b70eb5ff5"
+    },
+    "seed_271/training_metrics.jsonl": {
+      "bytes": 73541,
+      "sha256": "df7ac8cd30933067df2b5391c78bee8e81822ef9f0d35b964825da521cdd81de"
+    },
+    "splits.json": {
+      "bytes": 275618,
+      "sha256": "3cd1915a25bd9674e35440137267388b6de128a305681350e118d1171fa17cb3"
+    }
+  },
+  "progress": {
+    "branch_committed_seconds": 338.2474296690002,
+    "branch_index": 0,
+    "branch_started": false,
+    "next_round": 0,
+    "seed_index": 2,
+    "stage": "initialize"
+  },
+  "resume_instruction": "Copy this verified backup to a fresh working directory before resuming with the original code and matching environment. Preserve this backup.",
+  "scope": "Committed resume state only; no uncommitted tails, no training pause, and no model call.",
+  "source_run": "/content/rlvr-verifier-recovery-t4/results/qualification_training_t4/20261130T033115Z-development-33bc4814",
+  "source_sequence_after_copy": 59,
+  "status": "verified_committed_snapshot"
+}

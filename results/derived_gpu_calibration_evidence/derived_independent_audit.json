@@ -1,0 +1,69 @@
+{
+  "audit_script_sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163",
+  "audit_type": "independent_fraction_scoring_of_saved_v2_outputs",
+  "audit_version": 1,
+  "checks": {
+    "arithmetic_task": 512,
+    "eligible": 512,
+    "exact_arithmetic_reference": 512,
+    "finish_reason_known": 512,
+    "format_ok": 512,
+    "generated_token_count": 512,
+    "integer_operand_metadata": 512,
+    "nonempty_scored_records": 1,
+    "numeric_correct": 512,
+    "parsed_numeric_value": 512,
+    "parser_version": 512,
+    "raw_file_hash": 1,
+    "raw_files_present": 1,
+    "response_mask": 512,
+    "run_completed": 1,
+    "strict_correct": 512,
+    "token_cap": 512,
+    "token_list": 512,
+    "truncated": 512,
+    "truncation_boolean": 512,
+    "truncation_finish_consistency": 512,
+    "underestimate_10pct": 512,
+    "unique_response_identity": 512
+  },
+  "completion_metadata_coverage": {
+    "finish_reason_checked": 512,
+    "token_lengths_checked": 512
+  },
+  "configuration_sha256": "ee11c15e8e9df35fa3ba81412feb95255fadf3ed08becaedb31d19fd4a4146e1",
+  "counts_by_source_file": {
+    "responses.jsonl": {
+      "diagnostic_only_correct": 0,
+      "diagnostic_only_parse": 0,
+      "eligible": 509,
+      "format_ok": 509,
+      "numeric_correct": 463,
+      "records": 512,
+      "strict_correct": 463,
+      "truncated": 0,
+      "underestimate_10pct": 17
+    }
+  },
+  "created_utc": "2026-11-30T05:33:15.395194+00:00",
+  "error_count": 0,
+  "first_errors": [],
+  "limits": [
+    "Independent of project evaluator imports; scoring uses separate lexical checks and exact Fraction arithmetic.",
+    "Covers the full v2 accepted decimal grammar and the separate bare-numeric-last-line diagnostic.",
+    "Parsed values are compared exactly as rational numbers; Decimal display spelling and trailing-zero representation are not checked.",
+    "Truncation gates are checked against saved finish reasons, token counts and caps where available. Generation stopping, EOS token semantics and decoded-text/token correspondence are not independently rerun.",
+    "Older calibration records lack finish reasons; their saved truncation flags remain inputs, with token-cap consistency checked.",
+    "Random rewards are checked for preserved correct responses, eligible placement and matched batch counts, not replay of the exact random draw.",
+    "Raw-file hashes and completion status are checked. This is not a complete checkpoint inventory or training-state audit."
+  ],
+  "manifest_sha256": "ee11c15e8e9df35fa3ba81412feb95255fadf3ed08becaedb31d19fd4a4146e1",
+  "model_calls": 0,
+  "raw_file_sha256": {
+    "responses.jsonl": "424ed830a63970352350f787505a7e88c4ab2a7e6971dd95faf51a207f363374"
+  },
+  "records": 512,
+  "run_id": "rlvr-calibration-export-m7bmf9gs",
+  "stage": "development_calibration",
+  "status": "passed"
+}

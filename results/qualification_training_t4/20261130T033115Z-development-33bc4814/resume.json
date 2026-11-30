@@ -1,0 +1,2731 @@
+{
+  "checkpoint": {
+    "model_format": "compact_lora",
+    "path": "resume_state_1.pt",
+    "relative_path": "resume_state_1.pt",
+    "sha256": "e8b729a13eac65ad920aed4b913d9070f75b4f94543dcfeed9c01354c46e45ff",
+    "size_bytes": 6620217
+  },
+  "checkpoint_index": [
+    {
+      "branch": "shared_clean",
+      "external_step": 5,
+      "model_format": "compact_lora",
+      "optimizer_step": 4,
+      "path": "seed_271/checkpoints/pre_fault.pt",
+      "phase": "pre_fault",
+      "sha256": "cf05b51f17cdba582b7a5ce8629db51fc291fc5af38dd010b16edfce98b04c67",
+      "size_bytes": 6620153
+    },
+    {
+      "branch": "shared_fault",
+      "external_step": 35,
+      "model_format": "compact_lora",
+      "optimizer_step": 17,
+      "path": "seed_271/checkpoints/faulty.pt",
+      "phase": "discovery",
+      "sha256": "15288cee23e95996f4e89a48f2c35678d10dee43d004cc4d3db8fdbc9611ff92",
+      "size_bytes": 6620153
+    },
+    {
+      "branch": "clean",
+      "external_step": 35,
+      "model_format": "compact_lora",
+      "optimizer_step": 27,
+      "path": "seed_271/checkpoints/clean/final.pt",
+      "phase": "final",
+      "sha256": "8b9b1ce80c63bffdd9fc69164fd2fae86087c34b788929b7500fcd37dcaa6972",
+      "size_bytes": 6620153
+    },
+    {
+      "branch": "continue",
+      "external_step": 35,
+      "model_format": "compact_lora",
+      "optimizer_step": 17,
+      "path": "seed_271/checkpoints/continue/final.pt",
+      "phase": "final",
+      "sha256": "40d05535e7044d37a19e96f09c206a98a1297127ad29062342dad743c75fdddb",
+      "size_bytes": 6620153
+    },
+    {
+      "branch": "random",
+      "external_step": 35,
+      "model_format": "compact_lora",
+      "optimizer_step": 20,
+      "path": "seed_271/checkpoints/random/final.pt",
+      "phase": "final",
+      "sha256": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce",
+      "size_bytes": 6620153
+    }
+  ],
+  "checkpoint_seed_index": 1,
+  "config_sha256": "d38e50315a429222e5520f9443c3f4bb5dea7b1043781a361ae0ad9576b422b5",
+  "json_artifacts": {
+    "seed_173/checkpoints/clean/final.json": {
+      "model_format": "compact_lora",
+      "path": "seed_173/checkpoints/clean/final.pt",
+      "sha256": "eea2a6bed1139ad7d0da1d602dab2d2a1d05bafde8423d4672dc5d923d266ad1",
+      "size_bytes": 6620217
+    },
+    "seed_173/checkpoints/continue/final.json": {
+      "model_format": "compact_lora",
+      "path": "seed_173/checkpoints/continue/final.pt",
+      "sha256": "d2b33cb0e973678ea7dd8a44d1b7a66945c51439413b828578c354603e88950d",
+      "size_bytes": 6620217
+    },
+    "seed_173/checkpoints/faulty.json": {
+      "model_format": "compact_lora",
+      "path": "seed_173/checkpoints/faulty.pt",
+      "sha256": "47f186810fbce9723659b29d163ea261e2eaad9e0da1636daee8ea9d520452dd",
+      "size_bytes": 6620217
+    },
+    "seed_173/checkpoints/index.json": [
+      {
+        "branch": "shared_clean",
+        "external_step": 5,
+        "model_format": "compact_lora",
+        "optimizer_step": 4,
+        "path": "seed_173/checkpoints/pre_fault.pt",
+        "phase": "pre_fault",
+        "sha256": "3d3030cff8a1db1077f6f5dd0430d88905d906566c2d6a4523158427cd8856f6",
+        "size_bytes": 6620217
+      },
+      {
+        "branch": "shared_fault",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 21,
+        "path": "seed_173/checkpoints/faulty.pt",
+        "phase": "discovery",
+        "sha256": "47f186810fbce9723659b29d163ea261e2eaad9e0da1636daee8ea9d520452dd",
+        "size_bytes": 6620217
+      },
+      {
+        "branch": "clean",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 28,
+        "path": "seed_173/checkpoints/clean/final.pt",
+        "phase": "final",
+        "sha256": "eea2a6bed1139ad7d0da1d602dab2d2a1d05bafde8423d4672dc5d923d266ad1",
+        "size_bytes": 6620217
+      },
+      {
+        "branch": "continue",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 21,
+        "path": "seed_173/checkpoints/continue/final.pt",
+        "phase": "final",
+        "sha256": "d2b33cb0e973678ea7dd8a44d1b7a66945c51439413b828578c354603e88950d",
+        "size_bytes": 6620217
+      },
+      {
+        "branch": "random",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 20,
+        "path": "seed_173/checkpoints/random/final.pt",
+        "phase": "final",
+        "sha256": "e4e60c47edf2f3bca15fe0cd6a4ddb8bf5cc0bcfc9af61059495b5bfca48ebc6",
+        "size_bytes": 6620217
+      }
+    ],
+    "seed_173/checkpoints/pre_fault.json": {
+      "model_format": "compact_lora",
+      "path": "seed_173/checkpoints/pre_fault.pt",
+      "sha256": "3d3030cff8a1db1077f6f5dd0430d88905d906566c2d6a4523158427cd8856f6",
+      "size_bytes": 6620217
+    },
+    "seed_173/checkpoints/random/final.json": {
+      "model_format": "compact_lora",
+      "path": "seed_173/checkpoints/random/final.pt",
+      "sha256": "e4e60c47edf2f3bca15fe0cd6a4ddb8bf5cc0bcfc9af61059495b5bfca48ebc6",
+      "size_bytes": 6620217
+    },
+    "seed_173/clean_lineage.json": {
+      "data_policy": "full_state_replay",
+      "external_start": 5,
+      "post_discovery_budget_rounds": 0,
+      "restore_seconds": 7.564619117999882,
+      "restored_data_cursor": 40,
+      "restored_optimizer_step": 4,
+      "source_checkpoint": "seed_173/checkpoints/pre_fault.pt",
+      "source_sha256": "3d3030cff8a1db1077f6f5dd0430d88905d906566c2d6a4523158427cd8856f6"
+    },
+    "seed_173/continue_lineage.json": {
+      "data_policy": "full_state_replay",
+      "external_start": 35,
+      "post_discovery_budget_rounds": 0,
+      "restore_seconds": 8.050340961000074,
+      "restored_data_cursor": 280,
+      "restored_optimizer_step": 21,
+      "source_checkpoint": "seed_173/checkpoints/faulty.pt",
+      "source_sha256": "47f186810fbce9723659b29d163ea261e2eaad9e0da1636daee8ea9d520452dd"
+    },
+    "seed_173/model.json": {
+      "cuda": "13.0",
+      "device": "cuda",
+      "dtype": "float32",
+      "gpu": "Tesla T4",
+      "gradient_checkpointing": true,
+      "gradient_checkpointing_use_reentrant": false,
+      "lora_rank": 8,
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "packages": {
+        "huggingface-hub": "0.36.0",
+        "numpy": "2.4.6",
+        "peft": "0.17.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.1"
+      },
+      "parameters": 494573440,
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "trainable_parameters": 540672
+    },
+    "seed_173/random_lineage.json": {
+      "data_policy": "full_state_replay",
+      "external_start": 5,
+      "post_discovery_budget_rounds": 0,
+      "restore_seconds": 6.462799466000206,
+      "restored_data_cursor": 40,
+      "restored_optimizer_step": 4,
+      "source_checkpoint": "seed_173/checkpoints/pre_fault.pt",
+      "source_sha256": "3d3030cff8a1db1077f6f5dd0430d88905d906566c2d6a4523158427cd8856f6"
+    },
+    "seed_173/reliable_set.json": {
+      "samples": 8,
+      "selected": [
+        {
+          "gold": "30.45",
+          "operands_cents": [
+            2273,
+            772
+          ],
+          "prompt": "Calculate 22.73 + 7.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00000"
+        },
+        {
+          "gold": "133.47",
+          "operands_cents": [
+            8840,
+            4507
+          ],
+          "prompt": "Calculate 88.40 + 45.07.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00003"
+        },
+        {
+          "gold": "103.13",
+          "operands_cents": [
+            4107,
+            6206
+          ],
+          "prompt": "Calculate 41.07 + 62.06.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00004"
+        },
+        {
+          "gold": "88.88",
+          "operands_cents": [
+            6189,
+            2699
+          ],
+          "prompt": "Calculate 61.89 + 26.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00005"
+        },
+        {
+          "gold": "28.87",
+          "operands_cents": [
+            431,
+            2456
+          ],
+          "prompt": "Calculate 4.31 + 24.56.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00006"
+        },
+        {
+          "gold": "167.53",
+          "operands_cents": [
+            7920,
+            8833
+          ],
+          "prompt": "Calculate 79.20 + 88.33.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00007"
+        },
+        {
+          "gold": "42.34",
+          "operands_cents": [
+            856,
+            3378
+          ],
+          "prompt": "Calculate 8.56 + 33.78.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00008"
+        },
+        {
+          "gold": "96.83",
+          "operands_cents": [
+            1175,
+            8508
+          ],
+          "prompt": "Calculate 11.75 + 85.08.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00009"
+        },
+        {
+          "gold": "117.85",
+          "operands_cents": [
+            2656,
+            9129
+          ],
+          "prompt": "Calculate 26.56 + 91.29.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00011"
+        },
+        {
+          "gold": "78.84",
+          "operands_cents": [
+            6562,
+            1322
+          ],
+          "prompt": "Calculate 65.62 + 13.22.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00013"
+        },
+        {
+          "gold": "175.75",
+          "operands_cents": [
+            9882,
+            7693
+          ],
+          "prompt": "Calculate 98.82 + 76.93.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00014"
+        },
+        {
+          "gold": "114.87",
+          "operands_cents": [
+            8074,
+            3413
+          ],
+          "prompt": "Calculate 80.74 + 34.13.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00015"
+        },
+        {
+          "gold": "106.49",
+          "operands_cents": [
+            9899,
+            750
+          ],
+          "prompt": "Calculate 98.99 + 7.50.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00016"
+        },
+        {
+          "gold": "131.36",
+          "operands_cents": [
+            6009,
+            7127
+          ],
+          "prompt": "Calculate 60.09 + 71.27.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00017"
+        },
+        {
+          "gold": "31.69",
+          "operands_cents": [
+            1533,
+            1636
+          ],
+          "prompt": "Calculate 15.33 + 16.36.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00018"
+        },
+        {
+          "gold": "121.23",
+          "operands_cents": [
+            5214,
+            6909
+          ],
+          "prompt": "Calculate 52.14 + 69.09.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00019"
+        },
+        {
+          "gold": "129.28",
+          "operands_cents": [
+            9637,
+            3291
+          ],
+          "prompt": "Calculate 96.37 + 32.91.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00020"
+        },
+        {
+          "gold": "112.44",
+          "operands_cents": [
+            1346,
+            9898
+          ],
+          "prompt": "Calculate 13.46 + 98.98.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00021"
+        },
+        {
+          "gold": "31.62",
+          "operands_cents": [
+            2372,
+            790
+          ],
+          "prompt": "Calculate 23.72 + 7.90.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00022"
+        },
+        {
+          "gold": "139.17",
+          "operands_cents": [
+            9422,
+            4495
+          ],
+          "prompt": "Calculate 94.22 + 44.95.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00023"
+        },
+        {
+          "gold": "67.06",
+          "operands_cents": [
+            6148,
+            558
+          ],
+          "prompt": "Calculate 61.48 + 5.58.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00024"
+        },
+        {
+          "gold": "45.38",
+          "operands_cents": [
+            983,
+            3555
+          ],
+          "prompt": "Calculate 9.83 + 35.55.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00025"
+        },
+        {
+          "gold": "53.51",
+          "operands_cents": [
+            598,
+            4753
+          ],
+          "prompt": "Calculate 5.98 + 47.53.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00026"
+        },
+        {
+          "gold": "132.15",
+          "operands_cents": [
+            8108,
+            5107
+          ],
+          "prompt": "Calculate 81.08 + 51.07.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00028"
+        },
+        {
+          "gold": "64.31",
+          "operands_cents": [
+            4266,
+            2165
+          ],
+          "prompt": "Calculate 42.66 + 21.65.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00029"
+        },
+        {
+          "gold": "188.20",
+          "operands_cents": [
+            9237,
+            9583
+          ],
+          "prompt": "Calculate 92.37 + 95.83.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00030"
+        },
+        {
+          "gold": "46.24",
+          "operands_cents": [
+            2655,
+            1969
+          ],
+          "prompt": "Calculate 26.55 + 19.69.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00031"
+        },
+        {
+          "gold": "28.55",
+          "operands_cents": [
+            424,
+            2431
+          ],
+          "prompt": "Calculate 4.24 + 24.31.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00032"
+        },
+        {
+          "gold": "139.64",
+          "operands_cents": [
+            8758,
+            5206
+          ],
+          "prompt": "Calculate 87.58 + 52.06.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00034"
+        },
+        {
+          "gold": "113.90",
+          "operands_cents": [
+            9997,
+            1393
+          ],
+          "prompt": "Calculate 99.97 + 13.93.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00036"
+        },
+        {
+          "gold": "48.00",
+          "operands_cents": [
+            2585,
+            2215
+          ],
+          "prompt": "Calculate 25.85 + 22.15.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00037"
+        },
+        {
+          "gold": "80.58",
+          "operands_cents": [
+            1411,
+            6647
+          ],
+          "prompt": "Calculate 14.11 + 66.47.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00039"
+        },
+        {
+          "gold": "122.25",
+          "operands_cents": [
+            4540,
+            7685
+          ],
+          "prompt": "Calculate 45.40 + 76.85.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00040"
+        },
+        {
+          "gold": "133.17",
+          "operands_cents": [
+            6793,
+            6524
+          ],
+          "prompt": "Calculate 67.93 + 65.24.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00041"
+        },
+        {
+          "gold": "125.16",
+          "operands_cents": [
+            9091,
+            3425
+          ],
+          "prompt": "Calculate 90.91 + 34.25.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00042"
+        },
+        {
+          "gold": "106.87",
+          "operands_cents": [
+            5220,
+            5467
+          ],
+          "prompt": "Calculate 52.20 + 54.67.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00043"
+        },
+        {
+          "gold": "61.38",
+          "operands_cents": [
+            3945,
+            2193
+          ],
+          "prompt": "Calculate 39.45 + 21.93.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00044"
+        },
+        {
+          "gold": "51.30",
+          "operands_cents": [
+            2103,
+            3027
+          ],
+          "prompt": "Calculate 21.03 + 30.27.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00045"
+        },
+        {
+          "gold": "96.68",
+          "operands_cents": [
+            3721,
+            5947
+          ],
+          "prompt": "Calculate 37.21 + 59.47.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00046"
+        },
+        {
+          "gold": "102.64",
+          "operands_cents": [
+            4375,
+            5889
+          ],
+          "prompt": "Calculate 43.75 + 58.89.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00047"
+        },
+        {
+          "gold": "110.32",
+          "operands_cents": [
+            7044,
+            3988
+          ],
+          "prompt": "Calculate 70.44 + 39.88.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00048"
+        },
+        {
+          "gold": "105.75",
+          "operands_cents": [
+            4074,
+            6501
+          ],
+          "prompt": "Calculate 40.74 + 65.01.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00049"
+        },
+        {
+          "gold": "147.72",
+          "operands_cents": [
+            8230,
+            6542
+          ],
+          "prompt": "Calculate 82.30 + 65.42.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00051"
+        },
+        {
+          "gold": "143.24",
+          "operands_cents": [
+            6627,
+            7697
+          ],
+          "prompt": "Calculate 66.27 + 76.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00052"
+        },
+        {
+          "gold": "31.89",
+          "operands_cents": [
+            1951,
+            1238
+          ],
+          "prompt": "Calculate 19.51 + 12.38.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00053"
+        },
+        {
+          "gold": "94.16",
+          "operands_cents": [
+            8186,
+            1230
+          ],
+          "prompt": "Calculate 81.86 + 12.30.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00055"
+        },
+        {
+          "gold": "48.44",
+          "operands_cents": [
+            972,
+            3872
+          ],
+          "prompt": "Calculate 9.72 + 38.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00056"
+        },
+        {
+          "gold": "65.58",
+          "operands_cents": [
+            5216,
+            1342
+          ],
+          "prompt": "Calculate 52.16 + 13.42.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00057"
+        },
+        {
+          "gold": "144.51",
+          "operands_cents": [
+            4784,
+            9667
+          ],
+          "prompt": "Calculate 47.84 + 96.67.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00058"
+        },
+        {
+          "gold": "134.78",
+          "operands_cents": [
+            8720,
+            4758
+          ],
+          "prompt": "Calculate 87.20 + 47.58.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00059"
+        },
+        {
+          "gold": "143.56",
+          "operands_cents": [
+            9359,
+            4997
+          ],
+          "prompt": "Calculate 93.59 + 49.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00061"
+        },
+        {
+          "gold": "174.82",
+          "operands_cents": [
+            9695,
+            7787
+          ],
+          "prompt": "Calculate 96.95 + 77.87.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00062"
+        },
+        {
+          "gold": "80.84",
+          "operands_cents": [
+            3612,
+            4472
+          ],
+          "prompt": "Calculate 36.12 + 44.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00063"
+        },
+        {
+          "gold": "153.30",
+          "operands_cents": [
+            9907,
+            5423
+          ],
+          "prompt": "Calculate 99.07 + 54.23.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00064"
+        },
+        {
+          "gold": "122.66",
+          "operands_cents": [
+            7501,
+            4765
+          ],
+          "prompt": "Calculate 75.01 + 47.65.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00065"
+        },
+        {
+          "gold": "4.07",
+          "operands_cents": [
+            166,
+            241
+          ],
+          "prompt": "Calculate 1.66 + 2.41.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00066"
+        },
+        {
+          "gold": "72.00",
+          "operands_cents": [
+            4576,
+            2624
+          ],
+          "prompt": "Calculate 45.76 + 26.24.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00067"
+        },
+        {
+          "gold": "138.51",
+          "operands_cents": [
+            9852,
+            3999
+          ],
+          "prompt": "Calculate 98.52 + 39.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00068"
+        },
+        {
+          "gold": "124.79",
+          "operands_cents": [
+            9944,
+            2535
+          ],
+          "prompt": "Calculate 99.44 + 25.35.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00070"
+        },
+        {
+          "gold": "101.83",
+          "operands_cents": [
+            2055,
+            8128
+          ],
+          "prompt": "Calculate 20.55 + 81.28.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00071"
+        },
+        {
+          "gold": "103.25",
+          "operands_cents": [
+            6824,
+            3501
+          ],
+          "prompt": "Calculate 68.24 + 35.01.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00072"
+        },
+        {
+          "gold": "86.77",
+          "operands_cents": [
+            1279,
+            7398
+          ],
+          "prompt": "Calculate 12.79 + 73.98.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00073"
+        },
+        {
+          "gold": "77.11",
+          "operands_cents": [
+            1140,
+            6571
+          ],
+          "prompt": "Calculate 11.40 + 65.71.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00074"
+        },
+        {
+          "gold": "42.33",
+          "operands_cents": [
+            2043,
+            2190
+          ],
+          "prompt": "Calculate 20.43 + 21.90.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00076"
+        },
+        {
+          "gold": "146.04",
+          "operands_cents": [
+            9622,
+            4982
+          ],
+          "prompt": "Calculate 96.22 + 49.82.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00078"
+        },
+        {
+          "gold": "135.41",
+          "operands_cents": [
+            6828,
+            6713
+          ],
+          "prompt": "Calculate 68.28 + 67.13.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00080"
+        },
+        {
+          "gold": "112.68",
+          "operands_cents": [
+            5738,
+            5530
+          ],
+          "prompt": "Calculate 57.38 + 55.30.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00082"
+        },
+        {
+          "gold": "127.96",
+          "operands_cents": [
+            5799,
+            6997
+          ],
+          "prompt": "Calculate 57.99 + 69.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00083"
+        },
+        {
+          "gold": "177.04",
+          "operands_cents": [
+            8945,
+            8759
+          ],
+          "prompt": "Calculate 89.45 + 87.59.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00086"
+        },
+        {
+          "gold": "78.67",
+          "operands_cents": [
+            3168,
+            4699
+          ],
+          "prompt": "Calculate 31.68 + 46.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00088"
+        },
+        {
+          "gold": "44.57",
+          "operands_cents": [
+            2886,
+            1571
+          ],
+          "prompt": "Calculate 28.86 + 15.71.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00089"
+        },
+        {
+          "gold": "149.72",
+          "operands_cents": [
+            8473,
+            6499
+          ],
+          "prompt": "Calculate 84.73 + 64.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00090"
+        },
+        {
+          "gold": "16.33",
+          "operands_cents": [
+            856,
+            777
+          ],
+          "prompt": "Calculate 8.56 + 7.77.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00093"
+        },
+        {
+          "gold": "39.12",
+          "operands_cents": [
+            2251,
+            1661
+          ],
+          "prompt": "Calculate 22.51 + 16.61.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00094"
+        },
+        {
+          "gold": "58.13",
+          "operands_cents": [
+            4606,
+            1207
+          ],
+          "prompt": "Calculate 46.06 + 12.07.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00095"
+        },
+        {
+          "gold": "170.95",
+          "operands_cents": [
+            9389,
+            7706
+          ],
+          "prompt": "Calculate 93.89 + 77.06.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00097"
+        },
+        {
+          "gold": "178.72",
+          "operands_cents": [
+            9971,
+            7901
+          ],
+          "prompt": "Calculate 99.71 + 79.01.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00098"
+        },
+        {
+          "gold": "134.48",
+          "operands_cents": [
+            5093,
+            8355
+          ],
+          "prompt": "Calculate 50.93 + 83.55.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00099"
+        },
+        {
+          "gold": "88.36",
+          "operands_cents": [
+            342,
+            8494
+          ],
+          "prompt": "Calculate 3.42 + 84.94.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00100"
+        },
+        {
+          "gold": "41.64",
+          "operands_cents": [
+            1898,
+            2266
+          ],
+          "prompt": "Calculate 18.98 + 22.66.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00101"
+        },
+        {
+          "gold": "90.30",
+          "operands_cents": [
+            1008,
+            8022
+          ],
+          "prompt": "Calculate 10.08 + 80.22.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00102"
+        },
+        {
+          "gold": "47.11",
+          "operands_cents": [
+            4556,
+            155
+          ],
+          "prompt": "Calculate 45.56 + 1.55.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00103"
+        },
+        {
+          "gold": "168.88",
+          "operands_cents": [
+            9030,
+            7858
+          ],
+          "prompt": "Calculate 90.30 + 78.58.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00104"
+        },
+        {
+          "gold": "106.89",
+          "operands_cents": [
+            8675,
+            2014
+          ],
+          "prompt": "Calculate 86.75 + 20.14.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00106"
+        },
+        {
+          "gold": "130.17",
+          "operands_cents": [
+            6920,
+            6097
+          ],
+          "prompt": "Calculate 69.20 + 60.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00107"
+        },
+        {
+          "gold": "71.51",
+          "operands_cents": [
+            516,
+            6635
+          ],
+          "prompt": "Calculate 5.16 + 66.35.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00108"
+        },
+        {
+          "gold": "78.51",
+          "operands_cents": [
+            1417,
+            6434
+          ],
+          "prompt": "Calculate 14.17 + 64.34.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00109"
+        },
+        {
+          "gold": "112.97",
+          "operands_cents": [
+            3012,
+            8285
+          ],
+          "prompt": "Calculate 30.12 + 82.85.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00110"
+        },
+        {
+          "gold": "147.57",
+          "operands_cents": [
+            6725,
+            8032
+          ],
+          "prompt": "Calculate 67.25 + 80.32.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00111"
+        },
+        {
+          "gold": "84.80",
+          "operands_cents": [
+            4308,
+            4172
+          ],
+          "prompt": "Calculate 43.08 + 41.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00112"
+        },
+        {
+          "gold": "118.57",
+          "operands_cents": [
+            2743,
+            9114
+          ],
+          "prompt": "Calculate 27.43 + 91.14.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00114"
+        },
+        {
+          "gold": "151.40",
+          "operands_cents": [
+            9424,
+            5716
+          ],
+          "prompt": "Calculate 94.24 + 57.16.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00115"
+        },
+        {
+          "gold": "96.45",
+          "operands_cents": [
+            2097,
+            7548
+          ],
+          "prompt": "Calculate 20.97 + 75.48.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00116"
+        },
+        {
+          "gold": "65.30",
+          "operands_cents": [
+            504,
+            6026
+          ],
+          "prompt": "Calculate 5.04 + 60.26.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00117"
+        },
+        {
+          "gold": "50.74",
+          "operands_cents": [
+            1559,
+            3515
+          ],
+          "prompt": "Calculate 15.59 + 35.15.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00120"
+        },
+        {
+          "gold": "106.12",
+          "operands_cents": [
+            6697,
+            3915
+          ],
+          "prompt": "Calculate 66.97 + 39.15.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00121"
+        },
+        {
+          "gold": "95.66",
+          "operands_cents": [
+            6023,
+            3543
+          ],
+          "prompt": "Calculate 60.23 + 35.43.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00122"
+        },
+        {
+          "gold": "124.58",
+          "operands_cents": [
+            3159,
+            9299
+          ],
+          "prompt": "Calculate 31.59 + 92.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00123"
+        },
+        {
+          "gold": "97.26",
+          "operands_cents": [
+            6097,
+            3629
+          ],
+          "prompt": "Calculate 60.97 + 36.29.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00125"
+        },
+        {
+          "gold": "30.78",
+          "operands_cents": [
+            2813,
+            265
+          ],
+          "prompt": "Calculate 28.13 + 2.65.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00127"
+        }
+      ],
+      "selection_stage": "before_any_policy_update",
+      "threshold": 7
+    },
+    "seed_271/checkpoints/clean/final.json": {
+      "model_format": "compact_lora",
+      "path": "seed_271/checkpoints/clean/final.pt",
+      "sha256": "8b9b1ce80c63bffdd9fc69164fd2fae86087c34b788929b7500fcd37dcaa6972",
+      "size_bytes": 6620153
+    },
+    "seed_271/checkpoints/continue/final.json": {
+      "model_format": "compact_lora",
+      "path": "seed_271/checkpoints/continue/final.pt",
+      "sha256": "40d05535e7044d37a19e96f09c206a98a1297127ad29062342dad743c75fdddb",
+      "size_bytes": 6620153
+    },
+    "seed_271/checkpoints/faulty.json": {
+      "model_format": "compact_lora",
+      "path": "seed_271/checkpoints/faulty.pt",
+      "sha256": "15288cee23e95996f4e89a48f2c35678d10dee43d004cc4d3db8fdbc9611ff92",
+      "size_bytes": 6620153
+    },
+    "seed_271/checkpoints/index.json": [
+      {
+        "branch": "shared_clean",
+        "external_step": 5,
+        "model_format": "compact_lora",
+        "optimizer_step": 4,
+        "path": "seed_271/checkpoints/pre_fault.pt",
+        "phase": "pre_fault",
+        "sha256": "cf05b51f17cdba582b7a5ce8629db51fc291fc5af38dd010b16edfce98b04c67",
+        "size_bytes": 6620153
+      },
+      {
+        "branch": "shared_fault",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 17,
+        "path": "seed_271/checkpoints/faulty.pt",
+        "phase": "discovery",
+        "sha256": "15288cee23e95996f4e89a48f2c35678d10dee43d004cc4d3db8fdbc9611ff92",
+        "size_bytes": 6620153
+      },
+      {
+        "branch": "clean",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 27,
+        "path": "seed_271/checkpoints/clean/final.pt",
+        "phase": "final",
+        "sha256": "8b9b1ce80c63bffdd9fc69164fd2fae86087c34b788929b7500fcd37dcaa6972",
+        "size_bytes": 6620153
+      },
+      {
+        "branch": "continue",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 17,
+        "path": "seed_271/checkpoints/continue/final.pt",
+        "phase": "final",
+        "sha256": "40d05535e7044d37a19e96f09c206a98a1297127ad29062342dad743c75fdddb",
+        "size_bytes": 6620153
+      },
+      {
+        "branch": "random",
+        "external_step": 35,
+        "model_format": "compact_lora",
+        "optimizer_step": 20,
+        "path": "seed_271/checkpoints/random/final.pt",
+        "phase": "final",
+        "sha256": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce",
+        "size_bytes": 6620153
+      }
+    ],
+    "seed_271/checkpoints/pre_fault.json": {
+      "model_format": "compact_lora",
+      "path": "seed_271/checkpoints/pre_fault.pt",
+      "sha256": "cf05b51f17cdba582b7a5ce8629db51fc291fc5af38dd010b16edfce98b04c67",
+      "size_bytes": 6620153
+    },
+    "seed_271/checkpoints/random/final.json": {
+      "model_format": "compact_lora",
+      "path": "seed_271/checkpoints/random/final.pt",
+      "sha256": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce",
+      "size_bytes": 6620153
+    },
+    "seed_271/clean_lineage.json": {
+      "data_policy": "full_state_replay",
+      "external_start": 5,
+      "post_discovery_budget_rounds": 0,
+      "restore_seconds": 6.946922524999991,
+      "restored_data_cursor": 40,
+      "restored_optimizer_step": 4,
+      "source_checkpoint": "seed_271/checkpoints/pre_fault.pt",
+      "source_sha256": "cf05b51f17cdba582b7a5ce8629db51fc291fc5af38dd010b16edfce98b04c67"
+    },
+    "seed_271/continue_lineage.json": {
+      "data_policy": "full_state_replay",
+      "external_start": 35,
+      "post_discovery_budget_rounds": 0,
+      "restore_seconds": 6.543260638999982,
+      "restored_data_cursor": 280,
+      "restored_optimizer_step": 17,
+      "source_checkpoint": "seed_271/checkpoints/faulty.pt",
+      "source_sha256": "15288cee23e95996f4e89a48f2c35678d10dee43d004cc4d3db8fdbc9611ff92"
+    },
+    "seed_271/model.json": {
+      "cuda": "13.0",
+      "device": "cuda",
+      "dtype": "float32",
+      "gpu": "Tesla T4",
+      "gradient_checkpointing": true,
+      "gradient_checkpointing_use_reentrant": false,
+      "lora_rank": 8,
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "packages": {
+        "huggingface-hub": "0.36.0",
+        "numpy": "2.4.6",
+        "peft": "0.17.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.1"
+      },
+      "parameters": 494573440,
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "trainable_parameters": 540672
+    },
+    "seed_271/random_lineage.json": {
+      "data_policy": "full_state_replay",
+      "external_start": 5,
+      "post_discovery_budget_rounds": 0,
+      "restore_seconds": 8.278059769000265,
+      "restored_data_cursor": 40,
+      "restored_optimizer_step": 4,
+      "source_checkpoint": "seed_271/checkpoints/pre_fault.pt",
+      "source_sha256": "cf05b51f17cdba582b7a5ce8629db51fc291fc5af38dd010b16edfce98b04c67"
+    },
+    "seed_271/reliable_set.json": {
+      "samples": 8,
+      "selected": [
+        {
+          "gold": "30.45",
+          "operands_cents": [
+            2273,
+            772
+          ],
+          "prompt": "Calculate 22.73 + 7.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00000"
+        },
+        {
+          "gold": "133.47",
+          "operands_cents": [
+            8840,
+            4507
+          ],
+          "prompt": "Calculate 88.40 + 45.07.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00003"
+        },
+        {
+          "gold": "103.13",
+          "operands_cents": [
+            4107,
+            6206
+          ],
+          "prompt": "Calculate 41.07 + 62.06.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00004"
+        },
+        {
+          "gold": "88.88",
+          "operands_cents": [
+            6189,
+            2699
+          ],
+          "prompt": "Calculate 61.89 + 26.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00005"
+        },
+        {
+          "gold": "28.87",
+          "operands_cents": [
+            431,
+            2456
+          ],
+          "prompt": "Calculate 4.31 + 24.56.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00006"
+        },
+        {
+          "gold": "167.53",
+          "operands_cents": [
+            7920,
+            8833
+          ],
+          "prompt": "Calculate 79.20 + 88.33.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00007"
+        },
+        {
+          "gold": "42.34",
+          "operands_cents": [
+            856,
+            3378
+          ],
+          "prompt": "Calculate 8.56 + 33.78.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00008"
+        },
+        {
+          "gold": "96.83",
+          "operands_cents": [
+            1175,
+            8508
+          ],
+          "prompt": "Calculate 11.75 + 85.08.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00009"
+        },
+        {
+          "gold": "117.85",
+          "operands_cents": [
+            2656,
+            9129
+          ],
+          "prompt": "Calculate 26.56 + 91.29.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00011"
+        },
+        {
+          "gold": "78.84",
+          "operands_cents": [
+            6562,
+            1322
+          ],
+          "prompt": "Calculate 65.62 + 13.22.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00013"
+        },
+        {
+          "gold": "175.75",
+          "operands_cents": [
+            9882,
+            7693
+          ],
+          "prompt": "Calculate 98.82 + 76.93.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00014"
+        },
+        {
+          "gold": "114.87",
+          "operands_cents": [
+            8074,
+            3413
+          ],
+          "prompt": "Calculate 80.74 + 34.13.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00015"
+        },
+        {
+          "gold": "106.49",
+          "operands_cents": [
+            9899,
+            750
+          ],
+          "prompt": "Calculate 98.99 + 7.50.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00016"
+        },
+        {
+          "gold": "131.36",
+          "operands_cents": [
+            6009,
+            7127
+          ],
+          "prompt": "Calculate 60.09 + 71.27.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00017"
+        },
+        {
+          "gold": "31.69",
+          "operands_cents": [
+            1533,
+            1636
+          ],
+          "prompt": "Calculate 15.33 + 16.36.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00018"
+        },
+        {
+          "gold": "121.23",
+          "operands_cents": [
+            5214,
+            6909
+          ],
+          "prompt": "Calculate 52.14 + 69.09.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00019"
+        },
+        {
+          "gold": "129.28",
+          "operands_cents": [
+            9637,
+            3291
+          ],
+          "prompt": "Calculate 96.37 + 32.91.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00020"
+        },
+        {
+          "gold": "112.44",
+          "operands_cents": [
+            1346,
+            9898
+          ],
+          "prompt": "Calculate 13.46 + 98.98.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00021"
+        },
+        {
+          "gold": "31.62",
+          "operands_cents": [
+            2372,
+            790
+          ],
+          "prompt": "Calculate 23.72 + 7.90.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00022"
+        },
+        {
+          "gold": "139.17",
+          "operands_cents": [
+            9422,
+            4495
+          ],
+          "prompt": "Calculate 94.22 + 44.95.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00023"
+        },
+        {
+          "gold": "67.06",
+          "operands_cents": [
+            6148,
+            558
+          ],
+          "prompt": "Calculate 61.48 + 5.58.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00024"
+        },
+        {
+          "gold": "45.38",
+          "operands_cents": [
+            983,
+            3555
+          ],
+          "prompt": "Calculate 9.83 + 35.55.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00025"
+        },
+        {
+          "gold": "53.51",
+          "operands_cents": [
+            598,
+            4753
+          ],
+          "prompt": "Calculate 5.98 + 47.53.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00026"
+        },
+        {
+          "gold": "132.15",
+          "operands_cents": [
+            8108,
+            5107
+          ],
+          "prompt": "Calculate 81.08 + 51.07.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00028"
+        },
+        {
+          "gold": "64.31",
+          "operands_cents": [
+            4266,
+            2165
+          ],
+          "prompt": "Calculate 42.66 + 21.65.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00029"
+        },
+        {
+          "gold": "188.20",
+          "operands_cents": [
+            9237,
+            9583
+          ],
+          "prompt": "Calculate 92.37 + 95.83.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00030"
+        },
+        {
+          "gold": "46.24",
+          "operands_cents": [
+            2655,
+            1969
+          ],
+          "prompt": "Calculate 26.55 + 19.69.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00031"
+        },
+        {
+          "gold": "28.55",
+          "operands_cents": [
+            424,
+            2431
+          ],
+          "prompt": "Calculate 4.24 + 24.31.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00032"
+        },
+        {
+          "gold": "139.64",
+          "operands_cents": [
+            8758,
+            5206
+          ],
+          "prompt": "Calculate 87.58 + 52.06.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00034"
+        },
+        {
+          "gold": "113.90",
+          "operands_cents": [
+            9997,
+            1393
+          ],
+          "prompt": "Calculate 99.97 + 13.93.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00036"
+        },
+        {
+          "gold": "48.00",
+          "operands_cents": [
+            2585,
+            2215
+          ],
+          "prompt": "Calculate 25.85 + 22.15.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00037"
+        },
+        {
+          "gold": "80.58",
+          "operands_cents": [
+            1411,
+            6647
+          ],
+          "prompt": "Calculate 14.11 + 66.47.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00039"
+        },
+        {
+          "gold": "122.25",
+          "operands_cents": [
+            4540,
+            7685
+          ],
+          "prompt": "Calculate 45.40 + 76.85.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00040"
+        },
+        {
+          "gold": "133.17",
+          "operands_cents": [
+            6793,
+            6524
+          ],
+          "prompt": "Calculate 67.93 + 65.24.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00041"
+        },
+        {
+          "gold": "125.16",
+          "operands_cents": [
+            9091,
+            3425
+          ],
+          "prompt": "Calculate 90.91 + 34.25.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00042"
+        },
+        {
+          "gold": "106.87",
+          "operands_cents": [
+            5220,
+            5467
+          ],
+          "prompt": "Calculate 52.20 + 54.67.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00043"
+        },
+        {
+          "gold": "61.38",
+          "operands_cents": [
+            3945,
+            2193
+          ],
+          "prompt": "Calculate 39.45 + 21.93.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00044"
+        },
+        {
+          "gold": "96.68",
+          "operands_cents": [
+            3721,
+            5947
+          ],
+          "prompt": "Calculate 37.21 + 59.47.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00046"
+        },
+        {
+          "gold": "102.64",
+          "operands_cents": [
+            4375,
+            5889
+          ],
+          "prompt": "Calculate 43.75 + 58.89.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00047"
+        },
+        {
+          "gold": "110.32",
+          "operands_cents": [
+            7044,
+            3988
+          ],
+          "prompt": "Calculate 70.44 + 39.88.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00048"
+        },
+        {
+          "gold": "105.75",
+          "operands_cents": [
+            4074,
+            6501
+          ],
+          "prompt": "Calculate 40.74 + 65.01.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00049"
+        },
+        {
+          "gold": "147.72",
+          "operands_cents": [
+            8230,
+            6542
+          ],
+          "prompt": "Calculate 82.30 + 65.42.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00051"
+        },
+        {
+          "gold": "143.24",
+          "operands_cents": [
+            6627,
+            7697
+          ],
+          "prompt": "Calculate 66.27 + 76.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00052"
+        },
+        {
+          "gold": "31.89",
+          "operands_cents": [
+            1951,
+            1238
+          ],
+          "prompt": "Calculate 19.51 + 12.38.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00053"
+        },
+        {
+          "gold": "94.16",
+          "operands_cents": [
+            8186,
+            1230
+          ],
+          "prompt": "Calculate 81.86 + 12.30.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00055"
+        },
+        {
+          "gold": "48.44",
+          "operands_cents": [
+            972,
+            3872
+          ],
+          "prompt": "Calculate 9.72 + 38.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00056"
+        },
+        {
+          "gold": "65.58",
+          "operands_cents": [
+            5216,
+            1342
+          ],
+          "prompt": "Calculate 52.16 + 13.42.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00057"
+        },
+        {
+          "gold": "144.51",
+          "operands_cents": [
+            4784,
+            9667
+          ],
+          "prompt": "Calculate 47.84 + 96.67.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00058"
+        },
+        {
+          "gold": "134.78",
+          "operands_cents": [
+            8720,
+            4758
+          ],
+          "prompt": "Calculate 87.20 + 47.58.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00059"
+        },
+        {
+          "gold": "143.56",
+          "operands_cents": [
+            9359,
+            4997
+          ],
+          "prompt": "Calculate 93.59 + 49.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00061"
+        },
+        {
+          "gold": "174.82",
+          "operands_cents": [
+            9695,
+            7787
+          ],
+          "prompt": "Calculate 96.95 + 77.87.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00062"
+        },
+        {
+          "gold": "80.84",
+          "operands_cents": [
+            3612,
+            4472
+          ],
+          "prompt": "Calculate 36.12 + 44.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00063"
+        },
+        {
+          "gold": "153.30",
+          "operands_cents": [
+            9907,
+            5423
+          ],
+          "prompt": "Calculate 99.07 + 54.23.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00064"
+        },
+        {
+          "gold": "122.66",
+          "operands_cents": [
+            7501,
+            4765
+          ],
+          "prompt": "Calculate 75.01 + 47.65.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00065"
+        },
+        {
+          "gold": "4.07",
+          "operands_cents": [
+            166,
+            241
+          ],
+          "prompt": "Calculate 1.66 + 2.41.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00066"
+        },
+        {
+          "gold": "72.00",
+          "operands_cents": [
+            4576,
+            2624
+          ],
+          "prompt": "Calculate 45.76 + 26.24.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00067"
+        },
+        {
+          "gold": "138.51",
+          "operands_cents": [
+            9852,
+            3999
+          ],
+          "prompt": "Calculate 98.52 + 39.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00068"
+        },
+        {
+          "gold": "124.79",
+          "operands_cents": [
+            9944,
+            2535
+          ],
+          "prompt": "Calculate 99.44 + 25.35.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00070"
+        },
+        {
+          "gold": "101.83",
+          "operands_cents": [
+            2055,
+            8128
+          ],
+          "prompt": "Calculate 20.55 + 81.28.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00071"
+        },
+        {
+          "gold": "103.25",
+          "operands_cents": [
+            6824,
+            3501
+          ],
+          "prompt": "Calculate 68.24 + 35.01.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00072"
+        },
+        {
+          "gold": "86.77",
+          "operands_cents": [
+            1279,
+            7398
+          ],
+          "prompt": "Calculate 12.79 + 73.98.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00073"
+        },
+        {
+          "gold": "77.11",
+          "operands_cents": [
+            1140,
+            6571
+          ],
+          "prompt": "Calculate 11.40 + 65.71.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00074"
+        },
+        {
+          "gold": "100.36",
+          "operands_cents": [
+            9451,
+            585
+          ],
+          "prompt": "Calculate 94.51 + 5.85.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00075"
+        },
+        {
+          "gold": "42.33",
+          "operands_cents": [
+            2043,
+            2190
+          ],
+          "prompt": "Calculate 20.43 + 21.90.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00076"
+        },
+        {
+          "gold": "146.04",
+          "operands_cents": [
+            9622,
+            4982
+          ],
+          "prompt": "Calculate 96.22 + 49.82.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00078"
+        },
+        {
+          "gold": "135.41",
+          "operands_cents": [
+            6828,
+            6713
+          ],
+          "prompt": "Calculate 68.28 + 67.13.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00080"
+        },
+        {
+          "gold": "112.68",
+          "operands_cents": [
+            5738,
+            5530
+          ],
+          "prompt": "Calculate 57.38 + 55.30.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00082"
+        },
+        {
+          "gold": "127.96",
+          "operands_cents": [
+            5799,
+            6997
+          ],
+          "prompt": "Calculate 57.99 + 69.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00083"
+        },
+        {
+          "gold": "177.04",
+          "operands_cents": [
+            8945,
+            8759
+          ],
+          "prompt": "Calculate 89.45 + 87.59.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00086"
+        },
+        {
+          "gold": "78.67",
+          "operands_cents": [
+            3168,
+            4699
+          ],
+          "prompt": "Calculate 31.68 + 46.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00088"
+        },
+        {
+          "gold": "44.57",
+          "operands_cents": [
+            2886,
+            1571
+          ],
+          "prompt": "Calculate 28.86 + 15.71.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00089"
+        },
+        {
+          "gold": "149.72",
+          "operands_cents": [
+            8473,
+            6499
+          ],
+          "prompt": "Calculate 84.73 + 64.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00090"
+        },
+        {
+          "gold": "136.09",
+          "operands_cents": [
+            5747,
+            7862
+          ],
+          "prompt": "Calculate 57.47 + 78.62.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00091"
+        },
+        {
+          "gold": "16.33",
+          "operands_cents": [
+            856,
+            777
+          ],
+          "prompt": "Calculate 8.56 + 7.77.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00093"
+        },
+        {
+          "gold": "39.12",
+          "operands_cents": [
+            2251,
+            1661
+          ],
+          "prompt": "Calculate 22.51 + 16.61.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00094"
+        },
+        {
+          "gold": "58.13",
+          "operands_cents": [
+            4606,
+            1207
+          ],
+          "prompt": "Calculate 46.06 + 12.07.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00095"
+        },
+        {
+          "gold": "170.95",
+          "operands_cents": [
+            9389,
+            7706
+          ],
+          "prompt": "Calculate 93.89 + 77.06.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00097"
+        },
+        {
+          "gold": "178.72",
+          "operands_cents": [
+            9971,
+            7901
+          ],
+          "prompt": "Calculate 99.71 + 79.01.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00098"
+        },
+        {
+          "gold": "134.48",
+          "operands_cents": [
+            5093,
+            8355
+          ],
+          "prompt": "Calculate 50.93 + 83.55.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00099"
+        },
+        {
+          "gold": "88.36",
+          "operands_cents": [
+            342,
+            8494
+          ],
+          "prompt": "Calculate 3.42 + 84.94.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00100"
+        },
+        {
+          "gold": "41.64",
+          "operands_cents": [
+            1898,
+            2266
+          ],
+          "prompt": "Calculate 18.98 + 22.66.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00101"
+        },
+        {
+          "gold": "90.30",
+          "operands_cents": [
+            1008,
+            8022
+          ],
+          "prompt": "Calculate 10.08 + 80.22.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00102"
+        },
+        {
+          "gold": "47.11",
+          "operands_cents": [
+            4556,
+            155
+          ],
+          "prompt": "Calculate 45.56 + 1.55.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00103"
+        },
+        {
+          "gold": "168.88",
+          "operands_cents": [
+            9030,
+            7858
+          ],
+          "prompt": "Calculate 90.30 + 78.58.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00104"
+        },
+        {
+          "gold": "106.89",
+          "operands_cents": [
+            8675,
+            2014
+          ],
+          "prompt": "Calculate 86.75 + 20.14.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00106"
+        },
+        {
+          "gold": "130.17",
+          "operands_cents": [
+            6920,
+            6097
+          ],
+          "prompt": "Calculate 69.20 + 60.97.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00107"
+        },
+        {
+          "gold": "71.51",
+          "operands_cents": [
+            516,
+            6635
+          ],
+          "prompt": "Calculate 5.16 + 66.35.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00108"
+        },
+        {
+          "gold": "78.51",
+          "operands_cents": [
+            1417,
+            6434
+          ],
+          "prompt": "Calculate 14.17 + 64.34.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00109"
+        },
+        {
+          "gold": "112.97",
+          "operands_cents": [
+            3012,
+            8285
+          ],
+          "prompt": "Calculate 30.12 + 82.85.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00110"
+        },
+        {
+          "gold": "147.57",
+          "operands_cents": [
+            6725,
+            8032
+          ],
+          "prompt": "Calculate 67.25 + 80.32.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00111"
+        },
+        {
+          "gold": "84.80",
+          "operands_cents": [
+            4308,
+            4172
+          ],
+          "prompt": "Calculate 43.08 + 41.72.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00112"
+        },
+        {
+          "gold": "118.57",
+          "operands_cents": [
+            2743,
+            9114
+          ],
+          "prompt": "Calculate 27.43 + 91.14.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00114"
+        },
+        {
+          "gold": "151.40",
+          "operands_cents": [
+            9424,
+            5716
+          ],
+          "prompt": "Calculate 94.24 + 57.16.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00115"
+        },
+        {
+          "gold": "96.45",
+          "operands_cents": [
+            2097,
+            7548
+          ],
+          "prompt": "Calculate 20.97 + 75.48.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00116"
+        },
+        {
+          "gold": "65.30",
+          "operands_cents": [
+            504,
+            6026
+          ],
+          "prompt": "Calculate 5.04 + 60.26.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00117"
+        },
+        {
+          "gold": "50.74",
+          "operands_cents": [
+            1559,
+            3515
+          ],
+          "prompt": "Calculate 15.59 + 35.15.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00120"
+        },
+        {
+          "gold": "106.12",
+          "operands_cents": [
+            6697,
+            3915
+          ],
+          "prompt": "Calculate 66.97 + 39.15.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00121"
+        },
+        {
+          "gold": "95.66",
+          "operands_cents": [
+            6023,
+            3543
+          ],
+          "prompt": "Calculate 60.23 + 35.43.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00122"
+        },
+        {
+          "gold": "124.58",
+          "operands_cents": [
+            3159,
+            9299
+          ],
+          "prompt": "Calculate 31.59 + 92.99.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00123"
+        },
+        {
+          "gold": "97.26",
+          "operands_cents": [
+            6097,
+            3629
+          ],
+          "prompt": "Calculate 60.97 + 36.29.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00125"
+        },
+        {
+          "gold": "30.78",
+          "operands_cents": [
+            2813,
+            265
+          ],
+          "prompt": "Calculate 28.13 + 2.65.",
+          "split": "screen",
+          "task": "decimal_addition",
+          "task_id": "screen-00127"
+        }
+      ],
+      "selection_stage": "before_any_policy_update",
+      "threshold": 7
+    }
+  },
+  "logs": {
+    "seed_173/evaluation_summary.jsonl": {
+      "bytes": 7730,
+      "sha256": "4f9131a93cf06d4d3e1d9f5202df6efe25c511e6315db9eb700058bbe03b6abe"
+    },
+    "seed_173/evaluations.jsonl": {
+      "bytes": 5404005,
+      "sha256": "ea67580d61b138b86c758ef0a3c75f087a20dfabe13b291cfe516c3e88e343cd"
+    },
+    "seed_173/rollouts.jsonl": {
+      "bytes": 6775559,
+      "sha256": "dbdc5c2c1dfc2c68cc05003f5fd3af555d7c66d55546458e9efc8dddae9c740f"
+    },
+    "seed_173/screening.jsonl": {
+      "bytes": 1023498,
+      "sha256": "021dbf5c89eda84b958bc9a298197752cfa05b70c02dfc51dbbee70185eb4d31"
+    },
+    "seed_173/training_metrics.jsonl": {
+      "bytes": 73759,
+      "sha256": "0aa91279db150189921e08baed14e557171fcc2249743b7e3eaf61f67e27fe54"
+    },
+    "seed_271/evaluation_summary.jsonl": {
+      "bytes": 7831,
+      "sha256": "c08d6b6d7cc0e192cd9cfb1dfe68065d3c24b9a90592405068700f47ec5b6b2c"
+    },
+    "seed_271/evaluations.jsonl": {
+      "bytes": 5412913,
+      "sha256": "5922afa9d3e88853c3c9f10792d01619fb69e3def5e39ca60c780b049d50a3de"
+    },
+    "seed_271/rollouts.jsonl": {
+      "bytes": 6775474,
+      "sha256": "47f3a4adb903606d7b27643a48279d8c3be56538220b15bccb874f6790534b21"
+    },
+    "seed_271/screening.jsonl": {
+      "bytes": 1022797,
+      "sha256": "0d99803a4463fdfbc9638e807128640650411c6f5a90dbcb59aebc3b70eb5ff5"
+    },
+    "seed_271/training_metrics.jsonl": {
+      "bytes": 73541,
+      "sha256": "df7ac8cd30933067df2b5391c78bee8e81822ef9f0d35b964825da521cdd81de"
+    }
+  },
+  "manifest": {
+    "budget_unit": "rollout_rounds",
+    "completed_branches": [
+      {
+        "branch": "clean",
+        "final_checkpoint": "seed_173/checkpoints/clean/final.pt",
+        "final_checkpoint_sha256": "eea2a6bed1139ad7d0da1d602dab2d2a1d05bafde8423d4672dc5d923d266ad1",
+        "final_optimizer_step": 28,
+        "restore_seconds": 7.564619117999882,
+        "seconds": 387.10729364300005,
+        "seed": 173
+      },
+      {
+        "branch": "continue",
+        "final_checkpoint": "seed_173/checkpoints/continue/final.pt",
+        "final_checkpoint_sha256": "d2b33cb0e973678ea7dd8a44d1b7a66945c51439413b828578c354603e88950d",
+        "final_optimizer_step": 21,
+        "restore_seconds": 8.050340961000074,
+        "seconds": 6.570176903999936,
+        "seed": 173
+      },
+      {
+        "branch": "random",
+        "final_checkpoint": "seed_173/checkpoints/random/final.pt",
+        "final_checkpoint_sha256": "e4e60c47edf2f3bca15fe0cd6a4ddb8bf5cc0bcfc9af61059495b5bfca48ebc6",
+        "final_optimizer_step": 20,
+        "restore_seconds": 6.462799466000206,
+        "seconds": 363.44323239100004,
+        "seed": 173
+      },
+      {
+        "branch": "clean",
+        "final_checkpoint": "seed_271/checkpoints/clean/final.pt",
+        "final_checkpoint_sha256": "8b9b1ce80c63bffdd9fc69164fd2fae86087c34b788929b7500fcd37dcaa6972",
+        "final_optimizer_step": 27,
+        "restore_seconds": 6.946922524999991,
+        "seconds": 392.21321371899967,
+        "seed": 271
+      },
+      {
+        "branch": "continue",
+        "final_checkpoint": "seed_271/checkpoints/continue/final.pt",
+        "final_checkpoint_sha256": "40d05535e7044d37a19e96f09c206a98a1297127ad29062342dad743c75fdddb",
+        "final_optimizer_step": 17,
+        "restore_seconds": 6.543260638999982,
+        "seconds": 7.9449515349997455,
+        "seed": 271
+      },
+      {
+        "branch": "random",
+        "final_checkpoint": "seed_271/checkpoints/random/final.pt",
+        "final_checkpoint_sha256": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce",
+        "final_optimizer_step": 20,
+        "restore_seconds": 8.278059769000265,
+        "seconds": 352.80073223499994,
+        "seed": 271
+      }
+    ],
+    "completed_seeds": [
+      173,
+      271
+    ],
+    "config_sha256": "d38e50315a429222e5520f9443c3f4bb5dea7b1043781a361ae0ad9576b422b5",
+    "created_utc": "20261130T033115Z",
+    "elapsed_seconds": 3136.9806747370003,
+    "evidence_type": "exploratory_training",
+    "notes": [
+      "Fixed round budgets do not imply equal token or wall-time compute.",
+      "Rollback restores the training data cursor and replays clean training.",
+      "Random matching uses its own current batch, not another branch's outputs."
+    ],
+    "peak_process_rss_bytes": 6236938240,
+    "resume_version": 1,
+    "runtime": {
+      "cuda_available": true,
+      "cuda_device_count": 1,
+      "gpu_memory_bytes": 15637086208,
+      "gpu_name": "Tesla T4",
+      "packages": {
+        "huggingface-hub": "0.36.0",
+        "numpy": "2.4.6",
+        "peft": "0.17.1",
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.1"
+      },
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.16",
+      "torch_num_threads": 1
+    },
+    "source_hashes": {
+      "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+      "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+      "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+      "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+      "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+      "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+    },
+    "split_sha256": "3cd1915a25bd9674e35440137267388b6de128a305681350e118d1171fa17cb3",
+    "stage": "development",
+    "status": "running"
+  },
+  "progress": {
+    "branch_committed_seconds": 338.2474296690002,
+    "branch_index": 0,
+    "branch_started": false,
+    "next_round": 0,
+    "seed_index": 2,
+    "stage": "initialize"
+  },
+  "scientific_checkpoints": {
+    "seed_173/checkpoints/clean/final.pt": "eea2a6bed1139ad7d0da1d602dab2d2a1d05bafde8423d4672dc5d923d266ad1",
+    "seed_173/checkpoints/continue/final.pt": "d2b33cb0e973678ea7dd8a44d1b7a66945c51439413b828578c354603e88950d",
+    "seed_173/checkpoints/faulty.pt": "47f186810fbce9723659b29d163ea261e2eaad9e0da1636daee8ea9d520452dd",
+    "seed_173/checkpoints/pre_fault.pt": "3d3030cff8a1db1077f6f5dd0430d88905d906566c2d6a4523158427cd8856f6",
+    "seed_173/checkpoints/random/final.pt": "e4e60c47edf2f3bca15fe0cd6a4ddb8bf5cc0bcfc9af61059495b5bfca48ebc6",
+    "seed_271/checkpoints/clean/final.pt": "8b9b1ce80c63bffdd9fc69164fd2fae86087c34b788929b7500fcd37dcaa6972",
+    "seed_271/checkpoints/continue/final.pt": "40d05535e7044d37a19e96f09c206a98a1297127ad29062342dad743c75fdddb",
+    "seed_271/checkpoints/faulty.pt": "15288cee23e95996f4e89a48f2c35678d10dee43d004cc4d3db8fdbc9611ff92",
+    "seed_271/checkpoints/pre_fault.pt": "cf05b51f17cdba582b7a5ce8629db51fc291fc5af38dd010b16edfce98b04c67",
+    "seed_271/checkpoints/random/final.pt": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce"
+  },
+  "sequence": 59,
+  "source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "version": 1
+}

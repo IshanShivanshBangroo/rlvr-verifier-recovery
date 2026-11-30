@@ -1,0 +1,6 @@
+{
+  "model_format": "compact_lora",
+  "path": "seed_271/checkpoints/random/final.pt",
+  "sha256": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce",
+  "size_bytes": 6620153
+}

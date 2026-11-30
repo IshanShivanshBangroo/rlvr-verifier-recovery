@@ -1,0 +1,53 @@
+{
+  "copied_original_paths": {
+    "manifest.json": "original_manifest.json",
+    "placement_diagnostics.json": "placement_diagnostics.json",
+    "responses.jsonl": "responses.jsonl",
+    "source/__init__.py": "source/__init__.py",
+    "source/data.py": "source/data.py",
+    "source/evaluator.py": "source/evaluator.py",
+    "source/experiment.py": "source/experiment.py",
+    "source/model.py": "source/model.py",
+    "source/qualify_next_study.py": "source/qualify_next_study.py",
+    "source/training.py": "source/training.py",
+    "summary.json": "summary.json",
+    "tasks.json": "tasks.json"
+  },
+  "derived_evidence": true,
+  "files": {
+    "derived_independent_audit.json": "1202118da3697591f70708f879aa59ee62095f8f89f0b894fd61131ef9f6deb0",
+    "export_calibration_evidence_source.py": "e128852abeb8ea501d395c005f103554912ede0e32d791dd05bd58645556c656",
+    "fresh_independent_audit.json": "bb8381fb22896522c4e447bc2800c337760ff8192c206c423534a787a573b690",
+    "manifest.json": "ee11c15e8e9df35fa3ba81412feb95255fadf3ed08becaedb31d19fd4a4146e1",
+    "original_manifest.json": "d76009a11c39e77861e4756fb6da6a9d7c8e2b36640dbf40872262fd955a4e5a",
+    "placement_diagnostics.json": "0814acf799b4152cc6e37efce5afe094f5db12955e5b042ab1d6d4ea199dac32",
+    "responses.jsonl": "424ed830a63970352350f787505a7e88c4ab2a7e6971dd95faf51a207f363374",
+    "source/__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "source/data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "source/evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "source/experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "source/model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "source/qualify_next_study.py": "a6020426ff872709e55c9869e36c67b331def4db7f0a71b76a9eb9ce2ec9308f",
+    "source/training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+    "summary.json": "1dd25a81f9203be8ea0e698a162eb1d39e4d4d9144b974bed83dcea15f530d8a",
+    "tasks.json": "692ac1b1293fb1198f18ae0b43dee7970206a6267432281b9e4199fb3e91e328"
+  },
+  "model_calls_performed": 0,
+  "original_file_sha256": {
+    "manifest.json": "d76009a11c39e77861e4756fb6da6a9d7c8e2b36640dbf40872262fd955a4e5a",
+    "placement_diagnostics.json": "0814acf799b4152cc6e37efce5afe094f5db12955e5b042ab1d6d4ea199dac32",
+    "responses.jsonl": "424ed830a63970352350f787505a7e88c4ab2a7e6971dd95faf51a207f363374",
+    "source/__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "source/data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "source/evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "source/experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "source/model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "source/qualify_next_study.py": "a6020426ff872709e55c9869e36c67b331def4db7f0a71b76a9eb9ce2ec9308f",
+    "source/training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+    "summary.json": "1dd25a81f9203be8ea0e698a162eb1d39e4d4d9144b974bed83dcea15f530d8a",
+    "tasks.json": "692ac1b1293fb1198f18ae0b43dee7970206a6267432281b9e4199fb3e91e328"
+  },
+  "raw_response_bytes_unchanged": true,
+  "research_eligibility_established": false,
+  "status": "completed"
+}

@@ -1,10 +1,79 @@
 # Research readiness assessment
 
+Updated 30 November 2026, America/New_York. The earlier CPU-stage assessment is preserved below. Its then-unrun T4 plans and absent development deficit must not be read as the current state.
+
+**The project fits the research-oriented track as a controlled reliability analysis and a meaningful extension of prior work. It is not yet certified here as a completed research paper or as ready for conference submission.** The final assessment depends on completed frozen results, independent checks, clear interpretation and the actual course deliverables. A particular grade or publication outcome cannot be guaranteed.
+
+## Alignment with the professor's feedback
+
+The user confirms the original feedback and the midterm direction remain the basis for the project. The important requirements are a precise research question, a concrete gap grounded in prior work, clear beneficiaries, appropriate baselines, meaningful evaluation and an explanation of what the evidence adds. The supplied Track A directions allow an evaluation protocol, reliability analysis or meaningful extension. They do not require a new algorithm or positive results.
+
+The submitted midterm already narrows the broader proposal. It prioritizes persistence and continuation versus rollback, makes spread secondary, defers repair-time sweeps and the prefix probe, and uses a five-point operational recovery margin for three consecutive scheduled checks subject to validity gates. This is the relevant direction for final reporting. The historical proposal's larger scope should not silently replace it.
+
+The detailed final scoring rubric and current deadline are not established in this assessment. The known course deliverables include a conference-style paper or technical report, presentation or demonstration and individual contributions. The final submission must explicitly connect these deliverables to the results actually obtained.
+
+## Current evidence and unresolved claims
+
+| Requirement | Evidence in the current project | Remaining limit or completion condition |
+|---|---|---|
+| Clear question | Continue after permanent verifier correction or restore the complete last-clean state under the same additional rollout rounds | Present this question consistently across the paper, slides and repository |
+| Literature-grounded gap | Direct comparison with systematic verifier-error studies, noisy-feedback correction and coding-environment repair | Numerical faults and post-repair persistence are established topics; no first-study claim |
+| Real policy training | Completed two-seed T4 qualification and a separately frozen three-seed T4 research run with saved model states | Do not infer research completion from qualification or live progress; use the final completion and audit records |
+| Adequate fault exposure | Qualification reports 260 and 272 false rewards; fresh seed 1173 reports 98 at discovery | Exposure and its effect vary across seeds; report every fresh seed's realized opportunities and updates |
+| Informative controls | Clean, never fixed, permanent correction, full-state rollback and random control | Random counts match the arm's own systematic counterfactual; effects do not isolate placement alone |
+| Independent competence measurement | Separate screening responses and fresh retention responses; full held-out test remains primary | A small selected cohort has its own uncertainty and cannot inherit full-test precision |
+| Precision | Three fixed policy pairs and 2,048 questions per task, joint paired question bootstrap and a sensitivity bound | These intervals do not quantify uncertainty across new training seeds or model families |
+| Actual regression | Qualification deficits are larger than the first fresh-seed deficit | Distinguish a loss from pre-fault competence from slower improvement relative to clean training |
+| Recovery time | Frozen gate and three-check operational criterion | Seed 1173 fails the required discovery threshold; recovery time remains unassigned under the all-seed gate |
+| Recovery strategy endpoint | Prespecified final addition accuracy difference, rollback minus continuation | Requires all prescribed endpoint records and independent audits before a final primary claim |
+| Resource comparison | Rounds, actual updates, tokens, elapsed time and restore costs are recorded for analysis | Equal rollout rounds are not equal token or wall-time costs |
+| Reproducibility | Frozen source identities, inventories, checkpoints, independent scoring and replay checks | Passing software tests is implementation evidence, not the research result |
+
+The qualification clean-minus-faulty discovery gaps are 9.77 and 9.38 percentage points. The first fresh research seed instead has clean 1868/2048 and faulty 1823/2048, a 2.20-point gap. Its pre-fault score is 1841/2048, so the observed pre-fault decline is 0.88 points. This difference from qualification must remain visible. It is not a reason to change seeds, discard the run, widen the fault after seeing results or substitute a favorable endpoint.
+
+These figures come from the already checked qualification and partial research records. They are not a new complete three-seed analysis. Current completion status is recorded in [ACTIVE_T4_STUDY.md](ACTIVE_T4_STUDY.md), which should be read before describing the run as finished.
+
+## Scientific contribution and publication scope
+
+The useful contribution is evidence about the operational choice between continued training and full-state restoration. Rollback itself is not a new method. Egashira et al. already evaluate asymmetric numerical faults and alternating oracle feedback. Lu et al. already study rescue from a corrupted checkpoint and persistent held-out exploitation. See [RELATED_WORK.md](RELATED_WORK.md) for primary sources and precise differences.
+
+This is currently a small-model arithmetic case study. A setting-specific endpoint result can be useful, including a null result, if the analysis shows what the result rules out and why. One model, error rule and repair time cannot establish a general recovery law, a predictor that chooses the better strategy, or broad capability spread. Independent replication or a more substantial explanatory result would strengthen a conference submission.
+
+[NeurIPS 2026 review guidance](https://neurips.cc/Conferences/2026/ReviewerGuidelines) considers technical quality, clarity, significance and originality. It allows new insight from existing methods, while asking whether claims are supported and the work is complete. Its negative-result guidance expects analysis beyond an experiment failing to meet expectations. This is a useful assessment framework, not the course rubric or a guarantee of acceptance.
+
+## Required completion checks
+
+1. Complete the frozen run without changing its seeds, questions, training settings, gates or primary comparison. Preserve interrupted and unsuccessful attempts.
+2. Verify every prescribed seed, branch and endpoint question, inventory and source identity. Independently reconstruct numerical scores and relevant control assignments.
+3. Report the primary addition endpoint, all per-seed effects, conditional question interval, conservative sensitivity bound and prespecified secondary tests. Keep subtraction exploratory.
+4. Present discovery and post-repair trajectories with pre-fault competence, strict and numerical correctness, format compliance and truncation. Do not assign recovery time after the failed all-seed gate.
+5. Verify full-state replay as an implementation property, then interpret the endpoint as a comparison of complete strategies. Do not attribute differences to one reset component without an ablation.
+6. Explain the qualification-to-fresh discrepancy using saved exposure and learning-signal records. Label any newly proposed explanation exploratory.
+7. Produce the final report, figures and presentation from verified analysis outputs. State implemented contributions accurately and map each final claim to evidence.
+8. Apply the wording and scope changes in [PROPOSAL_TO_FINAL_CORRECTIONS.md](PROPOSAL_TO_FINAL_CORRECTIONS.md). Preserve both original PDFs as historical submissions.
+
+## Extensions after the frozen study
+
+Extensions must be separately specified before new outcomes are collected. They must not replace or relabel the present result.
+
+- Replicate the main comparison in another qualified model or task to test whether the finding is specific to the current setting.
+- Study a small declared set of repair times and post-repair budgets, using measured computation to assess the cost of discarding faulty history.
+- If a strategy effect is reproducible, compare weights-only restoration with full-state restoration to examine which state components matter.
+- Validate any predictor or threshold developed from current diagnostics on independent runs. Current outcomes cannot both suggest and confirm the same rule.
+
+These are possible ways to strengthen the research. They are not unfulfilled claims of the current frozen comparison and should not delay an honest, complete course report merely to increase experiment count.
+
+## Preserved CPU-stage assessment
+
+The following assessment was written for the earlier two-seed CPU development run and associated artifacts. Its results remain historical evidence. Statements that T4 benchmarking, qualification or reliable-cohort screening were still pending describe that earlier stage only. The current assessment above and the active study record supersede those status statements. The original record is retained to make changes in scope and evidence explicit.
+
+## Research readiness assessment
+
 Assessment date: 29 November 2026 (America/New_York).
 
 **The project contains real, auditable training results and substantial implementation progress. It is not yet a completed confirmatory study of capability regression, persistence or recovery, and the current evidence is insufficient for a standalone paper claiming those effects.** An inconclusive result is a legitimate course-project outcome when its design, evidence and limits are reported accurately.
 
-## What the course and the submitted plan require
+### What the course and the submitted plan require
 
 The instructor's midterm instructions supplied in the conversation ask for the topic and goals, implementation attempts and roadblocks, initial results or a prototype, and a plan for further validation. They specify standard ACM formatting and typically two to four pages. They do not require a positive finding, a particular reference count or coverage of every model provider.
 
@@ -33,7 +102,7 @@ The latest submitted midterm narrows the earlier proposal. Its Section 1.2 makes
 | Track previously reliable competence and repeated sampling | Historical pass@8 exists; new checkpoints use greedy evaluation with reliability screening disabled | Still needed for those claims |
 | Final report, code, curves and presentation | Auditable code, raw records and figures available | Final conference-format report and presentation not yet produced |
 
-## What was actually run
+### What was actually run
 
 The main run is `20261130T002637Z-development-66b8131c`. It used Qwen2.5-0.5B-Instruct, two seeds, five branches, FP32 and rank-eight adaptation on CPU. Its 196 executed rollout rounds produced 108 optimizer updates, 1,568 training responses and 2,944 evaluation responses. End-to-end runtime was 60.64 minutes. Evaluation repeatedly used the same 32 addition and 32 subtraction problems; response count must not be presented as the number of independent test problems.
 
@@ -43,7 +112,7 @@ The fault was active: each shared faulty prefix assigned eight false rewards acr
 
 Full-state rollback exactly reproduced the clean state at the matching replay point in both seeds. That is strong evidence that restoration works. It is not evidence that rollback is better than continuing, nor is it equality with the clean branch at the final external round.
 
-## Statistical check added after the experiment
+### Statistical check added after the experiment
 
 A supplementary analysis independently rescored all 640 final endpoint records, constructed 20 paired comparisons, and applied exact conditional McNemar tests. The four rollback-versus-continuation endpoint comparisons cover two tasks and two seeds. Addition is the target task; subtraction remains a secondary spread measure. The post-hoc multiplicity adjustment includes both tasks.
 
@@ -58,7 +127,7 @@ None of these tests establishes an endpoint advantage. Failure to reject is not 
 
 For the two rollback-versus-clean comparisons with zero observed correctness disagreements among 32 problems, the exact one-sided 95% upper bound on disagreement probability is 8.937%, under the stated sampling model. A zero-width empirical bootstrap interval therefore does not establish a five-point population equivalence claim. Full tables, input hashes and the reproducible script accompany this assessment.
 
-## Publication assessment
+### Publication assessment
 
 Egashira et al.'s current primary PDF is published at COLM 2026 and already studies systematic false positives, reward saturation, plateaus and collapse. Lu et al.'s November 2026 preprint includes an 80-step rescue from a corrupted checkpoint and reports persistent held-out exploitation. The broad statement that post-corruption repair or persistence has not been studied is no longer defensible.
 
@@ -68,7 +137,7 @@ The current evidence cannot answer that question reliably because the target def
 
 A carefully bounded small or null effect could be publishable. Obtaining the expected positive result is not a requirement. The necessary improvement is a more informative experiment, not stronger wording or more citations.
 
-## Next experiment and decision rules
+### Next experiment and decision rules
 
 1. Use separate development data to establish reliable formatting, adequate initial accuracy and sufficient fault exposure across multiple questions. Preserve all unsuccessful configurations. A baseline above the margin alone does not demonstrate prior competence on individual problems.
 2. Measure how often the random control has a genuine placement choice. A control that almost always selects every eligible wrong answer cannot test the intended placement difference. Fix the randomization rule before fresh test runs and describe its matching unit.
@@ -80,7 +149,7 @@ A carefully bounded small or null effect could be publishable. Obtaining the exp
 
 The larger development configuration, future research template and Colab notebook are prepared but unrun. They are not additional results. A second qualified model family would support a broader claim after the core comparison is informative. Extra hosted inference calls cannot substitute for controlled policy updates.
 
-## Connected services and remaining access
+### Connected services and remaining access
 
 GitHub setup was completed after this assessment. The repository https://github.com/IshanShivanshBangroo/rlvr-verifier-recovery was created privately under `IshanShivanshBangroo`. The user approved adding this repository to the existing connector installation, and read/write access is verified. The repository remains private, as requested. This infrastructure update adds no experimental evidence.
 
@@ -88,7 +157,7 @@ Cloudflare authentication, account access and the Workers AI model catalog work.
 
 The project files are prepared for the private GitHub repository. A further qualification study has been requested; it must be reported separately from the completed results. A signed-in GPU runtime would allow benchmarking and attempting the prepared larger study; no new T4 result is claimed.
 
-## Sources and evidence
+### Sources and evidence
 
 - Jinghui Chen, *IST 597: Advances in Generative AI and Applications: Course Logistics*, `1-logistics.pdf`, slides 15, 17–19, 21–22. Original instructor guidance recovered from the supplied course materials.
 

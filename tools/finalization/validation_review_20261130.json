@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "role": "current_post_launch_review_supplement",
+  "research_run_id": "20261130T053915Z-research-4cdace5f",
+  "current_research_status": "incomplete_in_verified_evidence_colab_gpu_usage_limit_blocked",
+  "completed_primary_endpoint_verified": false,
+  "completion_reporting_orchestration_tests": {
+    "passed": 29,
+    "chart_tests_added": 2,
+    "source": "../../docs/review_20261130/current/statistical_findings.md"
+  },
+  "existing_focused_statistical_tests": {
+    "passed": 44,
+    "scope": "primary inference, endpoint sensitivity, qualification analysis and recovery criteria"
+  },
+  "test_sets_overlap_not_additive": true,
+  "selected_partial_snapshot_responses_rescored": 6462,
+  "scoring_discrepancies": 0,
+  "new_model_calls_for_this_review": 0,
+  "training_updates_for_this_review": 0,
+  "frozen_scientific_inputs_modified": false,
+  "primary_analysis_modified": false,
+  "report_only_changes": [
+    "Show shared fault path at rounds 15,25,35 and the clean prefix.",
+    "Mark fault onset after round5 and restoration at the same round35.",
+    "Use a distinct restoration marker and dotted same-round segment.",
+    "Reject missing or duplicated scheduled chart observations.",
+    "State that connecting lines do not establish unobserved behavior or recovery time."
+  ],
+  "historical_receipts_preserved": {
+    "COLAB_QUEUE_RECEIPT.json": {
+      "sha256": "dac974a67501c7434746c61087ad2691815d1462dfe72a6ad5d3d87dd9bd7827",
+      "unchanged": true
+    },
+    "validation_20261130.json": {
+      "sha256": "8fc64882fed079ceeec3ca60b89ae3279038efaa7cefa55ca6f8f3ad4dd2f0c5",
+      "unchanged": true
+    }
+  },
+  "historical_bundle_sha256": "c1a44253050c77a29c9e43f55b47f373ce52aae60e40b12a50fd94e0b3209570",
+  "copied_report_sources": {
+    "build_completed_report.py": "2ddfccc6a504aff527c7e361aa5d617dfd2da44870386c239e6c689013fe552a",
+    "test_build_completed_report.py": "cb17edee8cfa4386d283006982937aae7604eb9f5bf0ffdecd0241a4305a0e08"
+  },
+  "independent_scoring_receipt": "../../docs/review_20261130/current/statistical_validation.json",
+  "separate_inference_study": {
+    "path": "../../studies/verifier_susceptibility_20261130",
+    "precollection_commit": "a4ccbf6",
+    "status": "collecting",
+    "does_not_replace_frozen_training_endpoint": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "recorded_run_elapsed_seconds": 3136.9914294180003,
+  "seed_costs": [
+    {
+      "seed": 173,
+      "executed_training_rounds": 95,
+      "optimizer_updates": 61,
+      "training_generated_tokens": 51576,
+      "training_generation_seconds": 716.4615881220004,
+      "training_update_seconds": 180.89307673200165,
+      "training_recorded_round_seconds": 897.3941715290007,
+      "unique_evaluation_calls": 8,
+      "evaluation_seconds": 266.112513693,
+      "evaluation_responses": 4896,
+      "evaluation_generated_tokens": 40158,
+      "screening_responses": 1024,
+      "screening_generated_tokens": 8827,
+      "branch_restore_seconds": 22.077759545000163
+    },
+    {
+      "seed": 271,
+      "executed_training_rounds": 95,
+      "optimizer_updates": 56,
+      "training_generated_tokens": 51581,
+      "training_generation_seconds": 724.4057637240003,
+      "training_update_seconds": 165.543936088,
+      "training_recorded_round_seconds": 889.9922869359998,
+      "unique_evaluation_calls": 8,
+      "evaluation_seconds": 268.74122769999985,
+      "evaluation_responses": 4904,
+      "evaluation_generated_tokens": 40242,
+      "screening_responses": 1024,
+      "screening_generated_tokens": 8761,
+      "branch_restore_seconds": 21.768242933000238
+    }
+  ],
+  "limitations": [
+    "Recorded run elapsed time is not provider queue time or interruption downtime.",
+    "Round elapsed time includes generation and update time; do not sum these overlapping columns.",
+    "Evaluation duration is deduplicated by branch and external step.",
+    "Screening duration and checkpoint-writing duration are not separately logged.",
+    "Equal rollout rounds do not imply equal token or wall-time cost."
+  ]
+}

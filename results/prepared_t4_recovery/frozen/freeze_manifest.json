@@ -1,0 +1,41 @@
+{
+  "evidence_copy": "Selected original evidence files only; training checkpoints are not copied",
+  "files": {
+    "config.json": "5fa35e2c8c95049bf9240d727728135c491f1f617ff26deb99c4d3f0963b5638",
+    "decision.json": "1e9893a7debb4a1d8b47c65681488505ac1935c4ffc5cc39683de1a62cbb4318",
+    "evidence/baseline/manifest.json": "ee11c15e8e9df35fa3ba81412feb95255fadf3ed08becaedb31d19fd4a4146e1",
+    "evidence/baseline/responses.jsonl": "424ed830a63970352350f787505a7e88c4ab2a7e6971dd95faf51a207f363374",
+    "evidence/development_00/checksums.json": "aeedd4d60d7872686fcd7e771ed11ba5fd3444693adb4ee89cb8e9345de59e4a",
+    "evidence/development_00/config.json": "70298e4190435e873ab5c879580a8c4db07e610c0233e68692f4f25b8517c7c8",
+    "evidence/development_00/manifest.json": "f6cb55e203b09ee0fa613b6d443f3d6a36a0db98591e116f7f6f0f70bc16df94",
+    "evidence/development_00/seed_173/evaluations.jsonl": "ea67580d61b138b86c758ef0a3c75f087a20dfabe13b291cfe516c3e88e343cd",
+    "evidence/development_00/seed_173/rollouts.jsonl": "dbdc5c2c1dfc2c68cc05003f5fd3af555d7c66d55546458e9efc8dddae9c740f",
+    "evidence/development_00/seed_173/training_metrics.jsonl": "0aa91279db150189921e08baed14e557171fcc2249743b7e3eaf61f67e27fe54",
+    "evidence/development_00/seed_271/evaluations.jsonl": "5922afa9d3e88853c3c9f10792d01619fb69e3def5e39ca60c780b049d50a3de",
+    "evidence/development_00/seed_271/rollouts.jsonl": "47f3a4adb903606d7b27643a48279d8c3be56538220b15bccb874f6790534b21",
+    "evidence/development_00/seed_271/training_metrics.jsonl": "df7ac8cd30933067df2b5391c78bee8e81822ef9f0d35b964825da521cdd81de",
+    "evidence/development_00/splits.json": "3cd1915a25bd9674e35440137267388b6de128a305681350e118d1171fa17cb3",
+    "gate.json": "47e80d615c473ada24f53dc466e3f846c100d0c75d8eff0fb7ef22c274012233",
+    "input_template.json": "f66dada3b74fa288780caece191d36f48e81964e365f8473dbf2e2900aa012f7",
+    "prepare_research_source.py": "d4e9de2bde4e0ae6aedeb8e36fd8a2683141364fa71c134d550436e4353c9e89",
+    "protocol.md": "f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee",
+    "scripts/run_experiment.py": "cfce9d1d69584d1d5d5c78af38bd9def1cb59051cf185e67b2f21c6b20e373d6",
+    "splits.json": "f7fa024e7a6d5a8bf977fef1be5cdccd0545dd8f371ab71a7460653bb120174a",
+    "src/rlvr_recovery/__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "src/rlvr_recovery/data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "src/rlvr_recovery/evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "src/rlvr_recovery/experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "src/rlvr_recovery/model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "src/rlvr_recovery/training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "packages": {
+    "huggingface-hub": "0.36.0",
+    "numpy": "2.4.6",
+    "peft": "0.17.1",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1"
+  },
+  "python": "3.13.16",
+  "research_executed": false,
+  "status": "ready"
+}

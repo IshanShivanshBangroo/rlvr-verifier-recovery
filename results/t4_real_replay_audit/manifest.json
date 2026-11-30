@@ -1,0 +1,174 @@
+{
+  "stage": "gpu_one_update_replay_audit",
+  "status": "passed",
+  "started_utc": "2026-11-30T05:31:08.334475+00:00",
+  "scope": "Real replay of one development update; implementation and determinism evidence, not a capability or recovery finding.",
+  "audit_script_sha256": "015dd59d462dc9970292753c13831cab9af8a9abfd2e57f32b2aa19466805d2f",
+  "model_calls_started": true,
+  "new_policy_updates": 1,
+  "elapsed_seconds": 63.02421294400028,
+  "input_sha256": {
+    "/content/rlvr-verifier-recovery-t4/results/qualification/t4_actual_update_check/after.pt": "782160792df0487e7d722db9658875b0de1ec0cbff244688acc6b507fda98ed1",
+    "/content/rlvr-verifier-recovery-t4/results/qualification/t4_actual_update_check/responses.jsonl": "41ed31de732302bdafe36176bed7e42d39494022a14e422315df13656994d8a9",
+    "/content/rlvr-verifier-recovery-t4/results/qualification/t4_actual_update_check/before.pt": "bcfdf08534d8d6c4a814ea77e103c726a325475ec893b56225b42f12fc0ebd59",
+    "/content/rlvr-verifier-recovery-t4/results/qualification/t4_actual_update_check/manifest.json": "48a7a1723f1954c045b2909ea9cd3cd4b635d9b8c309883545a2617b4162cc0d",
+    "/content/rlvr-verifier-recovery-t4/results/qualification/t4_actual_update_check/evaluations.jsonl": "9541c12e1d642f634cab0f0102ac2159576e6f0ba45d43e0327dadbaef3655c6",
+    "/content/rlvr-recovery-followup/scripts/check_gpu_feasibility.py": "c4146374aad82a0a29b0b6c23ec2325a8dbf994a2950a328f39620dd940e2467",
+    "/content/rlvr-recovery-followup/src/rlvr_recovery/__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "/content/rlvr-recovery-followup/src/rlvr_recovery/data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "/content/rlvr-recovery-followup/src/rlvr_recovery/evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "/content/rlvr-recovery-followup/src/rlvr_recovery/experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "/content/rlvr-recovery-followup/src/rlvr_recovery/model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "/content/rlvr-recovery-followup/src/rlvr_recovery/training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+    "/content/rlvr-verifier-recovery-t4/results/qualification/t4_actual_update_check/checksums.json": "7097e246774a2216566fcd246b7c0c5a922647b69becf503eaad306983ca8839",
+    "/content/rlvr-verifier-recovery-t4/results/qualification/qwen05b_gpu_fresh_64x8_cap32/tasks.json": "692ac1b1293fb1198f18ae0b43dee7970206a6267432281b9e4199fb3e91e328",
+    "/content/rlvr-verifier-recovery-t4/PACKAGE_MANIFEST.json": "cbf0d14286d30511926755e7439db41ca1da799f42fdd3ad70ace9a39951d66a",
+    "/content/rlvr-verifier-recovery-t4/results/qualification_training_t4/20261130T033115Z-development-33bc4814/manifest.json": "f6cb55e203b09ee0fa613b6d443f3d6a36a0db98591e116f7f6f0f70bc16df94",
+    "/content/rlvr-verifier-recovery-t4/results/qualification_training_t4/20261130T033115Z-development-33bc4814/config.json": "70298e4190435e873ab5c879580a8c4db07e610c0233e68692f4f25b8517c7c8"
+  },
+  "scientific_source_sha256": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "runtime": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.4.6"
+    },
+    "cuda": "13.0",
+    "gpu": "Tesla T4"
+  },
+  "runtime_comparison": {
+    "equal": true,
+    "mismatch_count": 0,
+    "examples": [],
+    "examples_truncated": false,
+    "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+  },
+  "measured_backend_settings": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "deterministic_algorithms": true,
+    "cuda_device_count": 1,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false,
+    "limit": "The original manifest did not record every backend flag, so those flags cannot all be independently matched retrospectively."
+  },
+  "model_metadata_comparison": {
+    "equal": true,
+    "mismatch_count": 0,
+    "examples": [],
+    "examples_truncated": false,
+    "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+  },
+  "restored_before_comparison": {
+    "equal": true,
+    "mismatch_count": 0,
+    "examples": [],
+    "examples_truncated": false,
+    "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+  },
+  "generation_seconds": 12.17958274800003,
+  "training_response_comparison": {
+    "equal": true,
+    "mismatch_count": 0,
+    "examples": [],
+    "examples_truncated": false,
+    "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+  },
+  "update_seconds": 2.070366832000218,
+  "update": {
+    "optimizer_updated": true,
+    "loss": -0.04829421533213463,
+    "grad_norm": 0.21701809763908386,
+    "mean_reward": 0.859375,
+    "mean_advantage": 4.656612873077393e-10,
+    "nonzero_advantages": 8,
+    "groups": 8,
+    "rollouts": 64,
+    "objective": "group_relative_on_policy_response_mean_kl0_single_update"
+  },
+  "update_metrics_comparison": {
+    "equal": true,
+    "mismatch_count": 0,
+    "examples": [],
+    "examples_truncated": false,
+    "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+  },
+  "post_update_component_comparisons": {
+    "model": {
+      "equal": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "examples_truncated": false,
+      "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+    },
+    "optimizer": {
+      "equal": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "examples_truncated": false,
+      "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+    },
+    "scheduler": {
+      "equal": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "examples_truncated": false,
+      "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+    },
+    "rng": {
+      "equal": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "examples_truncated": false,
+      "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+    },
+    "data_cursor": {
+      "equal": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "examples_truncated": false,
+      "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+    },
+    "optimizer_step": {
+      "equal": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "examples_truncated": false,
+      "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+    }
+  },
+  "post_update_full_state_comparison": {
+    "equal": true,
+    "mismatch_count": 0,
+    "examples": [],
+    "examples_truncated": false,
+    "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+  },
+  "archived_after_sha256": "782160792df0487e7d722db9658875b0de1ec0cbff244688acc6b507fda98ed1",
+  "replayed_after_sha256": "782160792df0487e7d722db9658875b0de1ec0cbff244688acc6b507fda98ed1",
+  "evaluation_seconds": 1.338719621999644,
+  "greedy_evaluation_comparison": {
+    "equal": true,
+    "mismatch_count": 0,
+    "examples": [],
+    "examples_truncated": false,
+    "scope": "Logical values; tensor/array bytes and float sign bits are compared. Serialized checkpoint container bytes need not match."
+  },
+  "passed": true,
+  "peak_allocated_bytes": 2230689792,
+  "peak_reserved_bytes": 2430599168,
+  "completed_utc": "2026-11-30T05:32:11.316660+00:00",
+  "original_inputs_unchanged": true
+}

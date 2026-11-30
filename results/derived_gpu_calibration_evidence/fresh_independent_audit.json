@@ -1,0 +1,30 @@
+{
+  "audit_source_sha256": "80edff0459c03af3b83930c1da2a6e7b1bf4fcdfd39d2c725c029f38d25d512f",
+  "checks": {
+    "cap_consistency": 512,
+    "complete_groups": 1,
+    "completed": 1,
+    "eligible": 512,
+    "file_hash": 4,
+    "finish_consistency": 512,
+    "format_ok": 512,
+    "frozen_task": 512,
+    "generated_count": 512,
+    "numeric_correct": 512,
+    "response_mask": 512,
+    "response_total": 1,
+    "source_hash": 7,
+    "strict_correct": 512,
+    "task_coverage": 1,
+    "token_count": 512,
+    "truncated": 512,
+    "underestimate_10pct": 512,
+    "unique_sample": 512,
+    "unique_tasks": 1
+  },
+  "errors": [],
+  "independent_arithmetic": "fractions.Fraction; no project evaluator import",
+  "passed": true,
+  "records": 512,
+  "scorer_source_sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163"
+}

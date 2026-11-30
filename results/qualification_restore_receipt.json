@@ -1,0 +1,22 @@
+{
+  "original_training_exit": 0,
+  "original_exit_evidence": {
+    "status": "failed",
+    "run_id": "20261130T033115Z-development-33bc4814",
+    "process_exit": 0,
+    "error": "ValueError(\"'results/qualification_training_t4.log' is not in the subpath of '/content/rlvr-verifier-recovery-t4'\")"
+  },
+  "backup_source": "/content/drive/MyDrive/RLVR_Verifier_Recovery/backups/qualification_20261130T042604889117Z",
+  "verified_backup_files": 47,
+  "restore_progress": {
+    "branch_committed_seconds": 338.2474296690002,
+    "branch_index": 0,
+    "branch_started": false,
+    "next_round": 0,
+    "seed_index": 2,
+    "stage": "initialize"
+  },
+  "finalization_exit": 0,
+  "new_training_rounds": 0,
+  "reason": "The original runtime ended after successful training. The ZIP export had a relative-path error. Complete raw records and checkpoints were restored from the verified final committed backup; the unchanged runner only finalized the completed inventory."
+}

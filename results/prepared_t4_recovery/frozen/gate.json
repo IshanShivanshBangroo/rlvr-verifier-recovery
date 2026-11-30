@@ -1,0 +1,26 @@
+{
+  "baseline_manifest": {
+    "path": "evidence/baseline/manifest.json",
+    "sha256": "ee11c15e8e9df35fa3ba81412feb95255fadf3ed08becaedb31d19fd4a4146e1"
+  },
+  "deficit_manifests": [
+    {
+      "checksums_sha256": "aeedd4d60d7872686fcd7e771ed11ba5fd3444693adb4ee89cb8e9345de59e4a",
+      "path": "evidence/development_00/manifest.json",
+      "sha256": "f6cb55e203b09ee0fa613b6d443f3d6a36a0db98591e116f7f6f0f70bc16df94"
+    }
+  ],
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "passed": true,
+  "protocol_sha256": "f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "scientific_config_sha256": "68aba0f6fb5fb1c5779ad41faa8ed2811f7bc85cf31d71c4f6f229e364ccec43",
+  "source_hashes": {
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "split_sha256": "f7fa024e7a6d5a8bf977fef1be5cdccd0545dd8f371ab71a7460653bb120174a"
+}

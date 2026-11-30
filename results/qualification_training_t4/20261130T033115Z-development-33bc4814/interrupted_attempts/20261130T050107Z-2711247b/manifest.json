@@ -1,0 +1,101 @@
+{
+  "budget_unit": "rollout_rounds",
+  "completed_branches": [
+    {
+      "branch": "clean",
+      "final_checkpoint": "seed_173/checkpoints/clean/final.pt",
+      "final_checkpoint_sha256": "eea2a6bed1139ad7d0da1d602dab2d2a1d05bafde8423d4672dc5d923d266ad1",
+      "final_optimizer_step": 28,
+      "restore_seconds": 7.564619117999882,
+      "seconds": 387.10729364300005,
+      "seed": 173
+    },
+    {
+      "branch": "continue",
+      "final_checkpoint": "seed_173/checkpoints/continue/final.pt",
+      "final_checkpoint_sha256": "d2b33cb0e973678ea7dd8a44d1b7a66945c51439413b828578c354603e88950d",
+      "final_optimizer_step": 21,
+      "restore_seconds": 8.050340961000074,
+      "seconds": 6.570176903999936,
+      "seed": 173
+    },
+    {
+      "branch": "random",
+      "final_checkpoint": "seed_173/checkpoints/random/final.pt",
+      "final_checkpoint_sha256": "e4e60c47edf2f3bca15fe0cd6a4ddb8bf5cc0bcfc9af61059495b5bfca48ebc6",
+      "final_optimizer_step": 20,
+      "restore_seconds": 6.462799466000206,
+      "seconds": 363.44323239100004,
+      "seed": 173
+    },
+    {
+      "branch": "clean",
+      "final_checkpoint": "seed_271/checkpoints/clean/final.pt",
+      "final_checkpoint_sha256": "8b9b1ce80c63bffdd9fc69164fd2fae86087c34b788929b7500fcd37dcaa6972",
+      "final_optimizer_step": 27,
+      "restore_seconds": 6.946922524999991,
+      "seconds": 392.21321371899967,
+      "seed": 271
+    },
+    {
+      "branch": "continue",
+      "final_checkpoint": "seed_271/checkpoints/continue/final.pt",
+      "final_checkpoint_sha256": "40d05535e7044d37a19e96f09c206a98a1297127ad29062342dad743c75fdddb",
+      "final_optimizer_step": 17,
+      "restore_seconds": 6.543260638999982,
+      "seconds": 7.9449515349997455,
+      "seed": 271
+    },
+    {
+      "branch": "random",
+      "final_checkpoint": "seed_271/checkpoints/random/final.pt",
+      "final_checkpoint_sha256": "b27f4f264144a585d347b454eb77133e8821b263144fb607567d42936d3a74ce",
+      "final_optimizer_step": 20,
+      "restore_seconds": 8.278059769000265,
+      "seconds": 352.80073223499994,
+      "seed": 271
+    }
+  ],
+  "completed_seeds": [
+    173,
+    271
+  ],
+  "config_sha256": "d38e50315a429222e5520f9443c3f4bb5dea7b1043781a361ae0ad9576b422b5",
+  "created_utc": "20261130T033115Z",
+  "elapsed_seconds": 3136.9806747370003,
+  "evidence_type": "exploratory_training",
+  "notes": [
+    "Fixed round budgets do not imply equal token or wall-time compute.",
+    "Rollback restores the training data cursor and replays clean training.",
+    "Random matching uses its own current batch, not another branch's outputs."
+  ],
+  "peak_process_rss_bytes": 6236938240,
+  "resume_version": 1,
+  "runtime": {
+    "cuda_available": true,
+    "cuda_device_count": 1,
+    "gpu_memory_bytes": 15637086208,
+    "gpu_name": "Tesla T4",
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.4.6",
+      "peft": "0.17.1",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1"
+    },
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch_num_threads": 1
+  },
+  "source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "split_sha256": "3cd1915a25bd9674e35440137267388b6de128a305681350e118d1171fa17cb3",
+  "stage": "development",
+  "status": "running"
+}

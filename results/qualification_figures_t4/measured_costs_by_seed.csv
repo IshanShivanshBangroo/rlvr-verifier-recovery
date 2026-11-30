@@ -1,0 +1,3 @@
+seed,executed_training_rounds,optimizer_updates,training_generated_tokens,training_generation_seconds,training_update_seconds,training_recorded_round_seconds,unique_evaluation_calls,evaluation_seconds,evaluation_responses,evaluation_generated_tokens,screening_responses,screening_generated_tokens,branch_restore_seconds
+173,95,61,51576,716.4615881220004,180.89307673200165,897.3941715290007,8,266.112513693,4896,40158,1024,8827,22.077759545000163
+271,95,56,51581,724.4057637240003,165.543936088,889.9922869359998,8,268.74122769999985,4904,40242,1024,8761,21.768242933000238

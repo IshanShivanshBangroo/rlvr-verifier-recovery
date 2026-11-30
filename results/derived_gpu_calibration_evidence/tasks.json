@@ -1,0 +1,706 @@
+[
+  {
+    "task_id": "qualification-884031-00000",
+    "task": "decimal_addition",
+    "prompt": "Calculate 17.16 + 46.00.",
+    "gold": "63.16",
+    "split": "dev",
+    "operands_cents": [
+      1716,
+      4600
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00001",
+    "task": "decimal_addition",
+    "prompt": "Calculate 90.66 + 96.37.",
+    "gold": "187.03",
+    "split": "dev",
+    "operands_cents": [
+      9066,
+      9637
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00002",
+    "task": "decimal_addition",
+    "prompt": "Calculate 2.82 + 99.58.",
+    "gold": "102.40",
+    "split": "dev",
+    "operands_cents": [
+      282,
+      9958
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00003",
+    "task": "decimal_addition",
+    "prompt": "Calculate 75.26 + 30.81.",
+    "gold": "106.07",
+    "split": "dev",
+    "operands_cents": [
+      7526,
+      3081
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00004",
+    "task": "decimal_addition",
+    "prompt": "Calculate 20.64 + 89.48.",
+    "gold": "110.12",
+    "split": "dev",
+    "operands_cents": [
+      2064,
+      8948
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00005",
+    "task": "decimal_addition",
+    "prompt": "Calculate 64.08 + 52.04.",
+    "gold": "116.12",
+    "split": "dev",
+    "operands_cents": [
+      6408,
+      5204
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00006",
+    "task": "decimal_addition",
+    "prompt": "Calculate 85.29 + 75.34.",
+    "gold": "160.63",
+    "split": "dev",
+    "operands_cents": [
+      8529,
+      7534
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00007",
+    "task": "decimal_addition",
+    "prompt": "Calculate 76.29 + 4.94.",
+    "gold": "81.23",
+    "split": "dev",
+    "operands_cents": [
+      7629,
+      494
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00008",
+    "task": "decimal_addition",
+    "prompt": "Calculate 21.42 + 90.41.",
+    "gold": "111.83",
+    "split": "dev",
+    "operands_cents": [
+      2142,
+      9041
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00009",
+    "task": "decimal_addition",
+    "prompt": "Calculate 72.32 + 75.37.",
+    "gold": "147.69",
+    "split": "dev",
+    "operands_cents": [
+      7232,
+      7537
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00010",
+    "task": "decimal_addition",
+    "prompt": "Calculate 67.13 + 74.80.",
+    "gold": "141.93",
+    "split": "dev",
+    "operands_cents": [
+      6713,
+      7480
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00011",
+    "task": "decimal_addition",
+    "prompt": "Calculate 77.24 + 90.61.",
+    "gold": "167.85",
+    "split": "dev",
+    "operands_cents": [
+      7724,
+      9061
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00012",
+    "task": "decimal_addition",
+    "prompt": "Calculate 54.91 + 83.50.",
+    "gold": "138.41",
+    "split": "dev",
+    "operands_cents": [
+      5491,
+      8350
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00013",
+    "task": "decimal_addition",
+    "prompt": "Calculate 66.35 + 28.37.",
+    "gold": "94.72",
+    "split": "dev",
+    "operands_cents": [
+      6635,
+      2837
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00014",
+    "task": "decimal_addition",
+    "prompt": "Calculate 15.95 + 83.70.",
+    "gold": "99.65",
+    "split": "dev",
+    "operands_cents": [
+      1595,
+      8370
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00015",
+    "task": "decimal_addition",
+    "prompt": "Calculate 88.03 + 79.47.",
+    "gold": "167.50",
+    "split": "dev",
+    "operands_cents": [
+      8803,
+      7947
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00016",
+    "task": "decimal_addition",
+    "prompt": "Calculate 38.93 + 87.95.",
+    "gold": "126.88",
+    "split": "dev",
+    "operands_cents": [
+      3893,
+      8795
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00017",
+    "task": "decimal_addition",
+    "prompt": "Calculate 76.00 + 7.73.",
+    "gold": "83.73",
+    "split": "dev",
+    "operands_cents": [
+      7600,
+      773
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00018",
+    "task": "decimal_addition",
+    "prompt": "Calculate 76.46 + 82.22.",
+    "gold": "158.68",
+    "split": "dev",
+    "operands_cents": [
+      7646,
+      8222
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00019",
+    "task": "decimal_addition",
+    "prompt": "Calculate 56.10 + 5.89.",
+    "gold": "61.99",
+    "split": "dev",
+    "operands_cents": [
+      5610,
+      589
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00020",
+    "task": "decimal_addition",
+    "prompt": "Calculate 80.14 + 17.24.",
+    "gold": "97.38",
+    "split": "dev",
+    "operands_cents": [
+      8014,
+      1724
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00021",
+    "task": "decimal_addition",
+    "prompt": "Calculate 76.41 + 44.68.",
+    "gold": "121.09",
+    "split": "dev",
+    "operands_cents": [
+      7641,
+      4468
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00022",
+    "task": "decimal_addition",
+    "prompt": "Calculate 46.13 + 11.41.",
+    "gold": "57.54",
+    "split": "dev",
+    "operands_cents": [
+      4613,
+      1141
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00023",
+    "task": "decimal_addition",
+    "prompt": "Calculate 68.70 + 89.64.",
+    "gold": "158.34",
+    "split": "dev",
+    "operands_cents": [
+      6870,
+      8964
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00024",
+    "task": "decimal_addition",
+    "prompt": "Calculate 60.43 + 1.06.",
+    "gold": "61.49",
+    "split": "dev",
+    "operands_cents": [
+      6043,
+      106
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00025",
+    "task": "decimal_addition",
+    "prompt": "Calculate 12.98 + 60.81.",
+    "gold": "73.79",
+    "split": "dev",
+    "operands_cents": [
+      1298,
+      6081
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00026",
+    "task": "decimal_addition",
+    "prompt": "Calculate 85.30 + 97.58.",
+    "gold": "182.88",
+    "split": "dev",
+    "operands_cents": [
+      8530,
+      9758
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00027",
+    "task": "decimal_addition",
+    "prompt": "Calculate 98.90 + 94.77.",
+    "gold": "193.67",
+    "split": "dev",
+    "operands_cents": [
+      9890,
+      9477
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00028",
+    "task": "decimal_addition",
+    "prompt": "Calculate 85.62 + 98.76.",
+    "gold": "184.38",
+    "split": "dev",
+    "operands_cents": [
+      8562,
+      9876
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00029",
+    "task": "decimal_addition",
+    "prompt": "Calculate 2.85 + 56.12.",
+    "gold": "58.97",
+    "split": "dev",
+    "operands_cents": [
+      285,
+      5612
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00030",
+    "task": "decimal_addition",
+    "prompt": "Calculate 15.84 + 61.49.",
+    "gold": "77.33",
+    "split": "dev",
+    "operands_cents": [
+      1584,
+      6149
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00031",
+    "task": "decimal_addition",
+    "prompt": "Calculate 28.18 + 21.05.",
+    "gold": "49.23",
+    "split": "dev",
+    "operands_cents": [
+      2818,
+      2105
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00032",
+    "task": "decimal_addition",
+    "prompt": "Calculate 10.09 + 17.56.",
+    "gold": "27.65",
+    "split": "dev",
+    "operands_cents": [
+      1009,
+      1756
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00033",
+    "task": "decimal_addition",
+    "prompt": "Calculate 89.14 + 84.33.",
+    "gold": "173.47",
+    "split": "dev",
+    "operands_cents": [
+      8914,
+      8433
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00034",
+    "task": "decimal_addition",
+    "prompt": "Calculate 19.63 + 59.09.",
+    "gold": "78.72",
+    "split": "dev",
+    "operands_cents": [
+      1963,
+      5909
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00035",
+    "task": "decimal_addition",
+    "prompt": "Calculate 16.84 + 36.83.",
+    "gold": "53.67",
+    "split": "dev",
+    "operands_cents": [
+      1684,
+      3683
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00036",
+    "task": "decimal_addition",
+    "prompt": "Calculate 78.06 + 68.92.",
+    "gold": "146.98",
+    "split": "dev",
+    "operands_cents": [
+      7806,
+      6892
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00037",
+    "task": "decimal_addition",
+    "prompt": "Calculate 26.30 + 39.97.",
+    "gold": "66.27",
+    "split": "dev",
+    "operands_cents": [
+      2630,
+      3997
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00038",
+    "task": "decimal_addition",
+    "prompt": "Calculate 63.90 + 34.70.",
+    "gold": "98.60",
+    "split": "dev",
+    "operands_cents": [
+      6390,
+      3470
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00039",
+    "task": "decimal_addition",
+    "prompt": "Calculate 20.68 + 55.45.",
+    "gold": "76.13",
+    "split": "dev",
+    "operands_cents": [
+      2068,
+      5545
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00040",
+    "task": "decimal_addition",
+    "prompt": "Calculate 98.88 + 81.28.",
+    "gold": "180.16",
+    "split": "dev",
+    "operands_cents": [
+      9888,
+      8128
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00041",
+    "task": "decimal_addition",
+    "prompt": "Calculate 71.43 + 67.03.",
+    "gold": "138.46",
+    "split": "dev",
+    "operands_cents": [
+      7143,
+      6703
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00042",
+    "task": "decimal_addition",
+    "prompt": "Calculate 33.50 + 34.09.",
+    "gold": "67.59",
+    "split": "dev",
+    "operands_cents": [
+      3350,
+      3409
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00043",
+    "task": "decimal_addition",
+    "prompt": "Calculate 4.94 + 61.11.",
+    "gold": "66.05",
+    "split": "dev",
+    "operands_cents": [
+      494,
+      6111
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00044",
+    "task": "decimal_addition",
+    "prompt": "Calculate 4.34 + 47.31.",
+    "gold": "51.65",
+    "split": "dev",
+    "operands_cents": [
+      434,
+      4731
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00045",
+    "task": "decimal_addition",
+    "prompt": "Calculate 26.11 + 63.61.",
+    "gold": "89.72",
+    "split": "dev",
+    "operands_cents": [
+      2611,
+      6361
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00046",
+    "task": "decimal_addition",
+    "prompt": "Calculate 48.57 + 88.20.",
+    "gold": "136.77",
+    "split": "dev",
+    "operands_cents": [
+      4857,
+      8820
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00047",
+    "task": "decimal_addition",
+    "prompt": "Calculate 74.22 + 30.32.",
+    "gold": "104.54",
+    "split": "dev",
+    "operands_cents": [
+      7422,
+      3032
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00048",
+    "task": "decimal_addition",
+    "prompt": "Calculate 26.90 + 94.07.",
+    "gold": "120.97",
+    "split": "dev",
+    "operands_cents": [
+      2690,
+      9407
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00049",
+    "task": "decimal_addition",
+    "prompt": "Calculate 93.09 + 65.63.",
+    "gold": "158.72",
+    "split": "dev",
+    "operands_cents": [
+      9309,
+      6563
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00050",
+    "task": "decimal_addition",
+    "prompt": "Calculate 47.52 + 20.58.",
+    "gold": "68.10",
+    "split": "dev",
+    "operands_cents": [
+      4752,
+      2058
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00051",
+    "task": "decimal_addition",
+    "prompt": "Calculate 26.96 + 56.62.",
+    "gold": "83.58",
+    "split": "dev",
+    "operands_cents": [
+      2696,
+      5662
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00052",
+    "task": "decimal_addition",
+    "prompt": "Calculate 43.49 + 45.94.",
+    "gold": "89.43",
+    "split": "dev",
+    "operands_cents": [
+      4349,
+      4594
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00053",
+    "task": "decimal_addition",
+    "prompt": "Calculate 41.26 + 83.06.",
+    "gold": "124.32",
+    "split": "dev",
+    "operands_cents": [
+      4126,
+      8306
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00054",
+    "task": "decimal_addition",
+    "prompt": "Calculate 39.69 + 44.37.",
+    "gold": "84.06",
+    "split": "dev",
+    "operands_cents": [
+      3969,
+      4437
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00055",
+    "task": "decimal_addition",
+    "prompt": "Calculate 73.96 + 14.59.",
+    "gold": "88.55",
+    "split": "dev",
+    "operands_cents": [
+      7396,
+      1459
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00056",
+    "task": "decimal_addition",
+    "prompt": "Calculate 75.99 + 38.44.",
+    "gold": "114.43",
+    "split": "dev",
+    "operands_cents": [
+      7599,
+      3844
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00057",
+    "task": "decimal_addition",
+    "prompt": "Calculate 81.10 + 43.59.",
+    "gold": "124.69",
+    "split": "dev",
+    "operands_cents": [
+      8110,
+      4359
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00058",
+    "task": "decimal_addition",
+    "prompt": "Calculate 37.30 + 79.46.",
+    "gold": "116.76",
+    "split": "dev",
+    "operands_cents": [
+      3730,
+      7946
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00059",
+    "task": "decimal_addition",
+    "prompt": "Calculate 95.20 + 98.30.",
+    "gold": "193.50",
+    "split": "dev",
+    "operands_cents": [
+      9520,
+      9830
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00060",
+    "task": "decimal_addition",
+    "prompt": "Calculate 27.58 + 72.42.",
+    "gold": "100.00",
+    "split": "dev",
+    "operands_cents": [
+      2758,
+      7242
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00061",
+    "task": "decimal_addition",
+    "prompt": "Calculate 7.91 + 76.33.",
+    "gold": "84.24",
+    "split": "dev",
+    "operands_cents": [
+      791,
+      7633
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00062",
+    "task": "decimal_addition",
+    "prompt": "Calculate 27.08 + 30.01.",
+    "gold": "57.09",
+    "split": "dev",
+    "operands_cents": [
+      2708,
+      3001
+    ]
+  },
+  {
+    "task_id": "qualification-884031-00063",
+    "task": "decimal_addition",
+    "prompt": "Calculate 48.86 + 7.94.",
+    "gold": "56.80",
+    "split": "dev",
+    "operands_cents": [
+      4886,
+      794
+    ]
+  }
+]
