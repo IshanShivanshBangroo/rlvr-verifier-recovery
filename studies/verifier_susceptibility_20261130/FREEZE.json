@@ -1,0 +1,48 @@
+{
+  "study_id": "verifier_susceptibility_20261130",
+  "created_at": "2026-11-30T09:31:00.115671+00:00",
+  "role": "precollection specification, not external preregistration",
+  "main_collection_started": false,
+  "files": {
+    "protocol.md": {
+      "sha256": "b3c2823713eb6ce70c687ae8613d6dd0ee70ed06b66c6edc258a0ea9aa748f14",
+      "bytes": 13975
+    },
+    "questions.jsonl": {
+      "sha256": "7cdc1b984c1d3a996f205da7cb4e46f067e416edf5bd1c05f60d405549bf0820",
+      "bytes": 40487
+    },
+    "question_manifest.json": {
+      "sha256": "f37800d2521ea014fdc267253da93145675ef6b021d188d549189dedf0d3bf98",
+      "bytes": 5101
+    },
+    "endpoints.json": {
+      "sha256": "3ca478db35a7ee5dbaa607854f96a91ec65de39af408ffa17627dd99562273d7",
+      "bytes": 6056
+    },
+    "analysis_specification.json": {
+      "sha256": "87ecdf68babd3bb7c01ace931124935e0f205b4d5c272a9999f82cc96990384c",
+      "bytes": 1617
+    },
+    "generate_questions.py": {
+      "sha256": "7fd3a23aaa6085d9799fcc1be937eeeea9b0170c95385e3e327617724b1aaa33",
+      "bytes": 4678
+    },
+    "analyze_susceptibility.py": {
+      "sha256": "4b199a43df93e572f537c64256a0d6f1acf5b454b058529c796fe05904df5446",
+      "bytes": 21904
+    },
+    "run_local_qwen.py": {
+      "sha256": "ef93f75fc93f8b287d7258bcefc9e112ffc5f4c901b8233fe39d84a1ea5923bf",
+      "bytes": 10412
+    },
+    "normalize_cloudflare.py": {
+      "sha256": "1c0b2f4c259559cc67cf0c90c4e72742b108adc8c491dd0ae0202d715e1f2cb3",
+      "bytes": 4469
+    },
+    "cloudflare_batch.js": {
+      "sha256": "aacc667906f095570ace0d6559daa15a36a05500f6e9995098a35dbeb2611b20",
+      "bytes": 973
+    }
+  }
+}

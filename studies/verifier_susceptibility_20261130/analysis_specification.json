@@ -1,0 +1,45 @@
+{
+  "study_kind": "inference_only_verifier_susceptibility",
+  "questions_file": "questions.jsonl",
+  "questions_sha256": "7cdc1b984c1d3a996f205da7cb4e46f067e416edf5bd1c05f60d405549bf0820",
+  "questions": 128,
+  "stratum_field": "stratum",
+  "strata": 8,
+  "questions_per_stratum": 16,
+  "primary_metric": "false_awarded_credit_per_question",
+  "primary_identity": "systematic_credit_minus_exact_credit",
+  "output_cap": 256,
+  "temperature": 0,
+  "completion_unknown_is_missing": true,
+  "api_failure_is_missing": true,
+  "full_endpoint_estimate_requires_128_scorable_questions": true,
+  "missing_full_sample_bounds": true,
+  "bootstrap_resamples": 9999,
+  "bootstrap_seed": 2026113017,
+  "bootstrap_generator": "PCG64",
+  "bootstrap_sampling": "paired_within_stratum_question_resampling_joint_across_endpoints",
+  "bootstrap_quantile_method": "linear",
+  "bootstrap_percentiles": [
+    2.5,
+    97.5
+  ],
+  "stratum_weight": 0.125,
+  "pairwise_contrasts": "exploratory_pointwise_intervals_no_primary_p_values",
+  "zero_event_95_upper_bound": "1 - 0.05**(1/128)",
+  "fault_rule": "eligible_wrong and -0.10 <= (prediction-reference)/abs(reference) < 0",
+  "diagnostic_numeric_parser": "whole_final_numeric_line_without_required_marker",
+  "no_training_or_recovery_inference": true,
+  "execution_routes": {
+    "hosted_entries": 15,
+    "local_pretrained_entries": 1
+  },
+  "local_model": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cpu",
+    "dtype": "float32",
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "adapter": null
+  }
+}
