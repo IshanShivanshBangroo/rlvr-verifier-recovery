@@ -1,0 +1,22 @@
+{
+  "model_calls": 0,
+  "selection_rule": "Starting from871031, increment the split seed until no operand identities overlap. Selection used identities only; no model answers were generated or inspected.",
+  "candidates_checked": [
+    {
+      "data_seed": 871031,
+      "overlap_count": 1
+    },
+    {
+      "data_seed": 871032,
+      "overlap_count": 0
+    }
+  ],
+  "selected_data_seed": 871032,
+  "prior_unique_pairs": 1632,
+  "proposed_unique_pairs": 4768,
+  "template_sha256": "f66dada3b74fa288780caece191d36f48e81964e365f8473dbf2e2900aa012f7",
+  "qualification_config_sha256": "9110eb86bd713b05399c227caa3d8b9bc92c68d990eeae62d38be9a08f792be8",
+  "prior_identity_file_sha256": "e24f2718152d4c51a9c96e7bf21d18192d663b84722350dd612d9aa9134802df",
+  "additional_gpu_calibration_data_seed": 884031,
+  "scope": "Unrun future template identity check; guarded preparation must repeat checks against actual completed evidence and all additional attempts."
+}

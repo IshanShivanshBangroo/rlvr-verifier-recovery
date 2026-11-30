@@ -1,0 +1,18 @@
+{
+  "run_manifest_sha256": "2b85659b017a7d203a2326fe06db79d15019472c1ede93a9e84da2777cff7f9c",
+  "format_rate": 0.953125,
+  "format_prompt_bootstrap_95ci": [
+    0.935546875,
+    0.970703125
+  ],
+  "bootstrap_groups": 64,
+  "resamples": 10000,
+  "bootstrap_seed": 721039,
+  "interpretation": "The declared observed-format gate passes; the interval includes values below 95%. Calibration is development evidence, not a guarantee.",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpu_count": 9,
+  "model_jobs_simultaneous": 1,
+  "tests_passed": 182,
+  "tests_seconds": 24.31,
+  "final_test_inspected": false
+}

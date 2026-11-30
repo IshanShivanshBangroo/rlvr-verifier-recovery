@@ -1,0 +1,77 @@
+{
+  "status": "completed",
+  "stage": "development_greedy_batch_benchmark",
+  "started_utc": "2026-11-30T03:12:30.105157+00:00",
+  "config": {
+    "tasks": "results/qualification/qwen05b_fresh_64x8_cap32/tasks.json",
+    "out": "results/qualification/qwen05b_greedy_batch_benchmark",
+    "n": 32,
+    "threads": 4,
+    "cap": 32,
+    "style": "fewshot"
+  },
+  "tasks_sha256": "41ecab866372d0c745edef1bb0cab0414c67e8123c113da0e23e44ea3d524189",
+  "script_sha256": "85de35a0916cdda4eb7d0ce69378a0d3853a0037e19cab287d8f1c6fd5dc6b8b",
+  "new_policy_updates": 0,
+  "batch_order": [
+    4,
+    8,
+    16
+  ],
+  "model": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cpu",
+    "dtype": "float32",
+    "lora_rank": 0,
+    "parameters": 494032768,
+    "gradient_checkpointing": false,
+    "gradient_checkpointing_use_reentrant": null,
+    "trainable_parameters": 494032768,
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5"
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "completed_utc": "2026-11-30T03:13:31.862755+00:00",
+  "summary": [
+    {
+      "batch_size": 4,
+      "responses": 32,
+      "seconds": 20.269567423001718,
+      "seconds_per_response": 0.6334239819688037,
+      "text_and_finish_matches_batch4": 32,
+      "correct": 31,
+      "format_ok": 32,
+      "process_peak_rss_gib": 3.1520538330078125
+    },
+    {
+      "batch_size": 8,
+      "responses": 32,
+      "seconds": 16.90742271000272,
+      "seconds_per_response": 0.528356959687585,
+      "text_and_finish_matches_batch4": 32,
+      "correct": 31,
+      "format_ok": 32,
+      "process_peak_rss_gib": 3.1520538330078125
+    },
+    {
+      "batch_size": 16,
+      "responses": 32,
+      "seconds": 16.342686940999556,
+      "seconds_per_response": 0.5107089669062361,
+      "text_and_finish_matches_batch4": 32,
+      "correct": 31,
+      "format_ok": 32,
+      "process_peak_rss_gib": 3.1520538330078125
+    }
+  ],
+  "responses_sha256": "6878b4cf3cfd32f23990496c6e5320a1138d5daca7871ec16e46273a879a2322"
+}

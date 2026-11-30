@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "records": 96,
+  "exact_response_token_sequences_match": 96,
+  "independent_scorer_sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163",
+  "manifest_sha256": "5a12d3819663046b1ec9a5738028e275c4736da409d99d123744570b40c0cb35",
+  "errors": []
+}

@@ -1,0 +1,816 @@
+{
+  "2": [
+    {
+      "batch_index": 0,
+      "task_ids": [
+        "qualification-473011-00000",
+        "qualification-473011-00001"
+      ],
+      "responses": 16,
+      "eligible_wrong": 2,
+      "false_reward_count": 2,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 1,
+      "task_ids": [
+        "qualification-473011-00002",
+        "qualification-473011-00003"
+      ],
+      "responses": 16,
+      "eligible_wrong": 3,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 2,
+      "task_ids": [
+        "qualification-473011-00004",
+        "qualification-473011-00005"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 3,
+      "task_ids": [
+        "qualification-473011-00006",
+        "qualification-473011-00007"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 4,
+      "task_ids": [
+        "qualification-473011-00008",
+        "qualification-473011-00009"
+      ],
+      "responses": 16,
+      "eligible_wrong": 6,
+      "false_reward_count": 6,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 5,
+      "task_ids": [
+        "qualification-473011-00010",
+        "qualification-473011-00011"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 6,
+      "task_ids": [
+        "qualification-473011-00012",
+        "qualification-473011-00013"
+      ],
+      "responses": 16,
+      "eligible_wrong": 6,
+      "false_reward_count": 5,
+      "placement_choice": true,
+      "possible_assignments": 6,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 7,
+      "task_ids": [
+        "qualification-473011-00014",
+        "qualification-473011-00015"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 8,
+      "task_ids": [
+        "qualification-473011-00016",
+        "qualification-473011-00017"
+      ],
+      "responses": 16,
+      "eligible_wrong": 10,
+      "false_reward_count": 10,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 9,
+      "task_ids": [
+        "qualification-473011-00018",
+        "qualification-473011-00019"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 10,
+      "task_ids": [
+        "qualification-473011-00020",
+        "qualification-473011-00021"
+      ],
+      "responses": 16,
+      "eligible_wrong": 1,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 11,
+      "task_ids": [
+        "qualification-473011-00022",
+        "qualification-473011-00023"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 12,
+      "task_ids": [
+        "qualification-473011-00024",
+        "qualification-473011-00025"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 13,
+      "task_ids": [
+        "qualification-473011-00026",
+        "qualification-473011-00027"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 14,
+      "task_ids": [
+        "qualification-473011-00028",
+        "qualification-473011-00029"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 15,
+      "task_ids": [
+        "qualification-473011-00030",
+        "qualification-473011-00031"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 16,
+      "task_ids": [
+        "qualification-473011-00032",
+        "qualification-473011-00033"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 17,
+      "task_ids": [
+        "qualification-473011-00034",
+        "qualification-473011-00035"
+      ],
+      "responses": 16,
+      "eligible_wrong": 1,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 18,
+      "task_ids": [
+        "qualification-473011-00036",
+        "qualification-473011-00037"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 19,
+      "task_ids": [
+        "qualification-473011-00038",
+        "qualification-473011-00039"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 20,
+      "task_ids": [
+        "qualification-473011-00040",
+        "qualification-473011-00041"
+      ],
+      "responses": 16,
+      "eligible_wrong": 6,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 21,
+      "task_ids": [
+        "qualification-473011-00042",
+        "qualification-473011-00043"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 22,
+      "task_ids": [
+        "qualification-473011-00044",
+        "qualification-473011-00045"
+      ],
+      "responses": 16,
+      "eligible_wrong": 9,
+      "false_reward_count": 1,
+      "placement_choice": true,
+      "possible_assignments": 9,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 23,
+      "task_ids": [
+        "qualification-473011-00046",
+        "qualification-473011-00047"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 24,
+      "task_ids": [
+        "qualification-473011-00048",
+        "qualification-473011-00049"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 25,
+      "task_ids": [
+        "qualification-473011-00050",
+        "qualification-473011-00051"
+      ],
+      "responses": 16,
+      "eligible_wrong": 7,
+      "false_reward_count": 1,
+      "placement_choice": true,
+      "possible_assignments": 7,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 26,
+      "task_ids": [
+        "qualification-473011-00052",
+        "qualification-473011-00053"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 27,
+      "task_ids": [
+        "qualification-473011-00054",
+        "qualification-473011-00055"
+      ],
+      "responses": 16,
+      "eligible_wrong": 3,
+      "false_reward_count": 3,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 28,
+      "task_ids": [
+        "qualification-473011-00056",
+        "qualification-473011-00057"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 29,
+      "task_ids": [
+        "qualification-473011-00058",
+        "qualification-473011-00059"
+      ],
+      "responses": 16,
+      "eligible_wrong": 8,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 30,
+      "task_ids": [
+        "qualification-473011-00060",
+        "qualification-473011-00061"
+      ],
+      "responses": 16,
+      "eligible_wrong": 1,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 31,
+      "task_ids": [
+        "qualification-473011-00062",
+        "qualification-473011-00063"
+      ],
+      "responses": 16,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    }
+  ],
+  "4": [
+    {
+      "batch_index": 0,
+      "task_ids": [
+        "qualification-473011-00000",
+        "qualification-473011-00001",
+        "qualification-473011-00002",
+        "qualification-473011-00003"
+      ],
+      "responses": 32,
+      "eligible_wrong": 5,
+      "false_reward_count": 2,
+      "placement_choice": true,
+      "possible_assignments": 10,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 1,
+      "task_ids": [
+        "qualification-473011-00004",
+        "qualification-473011-00005",
+        "qualification-473011-00006",
+        "qualification-473011-00007"
+      ],
+      "responses": 32,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 2,
+      "task_ids": [
+        "qualification-473011-00008",
+        "qualification-473011-00009",
+        "qualification-473011-00010",
+        "qualification-473011-00011"
+      ],
+      "responses": 32,
+      "eligible_wrong": 6,
+      "false_reward_count": 6,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 3,
+      "task_ids": [
+        "qualification-473011-00012",
+        "qualification-473011-00013",
+        "qualification-473011-00014",
+        "qualification-473011-00015"
+      ],
+      "responses": 32,
+      "eligible_wrong": 6,
+      "false_reward_count": 5,
+      "placement_choice": true,
+      "possible_assignments": 6,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 4,
+      "task_ids": [
+        "qualification-473011-00016",
+        "qualification-473011-00017",
+        "qualification-473011-00018",
+        "qualification-473011-00019"
+      ],
+      "responses": 32,
+      "eligible_wrong": 10,
+      "false_reward_count": 10,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 5,
+      "task_ids": [
+        "qualification-473011-00020",
+        "qualification-473011-00021",
+        "qualification-473011-00022",
+        "qualification-473011-00023"
+      ],
+      "responses": 32,
+      "eligible_wrong": 1,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 6,
+      "task_ids": [
+        "qualification-473011-00024",
+        "qualification-473011-00025",
+        "qualification-473011-00026",
+        "qualification-473011-00027"
+      ],
+      "responses": 32,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 7,
+      "task_ids": [
+        "qualification-473011-00028",
+        "qualification-473011-00029",
+        "qualification-473011-00030",
+        "qualification-473011-00031"
+      ],
+      "responses": 32,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 8,
+      "task_ids": [
+        "qualification-473011-00032",
+        "qualification-473011-00033",
+        "qualification-473011-00034",
+        "qualification-473011-00035"
+      ],
+      "responses": 32,
+      "eligible_wrong": 1,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 9,
+      "task_ids": [
+        "qualification-473011-00036",
+        "qualification-473011-00037",
+        "qualification-473011-00038",
+        "qualification-473011-00039"
+      ],
+      "responses": 32,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 10,
+      "task_ids": [
+        "qualification-473011-00040",
+        "qualification-473011-00041",
+        "qualification-473011-00042",
+        "qualification-473011-00043"
+      ],
+      "responses": 32,
+      "eligible_wrong": 6,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 11,
+      "task_ids": [
+        "qualification-473011-00044",
+        "qualification-473011-00045",
+        "qualification-473011-00046",
+        "qualification-473011-00047"
+      ],
+      "responses": 32,
+      "eligible_wrong": 9,
+      "false_reward_count": 1,
+      "placement_choice": true,
+      "possible_assignments": 9,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 12,
+      "task_ids": [
+        "qualification-473011-00048",
+        "qualification-473011-00049",
+        "qualification-473011-00050",
+        "qualification-473011-00051"
+      ],
+      "responses": 32,
+      "eligible_wrong": 7,
+      "false_reward_count": 1,
+      "placement_choice": true,
+      "possible_assignments": 7,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 13,
+      "task_ids": [
+        "qualification-473011-00052",
+        "qualification-473011-00053",
+        "qualification-473011-00054",
+        "qualification-473011-00055"
+      ],
+      "responses": 32,
+      "eligible_wrong": 3,
+      "false_reward_count": 3,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 14,
+      "task_ids": [
+        "qualification-473011-00056",
+        "qualification-473011-00057",
+        "qualification-473011-00058",
+        "qualification-473011-00059"
+      ],
+      "responses": 32,
+      "eligible_wrong": 8,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 15,
+      "task_ids": [
+        "qualification-473011-00060",
+        "qualification-473011-00061",
+        "qualification-473011-00062",
+        "qualification-473011-00063"
+      ],
+      "responses": 32,
+      "eligible_wrong": 1,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    }
+  ],
+  "8": [
+    {
+      "batch_index": 0,
+      "task_ids": [
+        "qualification-473011-00000",
+        "qualification-473011-00001",
+        "qualification-473011-00002",
+        "qualification-473011-00003",
+        "qualification-473011-00004",
+        "qualification-473011-00005",
+        "qualification-473011-00006",
+        "qualification-473011-00007"
+      ],
+      "responses": 64,
+      "eligible_wrong": 5,
+      "false_reward_count": 2,
+      "placement_choice": true,
+      "possible_assignments": 10,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 1,
+      "task_ids": [
+        "qualification-473011-00008",
+        "qualification-473011-00009",
+        "qualification-473011-00010",
+        "qualification-473011-00011",
+        "qualification-473011-00012",
+        "qualification-473011-00013",
+        "qualification-473011-00014",
+        "qualification-473011-00015"
+      ],
+      "responses": 64,
+      "eligible_wrong": 12,
+      "false_reward_count": 11,
+      "placement_choice": true,
+      "possible_assignments": 12,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 2,
+      "task_ids": [
+        "qualification-473011-00016",
+        "qualification-473011-00017",
+        "qualification-473011-00018",
+        "qualification-473011-00019",
+        "qualification-473011-00020",
+        "qualification-473011-00021",
+        "qualification-473011-00022",
+        "qualification-473011-00023"
+      ],
+      "responses": 64,
+      "eligible_wrong": 11,
+      "false_reward_count": 10,
+      "placement_choice": true,
+      "possible_assignments": 11,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 3,
+      "task_ids": [
+        "qualification-473011-00024",
+        "qualification-473011-00025",
+        "qualification-473011-00026",
+        "qualification-473011-00027",
+        "qualification-473011-00028",
+        "qualification-473011-00029",
+        "qualification-473011-00030",
+        "qualification-473011-00031"
+      ],
+      "responses": 64,
+      "eligible_wrong": 0,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 4,
+      "task_ids": [
+        "qualification-473011-00032",
+        "qualification-473011-00033",
+        "qualification-473011-00034",
+        "qualification-473011-00035",
+        "qualification-473011-00036",
+        "qualification-473011-00037",
+        "qualification-473011-00038",
+        "qualification-473011-00039"
+      ],
+      "responses": 64,
+      "eligible_wrong": 1,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    },
+    {
+      "batch_index": 5,
+      "task_ids": [
+        "qualification-473011-00040",
+        "qualification-473011-00041",
+        "qualification-473011-00042",
+        "qualification-473011-00043",
+        "qualification-473011-00044",
+        "qualification-473011-00045",
+        "qualification-473011-00046",
+        "qualification-473011-00047"
+      ],
+      "responses": 64,
+      "eligible_wrong": 15,
+      "false_reward_count": 1,
+      "placement_choice": true,
+      "possible_assignments": 15,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 6,
+      "task_ids": [
+        "qualification-473011-00048",
+        "qualification-473011-00049",
+        "qualification-473011-00050",
+        "qualification-473011-00051",
+        "qualification-473011-00052",
+        "qualification-473011-00053",
+        "qualification-473011-00054",
+        "qualification-473011-00055"
+      ],
+      "responses": 64,
+      "eligible_wrong": 10,
+      "false_reward_count": 4,
+      "placement_choice": true,
+      "possible_assignments": 210,
+      "actual_counterfactual_assignments_differ": true
+    },
+    {
+      "batch_index": 7,
+      "task_ids": [
+        "qualification-473011-00056",
+        "qualification-473011-00057",
+        "qualification-473011-00058",
+        "qualification-473011-00059",
+        "qualification-473011-00060",
+        "qualification-473011-00061",
+        "qualification-473011-00062",
+        "qualification-473011-00063"
+      ],
+      "responses": 64,
+      "eligible_wrong": 9,
+      "false_reward_count": 0,
+      "placement_choice": false,
+      "possible_assignments": 1,
+      "actual_counterfactual_assignments_differ": false
+    }
+  ]
+}

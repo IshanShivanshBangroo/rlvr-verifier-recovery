@@ -1,0 +1,108 @@
+{
+  "status": "completed",
+  "stage": "fresh_development_qualification",
+  "started_utc": "2026-11-30T03:06:07.380460+00:00",
+  "config": {
+    "out": "results/qualification/qwen05b_fresh_64x8_cap32",
+    "prior_results": "/workspace/scratch/25dae0b07cb6/rlvr-verifier-recovery/results",
+    "seed": 715031,
+    "data_seed": 473011,
+    "n": 64,
+    "samples": 8,
+    "max_new_tokens": 32,
+    "generation_batch_size": 4,
+    "threads": 4,
+    "style": "fewshot"
+  },
+  "new_policy_updates": 0,
+  "counterfactual_rewards_only": true,
+  "old_problem_pairs_excluded": 320,
+  "prior_problem_source_sha256": {
+    "benchmark/20261129T235503Z-benchmark-8c8617c9/splits.json": "7e81c8a6f7939846e4021e0ac259b1bdabd9563ea3143ec01f8f879a7481bda7",
+    "benchmark/20261130T000950Z-benchmark-f9f8d1e4/splits.json": "7e81c8a6f7939846e4021e0ac259b1bdabd9563ea3143ec01f8f879a7481bda7",
+    "development_training/20261130T002637Z-development-66b8131c/splits.json": "d5ea22bf8c92e5a2d70cec94d3d0f5e52cad449b13e2fd0d43ca6005cedddef4",
+    "integration/20261129T235503Z-integration-99b27109/splits.json": "7e81c8a6f7939846e4021e0ac259b1bdabd9563ea3143ec01f8f879a7481bda7",
+    "development/qwen_05b_20261129/tasks.json": "4f5ed9c3e9549ade3920706555bc375175901685fa36bce61b154c564af54afb",
+    "development/qwen_05b_matched_20261130/tasks.json": "232962bc39747075ff202bd40624fd5f4f8142d7707bfe59a30a9130c6a232e3",
+    "development/smollm2_135m_20261129/tasks.json": "0a2331b35da5f27acf2f9eb1be2c6f5e00cf77ab849a177f610fe5f4bd2cc6ca",
+    "midterm_20261023/tasks.json": "26596fa0cfbc828299ee7dc84eefa73a9327047ef01302d5fa9d12df80969996"
+  },
+  "source_sha256": {
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "qualify_next_study.py": "7143ac536de1d6948e68bc4bdcb00dec6002f0ff84259230831521c9efe15898",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b"
+  },
+  "tasks_sha256": "41ecab866372d0c745edef1bb0cab0414c67e8123c113da0e23e44ea3d524189",
+  "decoding": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "repetition_penalty": 1.0,
+    "do_sample": true,
+    "num_beams": 1
+  },
+  "model": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cpu",
+    "dtype": "float32",
+    "lora_rank": 0,
+    "parameters": 494032768,
+    "gradient_checkpointing": false,
+    "gradient_checkpointing_use_reentrant": null,
+    "trainable_parameters": 494032768,
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.5.1+cpu",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.5.5"
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "completed_utc": "2026-11-30T03:11:55.344613+00:00",
+  "elapsed_seconds": 347.9641719409992,
+  "peak_rss_gib": 3.1524505615234375,
+  "summary": {
+    "responses": 512,
+    "prompt_groups": 64,
+    "strict_correct": 425,
+    "numeric_correct": 425,
+    "format_ok": 488,
+    "truncated": 1,
+    "underestimate_10pct": 28,
+    "eligible_wrong": 63,
+    "false_reward_groups": 9,
+    "mixed_correct_false_reward_groups": 9,
+    "batch_placement_summary": {
+      "2": {
+        "batches": 32,
+        "choice_batches": 3,
+        "assignments_differ": 2
+      },
+      "4": {
+        "batches": 16,
+        "choice_batches": 4,
+        "assignments_differ": 2
+      },
+      "8": {
+        "batches": 8,
+        "choice_batches": 5,
+        "assignments_differ": 5
+      }
+    }
+  },
+  "files": {
+    "responses.jsonl": "c6263f430842ef831331fb600c3e0f552253a701ca4e786eec38c6b61614e871",
+    "placement_diagnostics.json": "c0b65c66c81ff59d452ebb297fecfd007b93c4410129d165bc1cafec2da608db",
+    "tasks.json": "41ecab866372d0c745edef1bb0cab0414c67e8123c113da0e23e44ea3d524189",
+    "summary.json": "51187f973bcf72d0a0068161ba9af28286d715a6500a26353601fe80e226981d"
+  }
+}

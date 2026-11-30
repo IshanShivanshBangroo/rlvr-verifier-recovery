@@ -1,0 +1,32 @@
+{
+  "original_evidence": "results/qualification/qwen05b_fresh_64x8_cap32",
+  "scope": "Metadata compatibility check using the same original512responses twice. This adds no experimental model outputs. Export directories are reproducible temporary copies; retained original evidence remains authoritative.",
+  "checks": [
+    {
+      "export_name": "cpu_baseline_export",
+      "original_manifest_sha256": "2b85659b017a7d203a2326fe06db79d15019472c1ede93a9e84da2777cff7f9c",
+      "raw_responses_sha256": "c6263f430842ef831331fb600c3e0f552253a701ca4e786eec38c6b61614e871",
+      "raw_response_bytes_unchanged": true,
+      "independent_fresh_audit_passed": true,
+      "independent_derived_audit_status": "passed",
+      "derived_manifest_sha256": "df9edf4796d4bce54e3fad63d67a290c9905acc08c2a885cd5d496febf375142",
+      "export_receipt_sha256": "51a3be46a379fdb01ebe76a32bda1335088add3515a83ca3a0936ad02dacf7e8",
+      "adapter_sha256": "627c1f42f8d7f32b73651ee8b897fbeb1871f5279b3dc8f5e8b9f4d737959edd",
+      "model_calls_performed": 0,
+      "research_eligibility_established": false
+    },
+    {
+      "export_name": "cpu_baseline_export_v2",
+      "original_manifest_sha256": "2b85659b017a7d203a2326fe06db79d15019472c1ede93a9e84da2777cff7f9c",
+      "raw_responses_sha256": "c6263f430842ef831331fb600c3e0f552253a701ca4e786eec38c6b61614e871",
+      "raw_response_bytes_unchanged": true,
+      "independent_fresh_audit_passed": true,
+      "independent_derived_audit_status": "passed",
+      "derived_manifest_sha256": "0bc097c55cf757a4caae80e4f6c7d084bfb80d33ff3b6fbf1525a1d02c21134e",
+      "export_receipt_sha256": "ea464a604f22d9772eb1169b6edeb53b8f7e5d1b8c38651c6c37a0f3d52ba593",
+      "adapter_sha256": "e128852abeb8ea501d395c005f103554912ede0e32d791dd05bd58645556c656",
+      "model_calls_performed": 0,
+      "research_eligibility_established": false
+    }
+  ]
+}
