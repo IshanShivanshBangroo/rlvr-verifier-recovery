@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "run_id": "20261130T053915Z-research-4cdace5f",
+  "raw_archive_bytes": 468397961,
+  "raw_archive_sha256": "482959920b08fd17b947afdd0f047f620ff0f7706c43d2e0afd6478074582807",
+  "analysis_archive_bytes": 1890616,
+  "analysis_archive_sha256": "7899ee8d0ec7beff0415cc472ce133952ec7b5481db9d4b0a8e5e2dcd752f759",
+  "raw_checksum_files": 185,
+  "analysis_member_checks": 62,
+  "evaluation_responses_independently_rescored": 390693,
+  "endpoint_counts": {
+    "1173": {
+      "continue": 1874,
+      "rollback": 1868
+    },
+    "1271": {
+      "continue": 1865,
+      "rollback": 1873
+    },
+    "1379": {
+      "continue": 1871,
+      "rollback": 1878
+    }
+  },
+  "bootstrap_resamples": 19999,
+  "bootstrap_seed": 87103265,
+  "independent_question_units": 2048,
+  "mean_difference_pp": 0.146484375,
+  "bootstrap_interval_pp": [
+    -0.45572916666666663,
+    0.7486979166666666
+  ],
+  "matching_runtime_random_replay_receipts_all_passed": true,
+  "paper_and_presentation_integration": "pending"
+}

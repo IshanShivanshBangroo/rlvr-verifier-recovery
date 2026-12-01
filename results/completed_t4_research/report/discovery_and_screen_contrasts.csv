@@ -1,0 +1,16 @@
+seed,cohort,contrast,bootstrap_resamples,bootstrap_seed,difference_pp,exact_mcnemar_p_descriptive,exploratory_paired_question_95ci_pp,left_correct,left_only,questions,right_correct,right_only,zero_width_empirical_interval
+1173,addition_contrasts_exploratory,clean_minus_faulty_at_discovery,9999,17863775274243009313,2.197265625,7.028919966641757e-05,"[1.123046875, 3.271484375]",1868,85,2048,1823,40,False
+1173,addition_contrasts_exploratory,pre_fault_minus_faulty_at_discovery,9999,17863775274243009313,0.87890625,0.2972431512974047,"[-0.68359375, 2.44140625]",1841,142,2048,1823,124,False
+1173,addition_contrasts_exploratory,rollback_minus_continue_at_final,9999,17863775274243009313,-0.29296875,0.5715867180030723,"[-1.123046875, 0.537109375]",1868,36,2048,1874,42,False
+1173,reliable_contrasts_exploratory,pre_fault_minus_faulty_at_discovery,9999,16004938819869725678,4.716981132075472,0.1796875,"[-0.9433962264150944, 10.377358490566039]",104,7,106,99,2,False
+1173,reliable_contrasts_exploratory,rollback_minus_continue_at_final,9999,16004938819869725678,0.0,1.0,"[0.0, 0.0]",106,0,106,106,0,True
+1271,addition_contrasts_exploratory,clean_minus_faulty_at_discovery,9999,17863775274243009313,1.171875,0.0014962588853935084,"[0.48828125, 1.904296875]",1873,39,2048,1849,15,False
+1271,addition_contrasts_exploratory,pre_fault_minus_faulty_at_discovery,9999,17863775274243009313,-0.634765625,0.41749364374326675,"[-2.05078125, 0.830078125]",1836,103,2048,1849,116,False
+1271,addition_contrasts_exploratory,rollback_minus_continue_at_final,9999,17863775274243009313,0.390625,0.358143301806138,"[-0.341796875, 1.123046875]",1873,33,2048,1865,25,False
+1271,reliable_contrasts_exploratory,pre_fault_minus_faulty_at_discovery,9999,6208778495325282245,2.8846153846153846,0.375,"[-0.9615384615384616, 7.6923076923076925]",103,4,104,100,1,False
+1271,reliable_contrasts_exploratory,rollback_minus_continue_at_final,9999,6208778495325282245,-1.9230769230769231,0.5,"[-4.807692307692308, 0.0]",101,0,104,103,2,False
+1379,addition_contrasts_exploratory,clean_minus_faulty_at_discovery,9999,17863775274243009313,1.708984375,0.00010259635179423318,"[0.87890625, 2.587890625]",1878,57,2048,1843,22,False
+1379,addition_contrasts_exploratory,pre_fault_minus_faulty_at_discovery,9999,17863775274243009313,0.0,1.0,"[-1.46484375, 1.513671875]",1843,119,2048,1843,119,False
+1379,addition_contrasts_exploratory,rollback_minus_continue_at_final,9999,17863775274243009313,0.341796875,0.38169339766321275,"[-0.29296875, 1.025390625]",1878,27,2048,1871,20,False
+1379,reliable_contrasts_exploratory,pre_fault_minus_faulty_at_discovery,9999,16504566737762301864,3.8095238095238098,0.21875,"[0.0, 8.571428571428571]",104,5,105,100,1,False
+1379,reliable_contrasts_exploratory,rollback_minus_continue_at_final,9999,16504566737762301864,-0.9523809523809524,1.0,"[-2.857142857142857, 0.0]",104,0,105,105,1,False
