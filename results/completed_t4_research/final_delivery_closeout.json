@@ -1,0 +1,294 @@
+{
+  "status": "completed_and_delivered",
+  "recorded_utc": "2026-12-01 10:51:33 UTC",
+  "reporting_commit": "f6354486d01c754ce378d253a8c0f99c8552c276",
+  "review_branch": "review/completed-t4-20261201",
+  "lease_parent": "ae1cb0b20c5e0101629389a9519e078ee1505e38",
+  "github_files_readback": [
+    {
+      "path": "paper/RLVR_Verifier_Study.md",
+      "matches": true,
+      "blob_sha": "55c191763e19700bcabaef0c8ba0141c70814d47"
+    },
+    {
+      "path": "docs/FINAL_DELIVERY_20261201.md",
+      "matches": true,
+      "blob_sha": "dae271f94bae3ffd67a667cd419c90d66c38309d"
+    },
+    {
+      "path": "presentation/final_slides.json",
+      "matches": true,
+      "blob_sha": "f1c386fc3aabee7f7734e76e54a34e1a895e0448"
+    },
+    {
+      "path": "results/completed_t4_research/research_completion.json",
+      "matches": true,
+      "blob_sha": "7aa093588724c27a56bde5bd32f4aea46b42ea5f"
+    },
+    {
+      "path": "paper/figures/research_primary_endpoint.png",
+      "matches": true,
+      "blob_sha": "bea0f841888948befc69b253e8607ba0c4976ab2"
+    },
+    {
+      "path": "README.md",
+      "matches": true,
+      "blob_sha": "eaa7797700c9f790b9354f643af37a0297fde801"
+    },
+    {
+      "path": "docs/ACTIVE_T4_STUDY.md",
+      "matches": true,
+      "blob_sha": "569db1df403fc6340e5ac8fc767ecad5b268b97c"
+    },
+    {
+      "path": "docs/COMPLETED_T4_RESEARCH_20261201.md",
+      "matches": true,
+      "blob_sha": "3c942cf3d87cc6c200b9306c7c7b67b51447d2b0"
+    },
+    {
+      "path": "docs/FINAL_PAPER_SCOPE_20261130.md",
+      "matches": true,
+      "blob_sha": "0aaf35603d73d8314a40207f9b382897db61d08a"
+    },
+    {
+      "path": "docs/FINAL_PAPER_SCOPE_20261201.md",
+      "matches": true,
+      "blob_sha": "2db4723b34713f765b29bc50e037edac6169664e"
+    },
+    {
+      "path": "docs/RESEARCH_READINESS.md",
+      "matches": true,
+      "blob_sha": "51dd7be45713d34a9a8876e13f07303ee563d409"
+    },
+    {
+      "path": "docs/history/ACTIVE_T4_STUDY_20261130.md",
+      "matches": true,
+      "blob_sha": "09c90d34d4a7bc3667c93d057993197190336e66"
+    },
+    {
+      "path": "docs/history/RESEARCH_READINESS_20261130.md",
+      "matches": true,
+      "blob_sha": "4e42268a3dbcfb9bbecdbc22723fcb73b33714c3"
+    },
+    {
+      "path": "paper/figures/research_addition_trajectories.png",
+      "matches": true,
+      "blob_sha": "6f49fef66150f6879ba5173a4c2ac65d5c3c906b"
+    },
+    {
+      "path": "paper/figures/research_discovery_accuracy.png",
+      "matches": true,
+      "blob_sha": "656ed5f5fcb2f5fd29ca7c39af037787658dcd36"
+    },
+    {
+      "path": "paper/figures/research_discovery_gaps.png",
+      "matches": true,
+      "blob_sha": "13d7df89f93e3df9234b2e94e2331676f688de17"
+    },
+    {
+      "path": "paper/history/README.md",
+      "matches": true,
+      "blob_sha": "c8a4fa26638e9ff5e96328fc4177f9f7f3d999e3"
+    },
+    {
+      "path": "paper/history/RLVR_Verifier_Study_2026-11-30.md",
+      "matches": true,
+      "blob_sha": "bd720d7896b1a9beaa3bcb0564abcd845b135337"
+    },
+    {
+      "path": "paper/render_receipt.json",
+      "matches": true,
+      "blob_sha": "a151a262a859dad4ac745225f192498953fd79c6"
+    },
+    {
+      "path": "paper/render_source/build_research_figures.py",
+      "matches": true,
+      "blob_sha": "ad0b5a674e59d74bce367aa6a1977387d495e561"
+    },
+    {
+      "path": "paper/render_source/render_paper.py",
+      "matches": true,
+      "blob_sha": "6387a55666650ccc91687f5f49f008bfcb670305"
+    },
+    {
+      "path": "presentation/README.md",
+      "matches": true,
+      "blob_sha": "0144234c9e21471fef45963a21817b11f97bd36e"
+    },
+    {
+      "path": "presentation/create_slides_01_06.js",
+      "matches": true,
+      "blob_sha": "ae3c988a31cb45c03ba27ff909f865f097a6daab"
+    },
+    {
+      "path": "presentation/create_slides_07_17.js",
+      "matches": true,
+      "blob_sha": "4f774fa1efbd61b83d366c4f6e9d4fd5efee2abf"
+    },
+    {
+      "path": "presentation/figures/addition_trajectories.png",
+      "matches": true,
+      "blob_sha": "1cb41617249848d4d9c0811c967d111883e821d3"
+    },
+    {
+      "path": "presentation/render_receipt.json",
+      "matches": true,
+      "blob_sha": "def3a4f7be4c7db8f94d25b1bfe6ef04f3831181"
+    },
+    {
+      "path": "results/completed_t4_research/delivery_readback_verification.json",
+      "matches": true,
+      "blob_sha": "e74ef066122df0df2e89ec44cdfeb564a80bccd0"
+    },
+    {
+      "path": "results/completed_t4_research/delivery_saved_files.json",
+      "matches": true,
+      "blob_sha": "91884b1cca6ca1e8c29d4e07ef05af6e9338e358"
+    },
+    {
+      "path": "results/completed_t4_research/detailed_review_receipt.json",
+      "matches": true,
+      "blob_sha": "517e0adc8bc49def73401dba62abd83ad9121048"
+    },
+    {
+      "path": "results/completed_t4_research/finalization_completion.json",
+      "matches": true,
+      "blob_sha": "9c6a07242eee7b7afd1359b2ecca3baea84850ef"
+    },
+    {
+      "path": "results/completed_t4_research/frozen_audit/analysis_manifest.json",
+      "matches": true,
+      "blob_sha": "c81f86780e636fac34b330c3038ef5632303f7f9"
+    },
+    {
+      "path": "results/completed_t4_research/frozen_audit/input_inventory_before.json",
+      "matches": true,
+      "blob_sha": "6b66d616f624d2000dcbfc9a9d0501110bc18d27"
+    },
+    {
+      "path": "results/completed_t4_research/frozen_audit/inventory_audit_compact.json",
+      "matches": true,
+      "blob_sha": "76cf9838f8043fc2cd8503f19134366f2356a648"
+    },
+    {
+      "path": "results/completed_t4_research/frozen_audit/primary_analysis.json",
+      "matches": true,
+      "blob_sha": "327760ea8bfd13281c7b95eb7eb6360e3dd73d00"
+    },
+    {
+      "path": "results/completed_t4_research/independent_check.py",
+      "matches": true,
+      "blob_sha": "c4824ab16d257f443fb90c63bd42d3a0014bfef8"
+    },
+    {
+      "path": "results/completed_t4_research/independent_verification.json",
+      "matches": true,
+      "blob_sha": "28c80e31f5169cb4906f0e0b27c618784e5031a1"
+    },
+    {
+      "path": "results/completed_t4_research/replay/seed_1173.json",
+      "matches": true,
+      "blob_sha": "e15343464dcb5bb5f4c14c7e895af5f0e490f16f"
+    },
+    {
+      "path": "results/completed_t4_research/replay/seed_1271.json",
+      "matches": true,
+      "blob_sha": "d6c0f4c57d27ca5af936de2ac938b579a69c4774"
+    },
+    {
+      "path": "results/completed_t4_research/replay/seed_1379.json",
+      "matches": true,
+      "blob_sha": "3bb5c70cf953c9078864120265c655bbbcf47968"
+    },
+    {
+      "path": "results/completed_t4_research/report/accuracy_by_external_step.csv",
+      "matches": true,
+      "blob_sha": "1309e011eef505449de28d7dc062d19a504f95fa"
+    },
+    {
+      "path": "results/completed_t4_research/report/all_joint_endpoint_comparisons.csv",
+      "matches": true,
+      "blob_sha": "36bba868f1d3271b5f0e8d2842c2a70a6b9e4683"
+    },
+    {
+      "path": "results/completed_t4_research/report/direct_segment_costs.csv",
+      "matches": true,
+      "blob_sha": "7199cfe2564a35c6acfeeba89512dea8b864cc97"
+    },
+    {
+      "path": "results/completed_t4_research/report/discovery_and_screen_contrasts.csv",
+      "matches": true,
+      "blob_sha": "ee95fe974aa1645b285b4bb50666e8d42f4022bc"
+    },
+    {
+      "path": "results/completed_t4_research/report/endpoint_counts_and_rates.csv",
+      "matches": true,
+      "blob_sha": "99254b5785cd299b6b632fe605c0ff250e4472b9"
+    },
+    {
+      "path": "results/completed_t4_research/report/fault_and_random_exposure.csv",
+      "matches": true,
+      "blob_sha": "268a1a754b99bd1ac150e6e89caabe0c33328b46"
+    },
+    {
+      "path": "results/completed_t4_research/report/per_seed_paired_tests.csv",
+      "matches": true,
+      "blob_sha": "f095067a63a1e23124f449a76f963ed2d36ed91b"
+    },
+    {
+      "path": "results/completed_t4_research/report/post_discovery_costs.csv",
+      "matches": true,
+      "blob_sha": "1dcf143204088c8c552da06cce00f391295ffad8"
+    },
+    {
+      "path": "results/completed_t4_research/report/primary_endpoint.csv",
+      "matches": true,
+      "blob_sha": "e3a7965a47bc0432b05d027a32b24980ab45d8d0"
+    },
+    {
+      "path": "results/completed_t4_research/report/recovery_diagnostics.csv",
+      "matches": true,
+      "blob_sha": "a1ad18cf6a4c34c24a9f81f5876842a6a508116b"
+    },
+    {
+      "path": "results/completed_t4_research/report/screening.csv",
+      "matches": true,
+      "blob_sha": "db0399c6a52beee084638c358f3679b8d81d5b2f"
+    },
+    {
+      "path": "results/completed_t4_research/reporting_review.json",
+      "matches": true,
+      "blob_sha": "6947e1570a2186666eb8928f5dc821621968ecab"
+    },
+    {
+      "path": "results/completed_t4_research/review_saved_evidence.py",
+      "matches": true,
+      "blob_sha": "86bdffc1067207b3d6b7a7217f842988a9bab8e6"
+    },
+    {
+      "path": "results/completed_t4_research/supplement/FINALIZATION_AUDIT.md",
+      "matches": true,
+      "blob_sha": "88b67c647f5c40dffa080692ffd5dbac2f274a7c"
+    },
+    {
+      "path": "results/completed_t4_research/supplement/finalization_summary.json",
+      "matches": true,
+      "blob_sha": "ff67fcd8092c6fa9491a52873c5fe44f9c99d54e"
+    }
+  ],
+  "main_unchanged": "37a9693a73f9f44037de334c84af69913f5f472e",
+  "colab_session_check": {
+    "observed_local_time": "2026-12-01 around 05:50 America/New_York",
+    "active_sessions": 0,
+    "observed_text": "No active sessions",
+    "prior_allocation_dialog": "Failed to assign a backend; no backend with GPU available",
+    "action": "Cancelled the old unsuccessful allocation prompt; no new runtime requested, no cells executed, no trainer terminated"
+  },
+  "automation": {
+    "id": "Automation_dc88447cf0188191b4e37a4177c7bce7",
+    "pause_verified": true
+  },
+  "science_changed": false,
+  "new_model_calls": 0,
+  "new_training": 0
+}
