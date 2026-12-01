@@ -1,6 +1,10 @@
 # Active T4 recovery study
 
-**Current status at 21:06 Eastern on 30 November 2026:** The user purchased 100 Colab compute units, a matching T4 runtime connected, and the original frozen run resumed from verified sequence 40. Fresh progress and a new sequence-47 Drive backup were verified. Four branches were complete in the later manifest observation; no seed was complete. Training, automatic completion checks and a queued reporting supplement are active, but the full primary endpoint is not yet complete. See [the paid continuation record](PAID_T4_RESUME_20261130.md).
+**Latest verified status at 22:10 Eastern on 30 November 2026** (`2026-12-01T03:10:16Z`). The paid Tesla T4 trainer was active, with observed GPU utilization of 41% and 2,511 MiB in use. The manifest contained five of fifteen completed branches, all for seed 1173. Seed 1271 was in the shared faulty prefix, with next round 25 and committed sequence 72. The reporting cell remained queued. No completed research primary endpoint or completed-run audit was verified.
+
+The latest verified Drive backup was `20261201T024517946870Z.zip`, capturing committed sequence 63. It contained all 64 receipt-listed files and was 154,709,144 bytes, with SHA-256 `3f3c468a622e8ed9e25731f96c713d6cd31c9bf9ae1ed82b41e73a0cd3b542cb`. Drive readback was verified. This backup is an earlier atomic state than the live sequence-72 observation; the two must not be described as the same checkpoint.
+
+The preceding 21:06 Eastern observation recorded four completed branches and a verified sequence-47 backup after resuming the original frozen run from sequence 40. That historical record remains unchanged in [the paid continuation record](PAID_T4_RESUME_20261130.md). See [the attachment alignment and finalization checklist](FINALIZATION_ALIGNMENT_20261130.md) for the remaining evidence checks and manuscript integration.
 
 The run `20261130T053915Z-research-4cdace5f` started at 00:39 Eastern on 30 November 2026. The historical observation at **03:35 Eastern** showed seed 1173 in random-control round 49. This timestamp records the earlier observation only; it is not a statement about present runtime availability.
 
@@ -63,3 +67,4 @@ The updated report renderer includes the shared systematic-fault observations at
 The current partial-snapshot audit independently rescored 6,462 selected addition responses with zero discrepancies. This confirms those saved measurements, not completion of the experiment. See [current review notes](review_20261130/current/) and [the current validation receipt](../tools/finalization/validation_review_20261130.json). The earlier `COLAB_QUEUE_RECEIPT.json`, `validation_20261130.json` and bundled-tools hash above remain historical records and have not been overwritten.
 
 A separate [16-model inference protocol](../studies/verifier_susceptibility_20261130/protocol.md) was committed as `a4ccbf6` before response collection. The amended eighty-question comparison is complete, with 1,280 main responses and 160 separately identified setting-diagnostic responses. See [the final paper scope](FINAL_PAPER_SCOPE_20261130.md). It evaluates verifier susceptibility on new responses without policy updates. It does not change this frozen study, establish persistence or recovery, or replace its missing primary endpoint.
+

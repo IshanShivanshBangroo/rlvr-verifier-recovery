@@ -1,5 +1,7 @@
 # Completion criteria and evidence
 
+This is the historical checklist for the earlier CPU development comparison. Its status column and test count are retained for that stage. For the paid T4 study and current paper integration, use [the 30 November finalization checklist](FINALIZATION_ALIGNMENT_20261130.md) and [the active study record](ACTIVE_T4_STUDY.md).
+
 This checklist follows the research goals in the submitted midterm and proposal, together with the original instructor slides recovered in the readiness assessment. Slides 17 and 19 require an advance in understanding, a justified contribution and an explanation of weaknesses in existing methods; a working implementation alone does not establish that contribution. The final-course rubric has not been supplied here, so this is not a claim of a guaranteed grade.
 
 | Goal | Evidence required | Current position |
@@ -34,3 +36,4 @@ The shared historical Colab notebook was readable in the cloud browser. A signed
 The [completed results](RESULTS.md) report all five branches and both seeds. The research template remains explicitly unrun. In 23 of 24 random-mode batches, error placement was forced, so a distinct systematic-versus-random conclusion is unsupported.
 
 Both account connections were rechecked on 29 November 2026 (America/New_York). GitHub authentication and repository write access now work after browser creation and the approved repository-access update. Cloudflare account access and the model catalog work; remaining free usage could not be verified, and the available Workers AI interface does not execute this training-and-restoration study. No cloud training or inference job was launched during this connection check. See [the readiness assessment](RESEARCH_READINESS.md).
+
