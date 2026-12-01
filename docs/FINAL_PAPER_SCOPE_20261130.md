@@ -1,3 +1,5 @@
+> Historical scope as of 30 November. Superseded by [the completed final scope](FINAL_PAPER_SCOPE_20261201.md). The original assessment below is preserved.
+
 # Final paper scope and evidence, 30 November 2026
 
 The completed paper reports two development training runs and a separate inference study of sixteen model implementations on eighty shared arithmetic questions, followed by two clearly labeled post-hoc diagnostics. It answers narrower questions about measured training regression, numerical false-credit exposure and the effect of evaluation choices. It does not complete or replace the previously frozen continuation-versus-full-state-rollback endpoint.
@@ -45,3 +47,4 @@ The recovered course slides permit reliability analysis, evaluation protocols an
 This evidence supports a substantive, reproducible course research report. Its strongest completed contribution is the combined account of training effects and measurement dependence, including cases where zero strict false credit reflects formatting or a restricted output budget. The post-hoc parser result is an explanatory sensitivity analysis on the saved responses, not a new population-level finding.
 
 A conference submission would still need to justify significance against closely related work and the limited scale of the training evidence. Additional independent training replications, another task or a validated mechanism could strengthen that case. More endpoint names alone do not establish broader training generality. Neither this assessment nor any experiment count guarantees a grade or acceptance.
+

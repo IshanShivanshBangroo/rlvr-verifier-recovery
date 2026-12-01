@@ -1,0 +1,7 @@
+seed,window,affected_questions,assignments_differ_from_systematic_batches,choice_batches,eligible_wrong_responses,false_rewards,forced_positive_batches,informative_groups_erased,mixed_correct_false_reward_groups,optimizer_updates,responses,rounds,spurious_contrast_groups_added,zero_false_reward_batches
+1173,fault_window,23,0,10,178,98,6,12,15,21,1920,30,1,14
+1173,random_fault_window,28,5,7,189,83,6,12,22,21,1920,30,2,17
+1271,fault_window,22,0,10,168,81,5,8,13,19,1920,30,4,15
+1271,random_fault_window,32,10,11,181,80,6,12,24,19,1920,30,7,13
+1379,fault_window,28,0,11,169,100,10,17,20,20,1920,30,1,9
+1379,random_fault_window,31,8,10,175,82,7,12,22,22,1920,30,5,13

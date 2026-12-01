@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "run_id": "20261130T053915Z-research-4cdace5f",
+  "inventory_checks": 24,
+  "immutable_input_inventories_equal": true,
+  "seeds": [
+    {
+      "seed": 1173,
+      "checkpoint_receipt_bound_to_raw_hashes": true,
+      "checkpoint_components_all_equal": true,
+      "matching_runtime_random_replay": {
+        "random_batches_reconstructed": 30,
+        "status": "passed"
+      },
+      "selected_cohort": 106,
+      "all_selected_items_retained": true,
+      "independent_prediction_pairs_equal": 4096,
+      "independent_rollout_pairs_equal": 1920
+    },
+    {
+      "seed": 1271,
+      "checkpoint_receipt_bound_to_raw_hashes": true,
+      "checkpoint_components_all_equal": true,
+      "matching_runtime_random_replay": {
+        "random_batches_reconstructed": 30,
+        "status": "passed"
+      },
+      "selected_cohort": 104,
+      "all_selected_items_retained": true,
+      "independent_prediction_pairs_equal": 4096,
+      "independent_rollout_pairs_equal": 1920
+    },
+    {
+      "seed": 1379,
+      "checkpoint_receipt_bound_to_raw_hashes": true,
+      "checkpoint_components_all_equal": true,
+      "matching_runtime_random_replay": {
+        "random_batches_reconstructed": 30,
+        "status": "passed"
+      },
+      "selected_cohort": 105,
+      "all_selected_items_retained": true,
+      "independent_prediction_pairs_equal": 4096,
+      "independent_rollout_pairs_equal": 1920
+    }
+  ],
+  "limitations": "No new model generation. Tensor equality and exact RNG draws reviewed from original matching-runtime receipts; independent local checks bind their files and compare saved predictions, rollouts and cohorts."
+}

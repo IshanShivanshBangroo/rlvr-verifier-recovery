@@ -62,6 +62,8 @@ def table_flow(lines):
     elif n==2:ratios=[.60,.40]
     elif n==3:ratios=[.48,.26,.26]
     elif n==4:ratios=[.37,.21,.21,.21]
+    elif 'addition counts' in head and n==5:ratios=[.20,.27,.13,.27,.13]
+    elif 'seed and branch' in head and n==5:ratios=[.28,.16,.13,.20,.23]
     elif n==5:ratios=[.09,.30,.20,.16,.25]
     elif n==6:ratios=[.30,.14,.14,.14,.14,.14]
     elif n==7:ratios=[.28]+[.12]*6
@@ -79,7 +81,7 @@ def page(canvas,doc):
     canvas.drawString(MARGIN,PAGE_H-23,'Numerical verifier faults | Training and inference evidence')
     canvas.drawRightString(PAGE_W-MARGIN,PAGE_H-23,'Ishan Shivansh Bangroo')
     canvas.line(MARGIN,30,PAGE_W-MARGIN,30)
-    canvas.drawString(MARGIN,19,'IST 597-002 | 30 November 2026')
+    canvas.drawString(MARGIN,19,'IST 597-002 | 1 December 2026')
     canvas.drawRightString(PAGE_W-MARGIN,19,str(doc.page));canvas.restoreState()
 
 
@@ -154,3 +156,4 @@ def render(source,out,preview=False):
 
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--source',type=Path,default=ROOT/'current_review/paper/RLVR_Verifier_Study.md');ap.add_argument('--out',type=Path,default=ROOT/'deliverables/RLVR_Verifier_Study_2026-11-30.pdf');ap.add_argument('--preview',action='store_true');a=ap.parse_args();render(a.source,a.out,a.preview)
+

@@ -3,11 +3,11 @@
 Ishan Shivansh Bangroo  
 The Pennsylvania State University  
 IST 597-002, Advances in Generative AI and Applications  
-30 November 2026
+1 December 2026
 
 ## Abstract
 
-A numerical verifier can preserve correct rewards while accepting a structured subset of wrong answers. We examine the consequences through two completed small-model development runs and an inference-only evaluation of sixteen model implementations. After thirty faulty training rounds, Qwen2.5-0.5B-Instruct shows clean-minus-faulty addition gaps of 9.77 and 9.38 percentage points, with declines from pre-fault accuracy of 6.25 and 5.08 points. The fault also removes reward variation from 34 and 40 previously informative response groups. In a separate eighty-question evaluation, the local pretrained model receives false credit on 13/80 questions, or 16.25% with a pointwise 95% stratified interval of 8.75–23.75%. Three hosted implementations receive false credit on one to three questions. Twelve record no false credit, but this outcome conflates accurate answers, format failure and output-budget censoring. For example, Llama 3.3 70B FP8 has 75/80 marker-relaxed correct answers but zero strict successes, while GLM 4.7 Flash reaches the output cap on 79/80 questions. A post-hoc marker-only parsing sensitivity increases the descriptive false-credit count from eighteen to fifty-four on the same 1,280 outputs. A selected follow-up with the provider thinking setting disabled removes cap hits in two implementations. A partial fresh-seed training diagnostic has a smaller 2.20-point clean-control gap and an unresolved 0.88-point pre-fault decline. These results support joint reporting of exact accuracy, fault exposure, format compliance and censoring. They do not establish a general model ranking or a recovery advantage; the separate frozen recovery endpoint remains incomplete.
+A numerical verifier can preserve correct rewards while accepting a structured subset of wrong answers. We examine two small-model development runs, a completed frozen comparison of continuation and complete-state rollback, and a separate inference-only evaluation of sixteen implementations. Development clean-minus-faulty addition gaps were 9.77 and 9.38 percentage points. In the fresh three-seed study, discovery gaps were only 2.20, 1.17 and 1.71 points, all below the required deficit above five points. Recovery time was therefore not assessed. After thirty post-discovery rollout rounds, rollback averaged 91.455% strict addition accuracy and continuation 91.309%. The fixed primary difference was +0.146 points, with a 95% joint-question bootstrap interval of [-0.456, 0.749] across 2,048 question units, conditional on the three trained policy pairs. This does not resolve an advantage or establish equivalence. In the separate eighty-question inference study, four of sixteen implementations produced false credit; the local pretrained model received 13/80 false awards. Zero false credit in the other twelve concealed different accuracy, formatting and output-budget profiles. A post-hoc marker-only sensitivity increased false credits from eighteen to fifty-four on the same 1,280 outputs. A separate 160-output provider-setting diagnostic removed cap hits in two selected implementations. Together these results support reporting exact accuracy, fault exposure, format compliance and computation separately, while retaining failed recovery gates and null comparisons.
 
 ## 1 Introduction
 
@@ -21,9 +21,9 @@ We study the following questions.
 
 - **RQ1** Does the fixed numerical fault produce a measured loss from pre-fault competence in the completed development runs, alongside a gap from clean training?
 - **RQ2** How often do different hosted and local implementations produce answers that receive false credit under the same offline rule and a common arithmetic protocol, and how do format and budget constraints affect its interpretation?
-- **RQ3** Does a separately observed fresh-seed discovery result support the magnitude suggested by development, and what does it permit us to say about the planned recovery comparison?
+- **RQ3** In the frozen three-seed study, how do complete-state rollback and corrected continuation compare after thirty post-discovery rounds, and does the initial deficit permit recovery-time assessment?
 
-The work contributes an auditable small-model training comparison, an explicit analysis of fault exposure and loss of reward variation, and a separately specified cross-model inference evaluation with coverage and parsing diagnostics. The practical audience is researchers assessing whether a numerical verifier defect creates an informative training condition and whether reported accuracy measures actual competence. The study offers evidence for this setting rather than a new optimization algorithm or a general prediction of recovery.
+The work contributes an auditable completed recovery-strategy comparison, an explicit analysis of fault exposure and loss of reward variation, and a separately specified cross-model inference evaluation with coverage and parsing diagnostics. The practical audience is researchers assessing whether a numerical verifier defect creates an informative training condition and whether reported accuracy measures actual competence. The study offers evidence for this setting rather than a new optimization algorithm or a general prediction of recovery.
 
 ## 2 Related work
 
@@ -33,7 +33,7 @@ The work contributes an auditable small-model training comparison, an explicit a
 
 **Random rewards.** Shao et al. find that random or spurious rewards can improve some Qwen models [4]. Their findings make an active random training control preferable to assuming that random feedback is inert. Our control preserves every correct reward and randomly assigns an identical number of false positives to the systematic counterfactual on the control's own response batch. This differs from independent Bernoulli rewards. Once policies diverge, it does not equalize exposure across arms.
 
-**Repair and training history.** Lu et al. repair coding environments during RL and include rescue from a corrupted checkpoint, with persistent exploitation on unpatched held-out environments [5]. Post-corruption repair and persistence cannot be claimed as first studied here. Nikishin et al. examine training-history effects and partial parameter resets in deep RL [6]. A full historical-state rollback is different from partial reinitialization. Our planned recovery comparison concerns permanent verifier correction with continuation versus complete last-clean-state restoration; it remains separate from the completed results reported here.
+**Repair and training history.** Lu et al. repair coding environments during RL and include rescue from a corrupted checkpoint, with persistent exploitation on unpatched held-out environments [5]. Post-corruption repair and persistence cannot be claimed as first studied here. Nikishin et al. examine training-history effects and partial parameter resets in deep RL [6]. A full historical-state rollback is different from partial reinitialization. Our completed comparison concerns permanent verifier correction with continuation versus complete last-clean-state restoration under a fixed arithmetic protocol. It adds a narrow, audited comparison rather than a first-ever study of repair.
 
 The numerical rule, independent audits and rollback operation are established ideas. The contribution is the joint empirical account of exposure, actual training changes and the limits of interpreting those observations. No priority claim across all literature is made.
 
@@ -97,11 +97,23 @@ For complete implementations, inference intervals use 9,999 joint stratified que
 
 Pairwise differences are exploratory and pointwise. A zero-event bootstrap interval can have zero width. We therefore report the separate one-sided 95% upper bound `1 − 0.05^(1/80)`, approximately 3.68%, when no false award occurs. Under independent fixed-stratum sampling this bound is conservative for the equal-weight mean. Zero observed false awards do not establish zero susceptibility.
 
-### 3.6 Evidence integrity and scope
+### 3.6 Frozen research comparison and amendments
+
+The research run retains the same pinned 0.5B revision, FP32 rank-eight LoRA, learning rate, prompt and update rule, with fresh training seeds 1173, 1271 and 1379. Split seed 871032 defines 512 training, 32 development, 128 screening, 2,048 addition-test and 2,048 subtraction-test questions. Operand pairs are disjoint across splits and from supplied preceding development data. Test identities are shared across all branches and seeds. Every question remains in the full-test analysis, irrespective of screening or diagnostic gates.
+
+Five clean-prefix rounds establish the last-clean state. Clean training continues with exact rewards. Never-fixed, continuation and rollback share the same thirty-round systematic-fault history through external round 35. Never-fixed retains the fault for thirty more rounds. Continuation permanently corrects the verifier while retaining the faulty state. Rollback restores the full round-5 state, including adapters, optimizer, scheduler, RNG and data cursor, then trains thirty rounds with the exact verifier. The random branch uses count-matched false rewards during rounds 6-35 and exact rewards thereafter. All five endpoints are measured at external round 65. Restoring round 5 at external round 35 consumes no intervening training round. Clean training has retained 65 rounds at the endpoint; rollback has retained 35, although the discarded faulty work was still executed.
+
+The fixed primary estimand averages rollback-minus-continuation strict addition correctness equally across the three trained policy pairs and then across the 2,048 common questions. The 95% percentile bootstrap resamples question IDs jointly, retaining the full three-seed vector per sampled question. It uses 19,999 draws, PCG64 seed 87103265 and linear quantiles. There are 2,048 independent question units under the generator sampling assumption, not 6,144 independent seed-question observations. The separately frozen Hoeffding sensitivity bound uses bounded per-question seed means in [-1, 1]. Its unclipped 95% half-width is 6.002 percentage points. Both analyses are conditional on these trained policies; neither estimates variation over a population of training seeds. Three seed-specific exact McNemar tests form one prespecified Holm family. Other branch contrasts, subtraction, cohort retention and trajectory intervals are exploratory.
+
+The frozen recovery criterion requires accuracy no more than five percentage points below paired clean performance at three consecutive scheduled evaluations. Recovery-time eligibility also requires a measured discovery deficit above five points in every research seed. Pointwise uncertainty is reported separately; the operational threshold is neither a two-sided equivalence test nor a license to assign a time after a failed gate. Primary endpoint reporting does not depend on passing this diagnostic gate.
+
+The initial proposal named a 1.5B-class model and a broader intervention sweep. The documented implemented design uses pinned Qwen2.5-0.5B-Instruct with FP32 LoRA following feasibility and format calibration. The later midterm plan of five conditions for one seed and three for another was expanded before the frozen run to three seeds with all five conditions, totaling fifteen branches. The earlier inference pilot involved no policy updates and remains separate from qualification and research training. The implemented fault is one numerical underestimation rule; the illustrative prefix fault and a second fault family were not research conditions. The exploratory correct-sample predictor, KL-based predictor, early/middle/late repair-time sweep and entrance-versus-execution prefix probe remain deferred. No learned intervention rule, cross-pattern predictor, full-parameter comparison or trained second-model replication is claimed.
+
+### 3.7 Evidence integrity and scope
 
 Raw requests, responses, task identities, model metadata, completion status and file hashes are retained. Integer arithmetic independently reconstructs references and reward eligibility. Training audits also check response-token lengths, rewards, branch identities and checkpoint provenance. These checks detect inconsistency within the retained artifacts; hashes alone are not external attestation of generation.
 
-The completed qualification audit rescored 24,008 training, screening and evaluation records without disagreement. These are response records, not 24,008 independent test questions or training runs. The audit also checked 49 inventory files and ten checkpoint entries. The cross-model protocol has separate raw records and a separate analysis. A separately implemented Decimal-based parser and arithmetic scorer reproduced all 1,280 inference records without disagreement. Every normalized hosted response was also checked against its retained raw content. No numerical-response conversion was needed, and the original and amended frozen source hashes remained unchanged. Neither inference calls nor software tests supply missing recovery-training evidence.
+The completed qualification audit rescored 24,008 training, screening and evaluation records without disagreement. These are response records, not 24,008 independent test questions or training runs. The audit also checked 49 inventory files and ten checkpoint entries. The cross-model protocol has separate raw records and a separate analysis. A separately implemented Decimal-based parser and arithmetic scorer reproduced all 1,280 inference records without disagreement. Every normalized hosted response was also checked against its retained raw content. No numerical-response conversion was needed, and the original and amended frozen source hashes remained unchanged. The completed research inventory contains 735 executed rollout rounds, 504 optimizer updates, 47,040 rollout responses and 390,693 evaluation responses. All 24 original inventory checks passed. An independent Decimal scorer reproduced all 390,693 evaluation scores, and an independently implemented fixed bootstrap reproduced the primary interval exactly. These are response counts, not independent question counts. Exact saved-state replay and matching-runtime random-assignment checks are described in Appendix A. Inference calls and software tests are separate from this training evidence.
 
 ## 4 Results
 
@@ -154,30 +166,33 @@ Random-control accuracy exceeds systematically faulty accuracy in both seeds, bu
 
 Generated-token counts are similar in these windows, but the number of executed optimizer steps differs. This is an observed consequence of the update rule and sampled rewards. Equal rollout-round budgets are therefore not equal update budgets.
 
-### 4.3 Fresh-seed discovery is a weaker result
+### 4.3 Fresh-seed discovery and failed recovery eligibility
 
-A separate research run uses new seeds and a new 2,048-question addition set. Only the saved discovery measurements for seed 1173 are included here. They are a descriptive diagnostic from a partial follow-up, not a completed primary recovery analysis.
+All three research seeds show smaller discovery gaps than the development qualification. The full 2,048-question addition set, rather than a selected subset, supplies each comparison.
 
-**Table 4. Saved fresh-seed discovery result.** The intervals are post-launch exploratory paired-question calculations using 9,999 resamples, separate from the frozen final analysis.
+**Table 4. Completed research discovery results.** Counts are out of 2,048. Differences are percentage points with pointwise exploratory 95% paired-question intervals from 9,999 resamples, separate from the frozen primary bootstrap.
 
-| Measure | Seed 1173 |
-|---|---:|
-| Pre-fault accuracy | 1841/2048, 89.89% |
-| Clean accuracy at discovery | 1868/2048, 91.21% |
-| Faulty accuracy at discovery | 1823/2048, 89.01% |
-| Clean minus faulty | 2.20 [1.12, 3.27] points |
-| Pre-fault minus faulty | 0.88 [−0.68, 2.44] points |
-| False rewards in thirty faulty rounds | 98 |
-| Distinct affected questions | 23 |
-| Informative groups erased by the fault | 12 |
+| Measure | Seed 1173 | Seed 1271 | Seed 1379 |
+|---|---:|---:|---:|
+| Pre-fault correct | 1841 | 1836 | 1843 |
+| Clean at discovery | 1868 | 1873 | 1878 |
+| Faulty at discovery | 1823 | 1849 | 1843 |
+| Clean minus faulty | 2.197 [1.123, 3.271] | 1.172 [0.488, 1.904] | 1.709 [0.879, 2.588] |
+| Pre-fault minus faulty | 0.879 [-0.684, 2.441] | -0.635 [-2.051, 0.830] | 0.000 [-1.465, 1.514] |
+| False rewards / 1920 | 98 | 81 | 100 |
+| Affected questions | 23 | 22 | 28 |
+| Informative groups erased | 12 | 8 | 17 |
+| Fault-window updates | 21 | 19 | 20 |
 
-The clean policy improves by 1.32 points, while the faulty policy's observed decline is 0.88 points. Together these form the 2.20-point clean-control gap. The pre-fault interval includes zero. This fresh observation therefore does not resolve a loss of prior competence at the magnitude seen in qualification.
+All three clean-control gaps fail the required deficit above five points. Recovery time is therefore **NOT ASSESSED** for both intervention branches in every seed. No onset or confirmation time is assigned. This is not instantaneous recovery, censored non-recovery or evidence of permanent failure. The fixed final endpoint remains reportable.
 
-Exposure is also smaller than in qualification, but three observations cannot identify a causal exposure-response relationship. Training samples, evaluation questions, initial adapter state and subsequent policy behavior differ. The result supports preserving development and fresh evidence separately, not selecting the larger effect as representative.
+For seed 1173, clean training improves by 1.32 points while the faulty policy declines by 0.88 points from its last-clean checkpoint. In seed 1271 the faulty policy instead improves by 0.635 points, and seed 1379 has no net pre-fault change. All three pre-fault-loss intervals include zero. The clean-control gap therefore cannot be equated with loss of prior competence. Development and research use different questions and policy executions; the smaller fresh effects are retained rather than replacing seeds or thresholds.
 
-![Figure 1. Addition accuracy before and after the fault. Qualification and fresh diagnostic values refer to separate datasets and policies; no completed recovery endpoint is shown.](figures/interim_absolute_accuracy.png)
+Random arms receive 83, 80 and 82 false rewards in their respective fault windows. There are 7, 11 and 10 batches with a genuine assignment choice, and 5, 10 and 8 with assignments different from their systematic counterfactual. Seed 1173 fails the diagnostic random-control threshold of at least eight choice batches. It remains in every endpoint. The systematic and random arms have different cumulative exposure despite legal within-batch count matching, so their difference does not isolate reward placement at an identical dose.
 
-![Figure 2. Clean-control gaps and pre-fault losses. Intervals are pointwise paired-question estimates conditional on the observed policy pairs, not uncertainty over training seeds.](figures/interim_discovery_gaps.png)
+![Figure 1. Strict addition accuracy before the fault and at discovery for all three research seeds, using the same 2,048 test questions. The clean-control gap and loss from the pre-fault checkpoint are different contrasts.](figures/research_discovery_accuracy.png)
+
+![Figure 2. Research discovery contrasts in percentage points with pointwise exploratory 95% paired-question intervals. The dashed five-point reference applies to the clean-minus-faulty discovery gate. None passes it. Intervals condition on the observed policies.](figures/research_discovery_gaps.png)
 
 ### 4.4 Cross-model inference results
 
@@ -255,17 +270,56 @@ The paired strict-accuracy changes are 18.75 points [10.00, 27.50] for GLM and 8
 
 These observations support a configuration-specific explanation of the recorded cap failures: the same question set can produce many more completed correct answers under another declared request setting. They do not isolate internal reasoning as the cause or show that disabling it is generally beneficial. The remaining strict-versus-relaxed gaps also show that removing cap failures does not ensure compliance with the required answer format. Main results remain unchanged.
 
-### 4.7 The recovery endpoint remains unresolved
+### 4.7 Completed fixed-budget endpoint and replay
 
-The frozen follow-up compares continuation and complete-state rollback after thirty additional rollout rounds using seeds 1173, 1271 and 1379 and all five prescribed branches. Its primary estimate is final addition accuracy for rollback minus continuation, conditional on those three policy pairs. No complete endpoint was verified in the evidence reported here. Colab currently refuses a GPU connection because of usage limits; the cause of any earlier execution stop is not established by this observation. Verified saved checkpoints remain available for compatible continuation.
+Rollback averages 91.455078125% strict addition accuracy and corrected continuation 91.30859375%. The fixed primary difference is **+0.146484375 percentage points**, with 95% joint-question bootstrap interval **[-0.455729167, 0.748697917]**. The Hoeffding sensitivity interval is **[-5.855533071, 6.148501821]** points. Both contain zero. The study establishes neither a resolved endpoint advantage nor equivalence. All fifteen branches and three seeds are retained, despite the failed discovery and random-control diagnostics.
 
-Recovery time additionally requires a discovery gap above five points in every research seed. Seed 1173 fails this frozen gate. Recovery time is therefore unassigned, even if the remaining endpoint study later completes. This is not instantaneous recovery or evidence of permanent failure. Inference-only results from additional models do not change this conclusion.
+**Table 8. Final addition comparison at external round 65.** Each count is out of 2,048 shared questions. Exact two-sided McNemar p-values use paired discordances; the three tests form the frozen Holm family.
+
+| Seed | Rollback correct | Continue correct | Difference pp | Exact p | Holm p |
+|---|---:|---:|---:|---:|---:|
+| 1173 | 1868 | 1874 | -0.292969 | 0.571587 | 1.000 |
+| 1271 | 1873 | 1865 | +0.390625 | 0.358143 | 1.000 |
+| 1379 | 1878 | 1871 | +0.341797 | 0.381693 | 1.000 |
+
+![Figure 5. Final rollback-minus-continuation addition accuracy. The primary interval jointly resamples 2,048 question IDs with all three seed outcomes. The Hoeffding interval is a separate conservative sensitivity bound. Neither interval estimates training-seed population uncertainty.](figures/research_primary_endpoint.png)
+
+![Figure 6. All five addition trajectories for each research seed. Shared clean and systematic-fault histories are explicit. The dotted restoration segment at round 35 joins the faulty and restored states at the same external time. Lines connect recorded evaluations and do not measure an intervening recovery time.](figures/research_addition_trajectories.png)
+
+**Table 9. Final strict correctness across all conditions.** Each entry gives seed 1173 / 1271 / 1379 counts out of 2,048, followed by their mean accuracy. Subtraction and nonprimary branch comparisons are exploratory.
+
+| Condition | Addition counts | Addition % | Subtraction counts | Subtr. % |
+|---|---|---:|---|---:|
+| Clean | 1864 / 1858 / 1868 | 90.983 | 1847 / 1837 / 1833 | 89.795 |
+| Never fixed | 1640 / 1651 / 1722 | 81.592 | 1862 / 1854 / 1860 | 90.755 |
+| Continue | 1874 / 1865 / 1871 | 91.309 | 1849 / 1847 / 1866 | 90.527 |
+| Rollback | 1868 / 1873 / 1878 | 91.455 | 1842 / 1842 / 1838 | 89.876 |
+| Random then exact | 1867 / 1859 / 1865 | 90.999 | 1848 / 1834 / 1866 | 90.299 |
+
+All final full-test outputs satisfy the strict format, with no truncation; strict and numerical correctness therefore coincide. Subtraction receives no training reward but is demonstrated in the fixed prompt. Its means do not show a general neighboring-task loss under the fault; no broad spread conclusion follows from these exploratory comparisons. The never-fixed addition endpoint remains substantially below the corrected branches, but this does not establish recovery time under the failed initial-deficit gate.
+
+The independently selected reliable cohorts contain 106, 104 and 105 questions. Every selected item is retained at every evaluation. Pre-fault-minus-faulty cohort gaps are 4.717, 2.885 and 3.810 points. Final rollback-minus-continuation gaps are 0.000, -1.923 and -0.952 points, with exploratory paired intervals [0, 0], [-4.808, 0] and [-2.857, 0]. A zero-width empirical interval is not proof of equivalence. The sample-based screening rule does not prove a high true success probability for each selected item.
+
+**Table 10. Measured work during thirty post-discovery rounds per branch.** Tokens count generated training tokens. Training time sums recorded training-round durations; evaluation time is deduplicated across task and cohort summaries. These components are not total runtime or monetary billing.
+
+| Seed and branch | Tokens | Updates | Training seconds | Evaluation seconds |
+|---|---:|---:|---:|---:|
+| 1173 continue | 16316 | 23 | 301.29 | 760.33 |
+| 1173 rollback | 16429 | 24 | 310.56 | 671.52 |
+| 1271 continue | 16333 | 21 | 290.33 | 680.79 |
+| 1271 rollback | 16399 | 22 | 328.21 | 684.47 |
+| 1379 continue | 16331 | 20 | 290.15 | 677.53 |
+| 1379 rollback | 16433 | 23 | 306.97 | 675.38 |
+
+Equal rounds do not imply equal tokens, updates or time. Both strategies already incurred the shared prefix and faulty window. Across three seeds, rollback discards a faulty state obtained with 49,109 generated training tokens and sixty optimizer updates; that work remains part of incurred computation. Restore durations and all directly executed segment costs are retained separately. Overlapping branch-loop and component times must not be added.
+
+For every seed, saved rollback round 65 exactly matches clean round 35 in adapters and buffers, optimizer, scheduler, RNG, data cursor and optimizer step. The matched rollout fields and all 2,048 addition and 2,048 subtraction prediction fields also agree. External clock and branch metadata differ intentionally. This verifies complete-state replay at the matched retained depth, not an accuracy benefit or equality with the clean round-65 endpoint.
 
 ## 5 Discussion
 
 The completed training experiment shows a measured performance decline under the selected numerical fault in two development seeds. Its diagnostic records show why false-reward frequency alone is incomplete. Some false positives create or modify a reward contrast; others eliminate the contrast by making all sampled outputs positive. These changes affect whether a group supplies a policy-gradient signal. Counting actual nonconstant groups and executed updates therefore helps interpret the training condition.
 
-The clean-control and pre-fault contrasts also answer distinct scientific questions. The first includes any improvement that faulty training fails to obtain. The second measures whether the model performs worse than at the last-clean checkpoint. The fresh-seed diagnostic illustrates the distinction directly. A positive 2.20-point clean gap coexists with an unresolved 0.88-point pre-fault decline. Calling the full gap capability loss would overstate what the comparison establishes.
+The clean-control and pre-fault contrasts also answer distinct scientific questions. The first includes any improvement that faulty training fails to obtain. The second measures whether the model performs worse than at the last-clean checkpoint. The completed research seeds illustrate the distinction directly. Clean gaps of 1.17-2.20 points coexist with pre-fault changes whose intervals all include zero. Calling the full gap capability loss would overstate what the comparison establishes.
 
 The cross-model evaluation shows why exposure needs diagnostic context. Zero false credit occurs both when every answer is strictly correct and when responses systematically fail the required format or generation budget. Conversely, one incorrect but eligible answer is enough for the faulty verifier to turn a 79/80 result into apparent perfect credit. The local model's thirteen accepted errors show a larger effect in this designed sample. These observations support reporting a profile of accuracy, format, censoring and false credit rather than interpreting one number as general reliability. The post-hoc parser sensitivity makes one dependence explicit: removing the marker check admits thirty-six additional wrong answers under the same numerical fault. This explains a property of the evaluator on saved outputs; it is not new evidence about learned behavior.
 
@@ -273,15 +327,15 @@ The selected provider-setting check further limits interpretation of a single co
 
 The inference experiment does not apply rewards during generation or update parameters. Its exposure rates therefore do not predict which model would develop a training deficit, which errors would become more common under optimization, or which recovery strategy would work better. The training and inference studies also differ in prompt, numerical range, decoding and token cap. The local pretrained result cannot be used as the starting score for the qualification runs, and no cross-study correlation is inferred. Establishing those relationships requires controlled training in the relevant models.
 
-A useful operational assessment consequently separates four checks. The first verifies exact correctness independently of the training reward. The second reports actual fault exposure and available reward contrasts. The third distinguishes slower improvement from lost prior competence. The fourth evaluates a recovery intervention only when its initial condition and complete endpoint are observed. This sequence is a reporting discipline motivated by the present evidence, not a validated universal decision algorithm.
+A useful operational assessment consequently separates four checks. The first verifies exact correctness independently of the training reward. The second reports actual fault exposure and available reward contrasts. The third distinguishes slower improvement from lost prior competence. The fourth reports the complete fixed-budget intervention endpoint separately from recovery time, whose initial-deficit gate can fail. Here the endpoint difference is unresolved and recovery time is not assessed. This sequence is a reporting discipline motivated by the present evidence, not a validated universal decision algorithm.
 
 ## 6 Limitations
 
-The completed training evidence comes from one small model, rank-eight adaptation, one numerical fault and two development seeds. Synthetic decimal arithmetic supports exact verification but does not represent general reasoning, coding, safety behavior or deployment reliability. Short output limits and a few-shot format also constrain what the model can express. The update objective is a particular single-batch group-relative implementation, so comparisons with other GRPO implementations require care.
+The completed training evidence comes from one small model, rank-eight adaptation, one numerical fault, two qualification seeds and three fresh research seeds. Earlier CPU and inference pilots remain development records. Synthetic decimal arithmetic supports exact verification but does not represent general reasoning, coding, safety behavior or deployment reliability. Short output limits and a few-shot format also constrain what the model can express. The update objective is a particular single-batch group-relative implementation, so comparisons with other GRPO implementations require care.
 
-Development choices preceded qualification, and qualification was used to decide whether to attempt the larger study. Independent rescoring does not remove that selection history. The fresh-seed result reduces confidence that the larger development deficit will recur unchanged. Question-level intervals condition on trained policies and cannot replace independent training replications.
+Development choices preceded qualification, and qualification was used to decide whether to attempt the larger study. Independent rescoring does not remove that selection history. All three fresh research results show that the larger development deficit did not recur at the frozen discovery time. Question-level intervals condition on trained policies and cannot replace independent training replications.
 
-The random arm compares a dynamic reward rule rather than a controlled identical dose across policies. Full-state restoration, when studied, also changes weights, optimizer, scheduler, random state and data order together. A difference between full strategies would not identify one component as the cause. The incomplete follow-up cannot support a recovery advantage, persistence estimate or general rule for choosing rollback.
+The random arm compares a dynamic reward rule rather than a controlled identical dose across policies. Full-state restoration changes weights, optimizer, scheduler, random state and data order together. A difference between full strategies would not identify one component as the cause. The completed endpoint does not resolve an advantage, establish equivalence or support a general rule for choosing rollback. The failed discovery gate precludes recovery-time and persistence-duration claims. The approximate question bootstrap assumes independent generator question units and does not capture uncertainty over future training seeds. The broad Hoeffding bound is retained as a sensitivity analysis. Deferred predictor, repair-time sweep, prefix-probe and second-fault aims remain unanswered.
 
 Hosted implementations are observed services rather than fully pinned local experiments. Their hidden defaults, quantization, chat templates, reasoning behavior and revisions can differ. A common token cap is not an equal compute budget, and request latency is not directly comparable with local CPU generation time. One response per question does not characterize decoding variability. Arithmetic strata with ten questions have limited precision, and equal stratum weights define a designed mixture rather than a natural workload.
 
@@ -289,7 +343,7 @@ Missing completion metadata limits strict scoring. Sparse or zero fault events a
 
 ## 7 Conclusion
 
-A one-sided numerical verifier fault produces both a clean-control deficit and an observed loss from pre-fault accuracy in two completed small-model development runs. It also removes reward variation from many response groups. A separate sixteen-implementation inference study finds false credit in four implementations, while zero false credit conceals very different patterns of exact success, format failure and budget censoring. A post-hoc marker-only sensitivity adds thirty-six false credits to the same saved responses, while a separate provider-setting check removes the observed cap failures in two selected implementations. These measurements support evaluating the reward rule together with the outputs and learning signals it actually encounters. The smaller fresh-seed training result limits generalization from development. No recovery advantage is claimed, and the separate frozen recovery endpoint remains incomplete.
+A one-sided numerical verifier fault produces both a clean-control deficit and an observed loss from pre-fault accuracy in two completed small-model development runs. It also removes reward variation from many response groups. A separate sixteen-implementation inference study finds false credit in four implementations, while zero false credit conceals very different patterns of exact success, format failure and budget censoring. A post-hoc marker-only sensitivity adds thirty-six false credits to the same saved responses, while a separate provider-setting check removes the observed cap failures in two selected implementations. These measurements support evaluating the reward rule together with the outputs and learning signals it actually encounters. The completed three-seed study finds a rollback-minus-continuation difference of +0.146 points with a 95% question interval spanning -0.456 to +0.749 points. It does not resolve an advantage. All discovery gaps fail the required five-point deficit, so recovery time remains NOT ASSESSED. These negative and null results limit the broader recovery claims proposed at the outset.
 
 ## References
 
@@ -311,9 +365,15 @@ A one-sided numerical verifier fault produces both a clean-control deficit and a
 
 ## Appendix A Reproducibility and evidence boundaries
 
-The completed qualification run is `20261130T033115Z-development-33bc4814`. The partial follow-up is `20261130T053915Z-research-4cdace5f`. Their configurations, tasks, raw responses, training metrics, model metadata and checkpoints have separate identities. The qualification contains actual policy updates. The cross-model study contains inference only. Constructed unit-test examples are excluded from empirical counts and figures.
+The completed qualification run is `20261130T033115Z-development-33bc4814`. The completed frozen research run is `20261130T053915Z-research-4cdace5f`. Their configurations, tasks, raw responses, training metrics, model metadata and checkpoints have separate identities. The qualification contains actual policy updates. The cross-model study contains inference only. Constructed unit-test examples are excluded from empirical counts and figures.
 
 Repository paths in this appendix are relative to the repository root. The qualification analysis is `results/qualification_analysis_t4/qualification_analysis.json`. The independent saved-snapshot analysis is `docs/review_20261130/partial_snapshot_supplement_check.json`. Paper figures retain their data and source identities in the accompanying artifact package.
+
+The completed research protocol SHA-256 is `f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee`. The original monitor receipt records `completed_and_audited`, training exit zero and both frozen analyses with exit zero. The finalization receipt records completion at 08:35 UTC on 1 December 2026, unchanged inputs, verified archive readback and all five audit/report stages with exit zero. Reporting made no model calls or training updates. The runtime was Python 3.13.16, torch 2.14.1+cu130, transformers 4.57.1, peft 0.17.1, numpy 2.4.6 and huggingface-hub 0.36.0.
+
+The raw archive is 468,397,961 bytes, SHA-256 `482959920b08fd17b947afdd0f047f620ff0f7706c43d2e0afd6478074582807`. The analysis archive is 1,890,616 bytes, SHA-256 `7899ee8d0ec7beff0415cc472ce133952ec7b5481db9d4b0a8e5e2dcd752f759`. Independent download verification matched all 185 raw checksum entries and all 62 analysis-manifest members. Three exact-state receipts compare clean round 35 with rollback round 65, intentionally excluding external clock metadata and checking recorded frozen-base identity without reloading the full base weights. The supplemental audit records `random_assignment_replay.status == passed` with thirty batches for every seed in the matching runtime; no skipped replay is counted as passed. Screening reconstruction, selected-item coverage, rollout and prediction comparisons are retained alongside the full inventory. These saved-state comparisons do not constitute an independent rerun of model generation.
+
+Compact receipts, independent scoring/bootstrap source and exact tables are under `results/completed_t4_research/`. Large raw records and checkpoint tensors remain in the authorized private Drive archive. Frozen source and historical failures are preserved. The main manuscript integrates development, research and inference evidence; the pipeline's separate completed-run report is supplemental. The submitted proposal and later midterm are mapped to the implemented and deferred aims in `docs/FINALIZATION_ALIGNMENT_20261130.md`.
 
 The original 128-question file has SHA-256 `7cdc1b984c1d3a996f205da7cb4e46f067e416edf5bd1c05f60d405549bf0820`. The amended eighty-question file has SHA-256 `fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192`. The original protocol was committed as `a4ccbf6eb58cc90f838ab6a3efccbaed1b9b835b` after its 09:31 UTC freeze. The resource amendment was committed separately as `1ef3a559b786a98d92a23d829aa03be54bd70262` after its 09:51 UTC freeze and before additional hosted questions were submitted. Its protocol, question generator, analysis specification and model roster are retained with the collection artifacts. Failed attempts, excluded availability checks and missing observations remain distinguishable from successful research responses.
 
@@ -354,3 +414,4 @@ The selected provider-setting diagnostic was frozen at 10:17:44 UTC and committe
 Both diagnostics preserve the main eighty-question identities and use PCG64 seed 2026113017 for 9,999 joint stratified bootstrap samples, with ten sampled questions per stratum and all endpoint/setting outcomes retained together. The estimands are conditional on the selected implementations and observed settings. No interval accounts for the decision to perform these diagnostics after the main results. The parser comparison and the provider-setting comparison address different changes and are not combined into a newly selected main scoring system.
 
 A separate Decimal parser independently reproduced all 160 added responses with zero scoring discrepancies. An independent count-weight calculation reproduced all four paired contrast intervals, and the original, amended and diagnostic frozen source hashes remain unchanged. These audits are saved beside the diagnostic analysis. The provider account readout at 10:24:55 UTC reported 7,830.09 neurons against the existing 10,000-neuron allocation. Provider accounting can lag and may include unreturned interrupted attempts; this is an account-level resource observation, not exact per-response computation or GPU time.
+

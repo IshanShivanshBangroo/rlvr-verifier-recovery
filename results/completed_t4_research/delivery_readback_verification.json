@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "note": "Saved PDFs include an appended container update; byte hashes differ. Original bytes are retained as a prefix and all page text/pixels match exactly. Both byte identities are retained.",
+  "files": [
+    {
+      "source_file": "RLVR_Verifier_Study_2026-12-01.pdf",
+      "source_bytes": 1329366,
+      "source_sha256": "5565cb6754b017a96adf735d99267ac8286b0aa1370dde0e8ef325fa2ad78792",
+      "saved_file": "RLVR_Verifier_Study_2026-12-01(1).pdf",
+      "saved_bytes": 1354345,
+      "saved_sha256": "bb5ce3fd5b31c12d1da755f856721f91e7ae28d7de9b545d18e0440d946b6e29",
+      "page_count": 25,
+      "all_page_text_equal": true,
+      "all_page_pixels_equal": true,
+      "original_bytes_retained_as_prefix": true
+    },
+    {
+      "source_file": "RLVR_Final_Presentation_2026-12-01.pdf",
+      "source_bytes": 1340933,
+      "source_sha256": "f59792d4b233789ac81aa8f5ecf6a28b7a4906d6edfe76b405976f2ec0e2f049",
+      "saved_file": "RLVR_Final_Presentation_2026-12-01.pdf",
+      "saved_bytes": 1365912,
+      "saved_sha256": "7119856066f32931d47ef2e7806d09cc9e64d5b9be2bea01eafae752081a47c8",
+      "page_count": 17,
+      "all_page_text_equal": true,
+      "all_page_pixels_equal": true,
+      "original_bytes_retained_as_prefix": true
+    }
+  ]
+}

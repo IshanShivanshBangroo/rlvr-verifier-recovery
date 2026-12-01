@@ -1,0 +1,98 @@
+{
+  "rendered_at_utc": "2026-12-01T10:38:07.925768+00:00",
+  "source": "repo/paper/RLVR_Verifier_Study.md",
+  "source_sha256": "7df936ba67ff3d7f07dbdfd68138d3bc7840afb096c2b572cc93c841b0def54a",
+  "pdf": "repo/deliverables/RLVR_Verifier_Study_2026-12-01.pdf",
+  "pdf_sha256": "5565cb6754b017a96adf735d99267ac8286b0aa1370dde0e8ef325fa2ad78792",
+  "pdf_bytes": 1329366,
+  "page_count": 25,
+  "figures": 6,
+  "figure_sources": [
+    {
+      "source": "/workspace/scratch/c374f1cd9627/repo/paper/figures/research_discovery_accuracy.png",
+      "source_markdown_target": "figures/research_discovery_accuracy.png",
+      "sha256": "ab5f40ad6ee6df5b272bd5d4c397e39888f2f45b1b35d41eb3f90813076620b0",
+      "pixel_dimensions": [
+        1900,
+        900
+      ]
+    },
+    {
+      "source": "/workspace/scratch/c374f1cd9627/repo/paper/figures/research_discovery_gaps.png",
+      "source_markdown_target": "figures/research_discovery_gaps.png",
+      "sha256": "aec2c8f81598170fddc1f15b3125d9deb3fa4c303564d9aac1ef49f389e20e6b",
+      "pixel_dimensions": [
+        1900,
+        900
+      ]
+    },
+    {
+      "source": "/workspace/scratch/c374f1cd9627/repo/paper/figures/endpoint_publication.png",
+      "source_markdown_target": "figures/endpoint_publication.png",
+      "sha256": "0953c6241dacb51a35ae22071b7b7d19ad7f2ab7b08a38824355b06ebf89c02a",
+      "pixel_dimensions": [
+        2100,
+        2340
+      ]
+    },
+    {
+      "source": "/workspace/scratch/c374f1cd9627/repo/paper/figures/parser_sensitivity.png",
+      "source_markdown_target": "figures/parser_sensitivity.png",
+      "sha256": "007cec8d592117a7fd2793d0e795697821f60130936f8153c95e35fc34844445",
+      "pixel_dimensions": [
+        2100,
+        2340
+      ]
+    },
+    {
+      "source": "/workspace/scratch/c374f1cd9627/repo/paper/figures/research_primary_endpoint.png",
+      "source_markdown_target": "figures/research_primary_endpoint.png",
+      "sha256": "53cc28a94afb8c9f7e95aba630e7402eb2ba003b3caa915e03cd7dbfa62f9eb1",
+      "pixel_dimensions": [
+        1440,
+        503
+      ]
+    },
+    {
+      "source": "/workspace/scratch/c374f1cd9627/repo/paper/figures/research_addition_trajectories.png",
+      "source_markdown_target": "figures/research_addition_trajectories.png",
+      "sha256": "0b3f0b1e1fbd305d6e25a87ff8f244ef8d2c26f8fe015a31d07511dd872940cc",
+      "pixel_dimensions": [
+        1600,
+        1800
+      ]
+    }
+  ],
+  "preview_only": false,
+  "page_preview_folder": "/workspace/scratch/c374f1cd9627/repo/tmp/pdfs/RLVR_Verifier_Study_2026-12-01",
+  "author": "Ishan Shivansh Bangroo",
+  "scientific_records_modified": false,
+  "renderer_sha256": "5c01f37fa1967539fe8d44ea0f3e6de091af7bf3e6e18f012bd220943045ab1c",
+  "page_image_sha256": {
+    "page_01.png": "647731f402e6db34c6d75b95b200ec77e5404e937ed2ac10bce072b6fa917819",
+    "page_02.png": "9ac83d62551cdc9b49340194690d19a3bfc024b4fb7481121f2b5fb988852298",
+    "page_03.png": "b0118d9de3de8491b42f2616bb9318235e58c674f28c4f1b07ae90603d377185",
+    "page_04.png": "627826d99e6e3aef75f0ca3ba54a7e5595e3c7496ea625d308cee02f5f254fb2",
+    "page_05.png": "d50a13cccd71ed9e0e2b264695f5cb1b08afe0042f96be4095aff813f947a44a",
+    "page_06.png": "33a7706be91cf9101cc4f5d7590cc21993e864b2e90748985a58c59c27c3749d",
+    "page_07.png": "113f2d442b7fd288a152539065a86f31e19c52a960525ec1001291bd424fa32c",
+    "page_08.png": "c63641992fc82aa82345254e1f7008070ecbdc0b0b9872a646091ead4ebf8e7c",
+    "page_09.png": "8755e1ceca56e1fd096c9a39a6dc96097d5e687a2a9bb96ba196f43be7f93bd3",
+    "page_10.png": "0e1ed44fcde639da910f2a56d2b1530326fc7720e05d21fc9cfb071bf94be55b",
+    "page_11.png": "9b98886c55742c51aee2c43a78462fa18857e6e10a7be9199ded856ad6991a52",
+    "page_12.png": "0d7aea004896632ee1444c5f092c64db12c20f023e446e22bd40f41dd5ddd72d",
+    "page_13.png": "471c4be484c806187ba063829fa3916f6f6c9195f0c957ba21a7216b12e9ee9e",
+    "page_14.png": "e3ceed8ce47becf4186833f9c106ca6a148652031cea21c53900843593bcdc2f",
+    "page_15.png": "75a59d45ec25b2478a60c0f12526500386e7168710be1c3d417011294a0aaceb",
+    "page_16.png": "62197a5dac5bf1bcee4b26980a911b985c7fe1750261b36943a05abab39b28cf",
+    "page_17.png": "d6d4f849dfeddbbc58a0f741530a622af3bf46f0e8336a5d0faf201718a7ebd7",
+    "page_18.png": "de176481a2a2d0a19208cbf7e72ae6af60b4b56c89d1559ecb89ebe02cacaf72",
+    "page_19.png": "2fed8cbdfb1c5699ec4ed893965de66ba1fb80a4da54797b57a37cb37fe87bbe",
+    "page_20.png": "c5fa699c28e0deddf2390c4b73288caca387fc290c5d6930d7e65cfd63ad362e",
+    "page_21.png": "26b923389515736358013a5219bbd03cb5ce968785f359a4fb15f2ffed1365d4",
+    "page_22.png": "e337ace43743516b6605f9a07c9d233686ba2443e573e89cd3ea4313aede4859",
+    "page_23.png": "12bfeea77bc30c6627f775559251ce15d1ec099b57bc7629f23f5d466d8d0661",
+    "page_24.png": "3001642df53eae09ee0e596fb732cf14185316a02fd8790921f69f549cbbdc8c",
+    "page_25.png": "60074c5f20e4d5525a0884c2c31d394e9bc366e607ba67188fd0b02f67b2b9d8"
+  }
+}

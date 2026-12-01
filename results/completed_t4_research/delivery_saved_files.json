@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "local_path": "/workspace/scratch/c374f1cd9627/repo/deliverables/RLVR_Verifier_Study_2026-12-01.pdf",
+      "purpose": "create_library_file",
+      "status": "succeeded",
+      "file_id": "file_00000000373481f5953f39b23d8b97a9",
+      "library_file_id": "libfile_fde3_f-dd4ee60195d8819194dbbd07ed496e8b_c8a934a95270819192e7e78c42524c08",
+      "file_name": "RLVR_Verifier_Study_2026-12-01(1).pdf",
+      "local_metadata_applied": true,
+      "path": "/RLVR_Verifier_Study_2026-12-01(1).pdf",
+      "current_version_number": 0
+    },
+    {
+      "local_path": "/workspace/scratch/c374f1cd9627/repo/deliverables/RLVR_Final_Presentation_2026-12-01.pdf",
+      "purpose": "create_library_file",
+      "status": "succeeded",
+      "file_id": "file_00000000692881f582e7febe94e96850",
+      "library_file_id": "libfile_fde3_f-840b4603ab148191b0c62e034bf15d8a_c8a934a95270819192e7e78c42524c08",
+      "file_name": "RLVR_Final_Presentation_2026-12-01.pdf",
+      "local_metadata_applied": true,
+      "path": "/RLVR_Final_Presentation_2026-12-01.pdf",
+      "current_version_number": 0
+    }
+  ]
+}
