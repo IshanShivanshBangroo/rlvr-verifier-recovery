@@ -1,0 +1,76 @@
+{
+  "input_sha256": {
+    "addition_contrasts.csv": "b4f13e4f87c3d446c9e62c0db7c4c780e2d4bb84262ba82d0c4679c4ce811af2",
+    "analysis_receipt.json": "9cad22e7fad881fd158961a4aa9d6d647c954339989dc283c35623c63e14ae02",
+    "baseline_contrasts.csv": "4da95b30c3c8c9efd9911a4a80c4bad111590dfcf5248afa72c703d50f60904f",
+    "counts.csv": "9fd64d5d4fcfc4cd7c18a42d65187c0897b0bc96d04c497433c94af1e5eb7443",
+    "incremental_costs.csv": "51253214942b6e7cbd86464d9b4a0ba1e9ed1b92a1097e28aa372e90660186a5",
+    "independent_audit.json": "6ab6ba5f080d63e5606798bd0a38edd8e3fbed2fee874804f9309dedc1e15ecf",
+    "per_seed_tests.csv": "8fed9237f434bfad21d3405c26b45faf4b45ab3dae8538dcdbabe6996248b1f5",
+    "recovery.csv": "074b66358eba0351cca251f78f42fda6e4ed35169cf1eba826cec4fb66bc1bc8",
+    "subtraction_contrasts.csv": "90f3ec8e83552b0a626fda8e3abc8936305216c07be10df6d70c1b51c1b6cc8f"
+  },
+  "model_calls": 0,
+  "new_statistical_resampling": 0,
+  "outputs": {
+    "FOLLOWUP_RESULTS.md": {
+      "bytes": 7237,
+      "sha256": "0821ed2200b92d00104ffe0203ddbb1aa9aee6113afa11d9f1a3eeda536843d2"
+    },
+    "addition_trajectories.pdf": {
+      "bytes": 18695,
+      "sha256": "751cd0deb6cbe287e27ed167373580c513459682f06cd7b9d2f4909660021045"
+    },
+    "addition_trajectories.png": {
+      "bytes": 296271,
+      "sha256": "5e7e30ab7b7f440864b3390e193907d5a18394193b9f980643f45b5d0d9e134c"
+    },
+    "aggregate_addition_trajectory.pdf": {
+      "bytes": 28153,
+      "sha256": "6469fabecefdb3744c2281a721b30b7494b0d3764fc305a080fb3220547c89b6"
+    },
+    "aggregate_addition_trajectory.png": {
+      "bytes": 412802,
+      "sha256": "344fed0f302ee825dcc62e5a734629257936b406b4da17aeed41b402616837ea"
+    },
+    "measured_costs.pdf": {
+      "bytes": 16419,
+      "sha256": "1b0e1df5b8bee87e30be36aa73576477937382ec8a5998284d432d99fcf34cdd"
+    },
+    "measured_costs.png": {
+      "bytes": 337543,
+      "sha256": "11e2eb5201f24a2beabc77f8d3a2bcf1159af8b625684ae22c5184baaff290c3"
+    },
+    "operational_recovery_timeline.pdf": {
+      "bytes": 17197,
+      "sha256": "e3296af1a77607713d52e25ddf0c15779287d006a02f233830df610f14cfa6f7"
+    },
+    "operational_recovery_timeline.png": {
+      "bytes": 390512,
+      "sha256": "b10bbacab240f835ba46701e415dd033cb9c0f8d96049b3e51649714e08df9b0"
+    },
+    "primary_endpoint.pdf": {
+      "bytes": 16156,
+      "sha256": "f9122a98ea99a129372b9dc894a0cf5983fdda713018c9849dca0f5c05b35df3"
+    },
+    "primary_endpoint.png": {
+      "bytes": 333409,
+      "sha256": "f757648c6297123c03d87a70f4e177d811f127b42256d3e984e1f19866501fc1"
+    },
+    "time_averaged_deficits.pdf": {
+      "bytes": 15012,
+      "sha256": "f571c054456bd37312d7796f05438775dc2448898c299edcc7295c42ae9ee94a"
+    },
+    "time_averaged_deficits.png": {
+      "bytes": 223317,
+      "sha256": "8ac540dd2eeb15dba0f332a9ed610dfc0b4477899e028bd09d11409b848065c7"
+    }
+  },
+  "prior_raw_reanalysis_completed_utc": "2026-12-01T18:34:45.414046+00:00",
+  "prior_raw_reanalysis_status": "raw_reanalysis_byte_identical",
+  "raw_files_reverified_this_invocation": false,
+  "replay_source_sha256": "d36e208ad4f80b3f516c2ed6f6c665acde09d424087b895dcd2fbadaf9d1e20c",
+  "reporting_source_sha256": "3610965c4912179884cbd757bfc64bdac9efbb4a7f409fc072afedc253325f3c",
+  "status": "replayed_verified_saved_tables",
+  "training_updates": 0
+}

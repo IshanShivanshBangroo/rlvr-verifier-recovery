@@ -1,0 +1,24 @@
+{
+  "status": "raw_reanalysis_byte_identical",
+  "completed_utc": "2026-12-01T18:34:45.414046+00:00",
+  "files": {
+    "counts.csv": "9fd64d5d4fcfc4cd7c18a42d65187c0897b0bc96d04c497433c94af1e5eb7443",
+    "baseline_contrasts.csv": "4da95b30c3c8c9efd9911a4a80c4bad111590dfcf5248afa72c703d50f60904f",
+    "addition_contrasts.csv": "b4f13e4f87c3d446c9e62c0db7c4c780e2d4bb84262ba82d0c4679c4ce811af2",
+    "subtraction_contrasts.csv": "90f3ec8e83552b0a626fda8e3abc8936305216c07be10df6d70c1b51c1b6cc8f",
+    "per_seed_tests.csv": "8fed9237f434bfad21d3405c26b45faf4b45ab3dae8538dcdbabe6996248b1f5",
+    "recovery.csv": "074b66358eba0351cca251f78f42fda6e4ed35169cf1eba826cec4fb66bc1bc8",
+    "incremental_costs.csv": "51253214942b6e7cbd86464d9b4a0ba1e9ed1b92a1097e28aa372e90660186a5",
+    "analysis_receipt.json": "9cad22e7fad881fd158961a4aa9d6d647c954339989dc283c35623c63e14ae02",
+    "independent_audit.json": "6ab6ba5f080d63e5606798bd0a38edd8e3fbed2fee874804f9309dedc1e15ecf"
+  },
+  "archive_crc_members": 94,
+  "model_calls": 0,
+  "training_updates": 0,
+  "runtime_preflight_status": "passed",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "packages": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.0"
+  }
+}

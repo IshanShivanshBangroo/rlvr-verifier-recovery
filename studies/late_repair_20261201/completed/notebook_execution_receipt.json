@@ -1,0 +1,92 @@
+{
+  "status": "all_default_cells_executed",
+  "started_utc": "2026-12-01T19:17:55.534273+00:00",
+  "completed_utc": "2026-12-01T19:18:03.824593+00:00",
+  "execution_method": "Literal Python cells executed sequentially with stdout and rich MIME display capture",
+  "cells": [
+    {
+      "cell": 1,
+      "status": "passed",
+      "seconds": 0.021,
+      "outputs": 1
+    },
+    {
+      "cell": 2,
+      "status": "passed",
+      "seconds": 3.713,
+      "outputs": 1
+    },
+    {
+      "cell": 3,
+      "status": "passed",
+      "seconds": 0.356,
+      "outputs": 1
+    },
+    {
+      "cell": 4,
+      "status": "passed",
+      "seconds": 0.386,
+      "outputs": 1
+    },
+    {
+      "cell": 5,
+      "status": "passed",
+      "seconds": 0.391,
+      "outputs": 1
+    },
+    {
+      "cell": 6,
+      "status": "passed",
+      "seconds": 0.286,
+      "outputs": 1
+    },
+    {
+      "cell": 7,
+      "status": "passed",
+      "seconds": 0.369,
+      "outputs": 1
+    },
+    {
+      "cell": 8,
+      "status": "passed",
+      "seconds": 0.512,
+      "outputs": 1
+    },
+    {
+      "cell": 9,
+      "status": "passed",
+      "seconds": 1.944,
+      "outputs": 2
+    },
+    {
+      "cell": 10,
+      "status": "passed",
+      "seconds": 0.3,
+      "outputs": 1
+    },
+    {
+      "cell": 11,
+      "status": "passed",
+      "seconds": 0.001,
+      "outputs": 1
+    },
+    {
+      "cell": 12,
+      "status": "passed",
+      "seconds": 0.0,
+      "outputs": 1
+    },
+    {
+      "cell": 13,
+      "status": "passed",
+      "seconds": 0.0,
+      "outputs": 1
+    }
+  ],
+  "notebook_sha256": "1f37b932eba321451a43cb17c48e13728ae932666576196aa63e91436fdeeeef",
+  "model_calls": 0,
+  "training_updates": 0,
+  "new_statistical_resampling": 0,
+  "raw_files_reverified_this_invocation": false,
+  "prior_completed_raw_reanalysis_embedded": true
+}

@@ -1,0 +1,57 @@
+{
+  "analysis_role": "derived_postrun_exploratory",
+  "bootstrap_resamples": 0,
+  "diagnostic_source_script_sha256": "ad6e8d765161a80effa79567259cc6a6232cc2f7957cabc993095af0eb818b54",
+  "interpretation": "Post-run descriptive diagnostics; no added inferential intervals, smoothing, model calls or selection of new endpoints.",
+  "model_calls": 0,
+  "never_corrected_training_summary": [
+    {
+      "accepted_reward_count": 1904,
+      "branch": "never_fixed",
+      "false_award_count": 483,
+      "false_award_pct": 25.15625,
+      "seed": 1173,
+      "strict_correct_count": 1421,
+      "training_responses": 1920
+    },
+    {
+      "accepted_reward_count": 1900,
+      "branch": "never_fixed",
+      "false_award_count": 448,
+      "false_award_pct": 23.333333333333332,
+      "seed": 1271,
+      "strict_correct_count": 1452,
+      "training_responses": 1920
+    },
+    {
+      "accepted_reward_count": 1894,
+      "branch": "never_fixed",
+      "false_award_count": 364,
+      "false_award_pct": 18.958333333333332,
+      "seed": 1379,
+      "strict_correct_count": 1530,
+      "training_responses": 1920
+    }
+  ],
+  "output_sha256": {
+    "accuracy_by_training_tokens.pdf": "197cb4d78dde9bb49acf780cc82c7933525a5dace4552d9ada1eb69ded49c7e3",
+    "accuracy_by_training_tokens.png": "6678d5c12ea4c42314342470d6abac26ce919bd51b5a72ff37844b107abfecdb",
+    "accuracy_by_training_tokens.svg": "49da5576ad3345e4560077844818a1f5eb6401f19dee993c63acbf058550804e",
+    "reward_vs_training_correctness.pdf": "ad3883407f55e0d6f39a6554dd00a27e1c6cc745f46938ab595e444f6cf52f92",
+    "reward_vs_training_correctness.png": "9387f9709d556b915196417ba1c32e198f5acfad5d5c3b5365a27ad873777723",
+    "reward_vs_training_correctness.svg": "be9e0f809cbbd639f362c8551774161f7be32617a5c2f21bcf1a01f320dcafc2"
+  },
+  "plots": [
+    "Scheduled heldout addition accuracy versus incremental training tokens, separately for all three histories and four branches",
+    "Actual reward acceptance versus strict correctness on the same training responses, never-corrected branch, all thirty rounds"
+  ],
+  "renderer_sha256": "b6582bec85d1fe2105ed222f63d39d7602072794e99a1a9d89dba674533e8001",
+  "source_sha256": {
+    "accuracy_by_incremental_work.csv": "d53a375463b0d7d8e5a066723076d3bec9fae7c70a08dbf0f2db38623483beba",
+    "diagnostic_export_receipt.json": "29e5741ae965662d93bc242bec21096171235f0a6c8ed1b8fbd0d6ffeeef18c6",
+    "training_reward_and_correctness.csv": "54e115a459c55a70d1557da83eddb2637ddadc0f5edf3400c1ba8abeb3ee6ab6"
+  },
+  "status": "complete",
+  "training_updates": 0,
+  "validation": "Verified source receipt hashes, complete row coverage, denominators, reward decomposition and cumulative-work joins"
+}

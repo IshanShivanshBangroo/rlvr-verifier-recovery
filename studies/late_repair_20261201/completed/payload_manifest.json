@@ -1,0 +1,118 @@
+{
+  "default_execution": "Replay completed tables on CPU; no network, model calls, training, or new statistical resampling.",
+  "description": "Exact completed tables and receipts, immutable analysis source, and post-run display utilities.",
+  "files": {
+    "analysis/addition_contrasts.csv": {
+      "bytes": 5783,
+      "sha256": "b4f13e4f87c3d446c9e62c0db7c4c780e2d4bb84262ba82d0c4679c4ce811af2"
+    },
+    "analysis/analysis_receipt.json": {
+      "bytes": 6585,
+      "sha256": "9cad22e7fad881fd158961a4aa9d6d647c954339989dc283c35623c63e14ae02"
+    },
+    "analysis/baseline_contrasts.csv": {
+      "bytes": 1110,
+      "sha256": "4da95b30c3c8c9efd9911a4a80c4bad111590dfcf5248afa72c703d50f60904f"
+    },
+    "analysis/counts.csv": {
+      "bytes": 6781,
+      "sha256": "9fd64d5d4fcfc4cd7c18a42d65187c0897b0bc96d04c497433c94af1e5eb7443"
+    },
+    "analysis/incremental_costs.csv": {
+      "bytes": 1402,
+      "sha256": "51253214942b6e7cbd86464d9b4a0ba1e9ed1b92a1097e28aa372e90660186a5"
+    },
+    "analysis/independent_audit.json": {
+      "bytes": 3931,
+      "sha256": "6ab6ba5f080d63e5606798bd0a38edd8e3fbed2fee874804f9309dedc1e15ecf"
+    },
+    "analysis/late_repair_completion.json": {
+      "bytes": 11535,
+      "sha256": "d58fd7a579db55fd7c10c8901924a1c4d08f1ae0b2c9b04d478f68cb4d28d515"
+    },
+    "analysis/per_seed_tests.csv": {
+      "bytes": 411,
+      "sha256": "8fed9237f434bfad21d3405c26b45faf4b45ab3dae8538dcdbabe6996248b1f5"
+    },
+    "analysis/recovery.csv": {
+      "bytes": 884,
+      "sha256": "074b66358eba0351cca251f78f42fda6e4ed35169cf1eba826cec4fb66bc1bc8"
+    },
+    "analysis/subtraction_contrasts.csv": {
+      "bytes": 517,
+      "sha256": "90f3ec8e83552b0a626fda8e3abc8936305216c07be10df6d70c1b51c1b6cc8f"
+    },
+    "diagnostics/accuracy_by_incremental_work.csv": {
+      "bytes": 5190,
+      "sha256": "d53a375463b0d7d8e5a066723076d3bec9fae7c70a08dbf0f2db38623483beba"
+    },
+    "diagnostics/diagnostic_export_receipt.json": {
+      "bytes": 13526,
+      "sha256": "29e5741ae965662d93bc242bec21096171235f0a6c8ed1b8fbd0d6ffeeef18c6"
+    },
+    "diagnostics/training_reward_and_correctness.csv": {
+      "bytes": 38697,
+      "sha256": "54e115a459c55a70d1557da83eddb2637ddadc0f5edf3400c1ba8abeb3ee6ab6"
+    },
+    "frozen_analysis/analyze_late_repair.py": {
+      "bytes": 21638,
+      "sha256": "2e83c8a1364cd26f200c6bec2dbe044e0169713c6ca179af56d03f3f91b34de6"
+    },
+    "frozen_analysis/audit_late_repair.py": {
+      "bytes": 8082,
+      "sha256": "6197fbc6c0799047ad0eeb9bb437d7b9ac7d2186396946adab35f4b3352fa6e3"
+    },
+    "frozen_analysis/independent_scoring.py": {
+      "bytes": 14224,
+      "sha256": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163"
+    },
+    "frozen_analysis/protocol.md": {
+      "bytes": 11882,
+      "sha256": "586bfb1a090dbbf13462cebea55af68f37521af0c90b99f21d669763c9adc3b8"
+    },
+    "original_study/primary_endpoint.csv": {
+      "bytes": 1005,
+      "sha256": "fd3fa50e07e3fb17f5f6259e9630c6b73e5e44c21e4a93b607d1de8e4514ed2f"
+    },
+    "portable_replay.py": {
+      "bytes": 12238,
+      "sha256": "d36e208ad4f80b3f516c2ed6f6c665acde09d424087b895dcd2fbadaf9d1e20c"
+    },
+    "render_followup.py": {
+      "bytes": 36662,
+      "sha256": "3610965c4912179884cbd757bfc64bdac9efbb4a7f409fc072afedc253325f3c"
+    },
+    "reproduction/export_run_diagnostics.py": {
+      "bytes": 20222,
+      "sha256": "ad6e8d765161a80effa79567259cc6a6232cc2f7957cabc993095af0eb818b54"
+    },
+    "reproduction/render_run_diagnostics.py": {
+      "bytes": 14292,
+      "sha256": "b6582bec85d1fe2105ed222f63d39d7602072794e99a1a9d89dba674533e8001"
+    },
+    "reproduction/run_proof/COLAB_FIGURE_RECEIPT.json": {
+      "bytes": 3140,
+      "sha256": "013f9f4dd472d2a8a885001ddbae65582f92ca3cdb832df0a234c124ad520aaf"
+    },
+    "reproduction/run_proof/FREEZE.json": {
+      "bytes": 7222,
+      "sha256": "a0eb806f8d3cc9dd4a098d8a7eeadea0b0f022f59d517cb7a08d94b63b3c0f79"
+    },
+    "reproduction/run_proof/REANALYSIS_VERIFIED.json": {
+      "bytes": 1227,
+      "sha256": "d686624320d575749c6c5ecaaa25c697a031a9d839b36835401a7a706a9aed36"
+    },
+    "reproduction/run_proof/manifest.json": {
+      "bytes": 1427,
+      "sha256": "606f088e692f056d6a841535dbde517ae61de11be09a0805e13acf48fad19446"
+    },
+    "reproduction/run_proof/preflight_summary.json": {
+      "bytes": 1547,
+      "sha256": "7756bacb7a8c898df2883ad388d579bb17afe810b205397c6e3147f42a8bbd60"
+    },
+    "reproduction/run_proof/study_config.json": {
+      "bytes": 5181,
+      "sha256": "29e1a081d0fa97ef1d2753084edff74282cf03e68659f242c59b8e676376404b"
+    }
+  }
+}

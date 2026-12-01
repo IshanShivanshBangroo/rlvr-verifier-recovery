@@ -1,0 +1,56 @@
+{
+  "active_branch": "1379/rollback",
+  "branches": [
+    "clean",
+    "never_fixed",
+    "continue",
+    "rollback"
+  ],
+  "completed_branches": [
+    "1173/clean",
+    "1173/never_fixed",
+    "1173/continue",
+    "1173/rollback",
+    "1271/clean",
+    "1271/never_fixed",
+    "1271/continue",
+    "1271/rollback",
+    "1379/clean",
+    "1379/never_fixed",
+    "1379/continue",
+    "1379/rollback"
+  ],
+  "completed_utc": "2026-12-01T18:04:03.851221+00:00",
+  "created_utc": "2026-12-01T15:25:04.757385+00:00",
+  "elapsed_seconds": 9539.093861926,
+  "execution_runtime": {
+    "cuda": "13.0",
+    "dtype": "float32",
+    "gpu": "Tesla T4",
+    "lora_rank": 8,
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.4.6",
+      "peft": "0.17.1",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1"
+    },
+    "python": "3.13.16",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "followup_round": 30,
+  "freeze_sha256": "a0eb806f8d3cc9dd4a098d8a7eeadea0b0f022f59d517cb7a08d94b63b3c0f79",
+  "maximum_wall_hours": 6.0,
+  "new_training_seeds": false,
+  "original_inputs_modified": false,
+  "preflight_runtime_verified": true,
+  "runner_sha256": "712574b44ee171eee6e33c9e331bceadd3f8ae496269a87d874803ce34cf05e6",
+  "seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "source_run_id": "20261130T053915Z-research-4cdace5f",
+  "status": "completed",
+  "study": "late_repair_followup_20261201"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_sizes_compared": [
+    16,
+    64
+  ],
+  "checkpoint_external_round": 65,
+  "checkpoint_reward_mode": "clean",
+  "configuration_matches_freeze": true,
+  "configuration_sha256": "29e1a081d0fa97ef1d2753084edff74282cf03e68659f242c59b8e676376404b",
+  "configured_eval_batch": 64,
+  "declared_batch_matches_config": true,
+  "declared_eval_batch": 64,
+  "excluded_raw_record": {
+    "archive_member_note": "The exporter places the run directory under run/, so the expected member is run/preflight.json. This summary does not claim a new inspection of that archive member.",
+    "bytes": 249074,
+    "record_basename": "preflight.json",
+    "separate_archive_basename": "late_repair_completed_evidence_20261201.zip",
+    "sha256": "a3f347a16c3f58ba3323cac83049163403199d34258515856a5eae693c87483e"
+  },
+  "identity_note": "This summary has its own hash. Its source-record hash identifies the full runtime receipt and is not the preparation-preflight hash stored in FREEZE.json.",
+  "matched_response_records": 64,
+  "mismatched_response_records": 0,
+  "new_holdout_calls": 0,
+  "new_policy_updates": 0,
+  "old_question_count": 64,
+  "publication_scope": "Aggregate status, counts and artifact identities only. Raw questions, response bodies and token arrays are excluded.",
+  "responses_identical": true,
+  "runtime_comparisons": 1,
+  "schema": "runtime_preflight_publication_summary_v1",
+  "seed": 1173,
+  "status": "passed",
+  "summary_role": "Post-run aggregate summary of an excluded raw runtime receipt; not a new preflight execution."
+}
