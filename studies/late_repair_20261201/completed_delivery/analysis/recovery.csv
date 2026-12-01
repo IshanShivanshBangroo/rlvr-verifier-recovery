@@ -1,0 +1,7 @@
+seed,branch,all_seed_discovery_gate,seed_discovery_deficit_pp,status,first_qualifying_observed_round,confirmation_round,onset_lower_open,onset_upper_closed,censor_round,reason
+1173,continue,True,11.669921875,right_censored,,,,,30,No qualifying three-check sequence
+1173,rollback,True,11.669921875,operationally_recovered,0,20,,0,,Pointwise operational criterion; no simultaneous equivalence claim
+1271,continue,True,11.1328125,right_censored,,,,,30,No qualifying three-check sequence
+1271,rollback,True,11.1328125,operationally_recovered,0,20,,0,,Pointwise operational criterion; no simultaneous equivalence claim
+1379,continue,True,8.10546875,operationally_recovered,10,30,0,10,,Pointwise operational criterion; no simultaneous equivalence claim
+1379,rollback,True,8.10546875,operationally_recovered,0,20,,0,,Pointwise operational criterion; no simultaneous equivalence claim

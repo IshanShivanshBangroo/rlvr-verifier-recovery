@@ -1,0 +1,13 @@
+{
+  "status": "locally_reproduced_and_rescored",
+  "archive_path": "/opt/codex/downloads/45f0019a-92e9-4e32-906f-e4904635613f/b15d0e1f-aebb-4657-9634-658f236aaf8d",
+  "archive_sha256": "346dde1f2c50430cedf75f3d10c40466ffde021aa5d8002deb5c341f5606b393",
+  "archive_bytes": 234806036,
+  "archive_crc_members": 94,
+  "all_seven_tables_and_analysis_receipt_byte_identical": true,
+  "independent_audit_byte_identical": true,
+  "scoring_disagreements": 0,
+  "evaluation_records": 147456,
+  "training_records": 23040,
+  "original_run_unchanged": true
+}
