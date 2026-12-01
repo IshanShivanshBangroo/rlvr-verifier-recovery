@@ -1,0 +1,46 @@
+{
+  "additional_rounds_per_branch": 30,
+  "branches": [
+    "clean",
+    "never_fixed",
+    "continue",
+    "rollback"
+  ],
+  "code_files": {
+    "analyze_late_repair.py": "2e83c8a1364cd26f200c6bec2dbe044e0169713c6ca179af56d03f3f91b34de6",
+    "audit_late_repair.py": "6197fbc6c0799047ad0eeb9bb437d7b9ac7d2186396946adab35f4b3352fa6e3",
+    "build_prior_pair_inventory.py": "111c18b4980013602c653014e84d043dd099d164f0a2b4fe6c17d562202ede35",
+    "independent_scoring.py": "c96281702332681d35f9c5d65a8a061d97eb9aba178083b1e1434628ef8f2163",
+    "prepare_followup.py": "60addcdb75e7ca599a3e24f0847e0c354aaf4b2545a69975948a3a6cde3696ec",
+    "prior_operand_pairs.json": "97aa3cc2ad6d83013f2f16b60fc909b331b78e5d76d6cd72fa519b1cfbdb14e7",
+    "protocol.md": "586bfb1a090dbbf13462cebea55af68f37521af0c90b99f21d669763c9adc3b8",
+    "run_late_repair.py": "712574b44ee171eee6e33c9e331bceadd3f8ae496269a87d874803ce34cf05e6",
+    "test_analysis.py": "11a640a32e551766caad7defbfafcfbf925045f92add0f78e9b32fa8ab4cdb72",
+    "test_audit.py": "fd563df418a44c5df6b3ff536fa9200b2e9ad3fd994dcf3b066c8b60e55eff10",
+    "test_runner.py": "bb9383001d67d69a83616a27f989eb5cfc808e32d197f1cd57049bd44cc3f86f"
+  },
+  "evaluation_batch": 64,
+  "evidence_basis": "Preparation output observed in Colab UI; persistent archive saved and read-back hash verified there. The archive is retained in the existing private Drive folder.",
+  "excluded_operand_pairs": 6703,
+  "excluded_pairs_sha256": "06a8bb6441bdc8ce122ca29ae36ec8eab1e46d1c9013ff7f79d0028628164be1",
+  "freeze_sha256": "a0eb806f8d3cc9dd4a098d8a7eeadea0b0f022f59d517cb7a08d94b63b3c0f79",
+  "heldout_addition": 2048,
+  "heldout_subtraction": 2048,
+  "holdout_sha256": "6315d8c8cf997a3086b39c2d8a8e34096766588a100b313250e06bba0fd7107a",
+  "new_holdout_calls_before_freeze": 0,
+  "new_training_seeds": false,
+  "observed_created_utc": "2026-12-01T15:17:36.106944+00:00",
+  "original_archive_sha256": "482959920b08fd17b947afdd0f047f620ff0f7706c43d2e0afd6478074582807",
+  "preflight_sha256": "51378cabd4af02f10d6e45000f5cb9ea0ef3701b0a91529559e0c646c4abff7d",
+  "prelaunch_archive_sha256": "1d52e3df19de82a53547d05745dfb188b11aa2612933d2660485d8297f3962f2",
+  "private_drive_folder": "RLVR_Verifier_Recovery/late_repair_20261201",
+  "private_prelaunch_archive": "late_repair_prelaunch_20261201.zip",
+  "seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "status": "frozen_before_new_holdout_responses",
+  "study_config_sha256": "29e1a081d0fa97ef1d2753084edff74282cf03e68659f242c59b8e676376404b",
+  "uploaded_code_archive_sha256": "32b9f2dbce8488c8bc8ccf757120803e2b4252d6eacb4b392b4d6ceabba70a4a"
+}
