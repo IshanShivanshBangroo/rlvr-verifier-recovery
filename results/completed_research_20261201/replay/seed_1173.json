@@ -1,0 +1,173 @@
+{
+  "audit_script_sha256": "016a84bae3c7c5126dbbab56cffcd554149b2b4ede8126d8b008f035603f1f6e",
+  "audit_type": "exact_saved_training_state_replay",
+  "audit_version": 1,
+  "checkpoint_index_sha256_at_audit": "c7934106051c31ef8c0298763185d36e0f57152d97125c366fa4f791fb08f776",
+  "checkpoints": {
+    "clean": {
+      "external_metadata": {
+        "branch": "clean",
+        "external_step": 35,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "phase": "fault_window",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "seed": 1173
+      },
+      "model_format": "compact_lora",
+      "path": "seed_1173/checkpoints/clean/round_000035.pt",
+      "sha256": "a28f79a609298362514d1cb6cdf5917e0358b0214f61309c80191e5e42d6a03f",
+      "sidecar_sha256": "d4ad2646783d34c8547c65c606647cec1a007aa89bd96cf4c7ceb1d34e9664d4",
+      "size_bytes": 6620153
+    },
+    "pre_fault": {
+      "external_metadata": {
+        "branch": "shared_clean",
+        "external_step": 5,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "phase": "pre_fault",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "seed": 1173
+      },
+      "model_format": "compact_lora",
+      "path": "seed_1173/checkpoints/pre_fault.pt",
+      "sha256": "e9422d6ee786394f87801d769e57bae7a777c3c539420d6d0ead250569505642",
+      "sidecar_sha256": "3d6a1e6d3d6f75638c15fbb8429dc5235b9d5c5fdebc6208a6e8ec22480499d9",
+      "size_bytes": 6620217
+    },
+    "rollback": {
+      "external_metadata": {
+        "branch": "rollback",
+        "external_step": 65,
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "phase": "final",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "seed": 1173
+      },
+      "model_format": "compact_lora",
+      "path": "seed_1173/checkpoints/rollback/final.pt",
+      "sha256": "803a783766e8433e45f6c0a0898aead1a147d358182ee953c20d4fe3a1213b24",
+      "sidecar_sha256": "b4007c6d36010a71c3e9acf23546ba8e2847dbe215188457543b71a1caa07d34",
+      "size_bytes": 6620153
+    }
+  },
+  "clean_external_step": 35,
+  "comparison_environment": {
+    "array_comparison": "numpy.array_equal with dtype/shape checks",
+    "numpy": "2.4.6",
+    "tensor_comparison": "torch.equal with dtype/shape/layout checks",
+    "torch": "2.14.1+cu130"
+  },
+  "components": {
+    "checkpoint_version": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "data_cursor": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "model": {
+      "compared": {
+        "scalar_leaves": 5,
+        "tensor_elements": 540704,
+        "tensor_leaves": 97
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "model_format": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "optimizer": {
+      "compared": {
+        "scalar_leaves": 109,
+        "tensor_elements": 1081440,
+        "tensor_leaves": 288
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "optimizer_step": {
+      "compared": {
+        "scalar_leaves": 1
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "rng": {
+      "compared": {
+        "array_leaves": 1,
+        "scalar_leaves": 631,
+        "tensor_elements": 5072,
+        "tensor_leaves": 2
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    },
+    "scheduler": {
+      "compared": {
+        "scalar_leaves": 7
+      },
+      "difference_count": 0,
+      "equal": true,
+      "first_differences": []
+    }
+  },
+  "core_state_equal": true,
+  "created_utc": "2026-12-01T08:34:06.659240+00:00",
+  "data_cursor": 280,
+  "excluded_top_level_fields": [
+    "extra"
+  ],
+  "external_clock_difference": 30,
+  "input_hashes": {
+    "config.json": "5fa35e2c8c95049bf9240d727728135c491f1f617ff26deb99c4d3f0963b5638",
+    "manifest.json": "c05b89ae61a08c62cc3e40faf14980b9a225c0c42ebee42db64f26517e4a55b1"
+  },
+  "limitations": [
+    "This checks saved core-state equality at one matched replay length, not every intermediate transition.",
+    "This is evidence about replay implementation, not capability recovery or equal total compute.",
+    "External branch/phase/budget metadata is intentionally excluded from state equality and reported separately.",
+    "Frozen base weights are not loaded here: their recorded identity and SHA-256 must match exactly; all saved adapter tensors and buffers are compared."
+  ],
+  "lineages": {
+    "clean": {
+      "path": "seed_1173/clean_lineage.json",
+      "sha256": "62f90d56e5dfe02e11bd9d894ba870f18d16df7c84c7a500fb3395d4d7fa53e8",
+      "source_checkpoint_sha256": "e9422d6ee786394f87801d769e57bae7a777c3c539420d6d0ead250569505642"
+    },
+    "rollback": {
+      "path": "seed_1173/rollback_lineage.json",
+      "sha256": "b350974843f2b41a7c0d9a2dbfeee73519d97971db1dc39fd9178bb2a8610557",
+      "source_checkpoint_sha256": "e9422d6ee786394f87801d769e57bae7a777c3c539420d6d0ead250569505642"
+    }
+  },
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "nonempty_optimizer_state": true,
+  "optimizer_step": 29,
+  "optimizer_updates_after_prefix": 24,
+  "replayed_rounds_after_prefix": 30,
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "rollback_external_step": 65,
+  "run_id": "20261130T053915Z-research-4cdace5f",
+  "run_stage": "research",
+  "seed": 1173,
+  "status": "pass"
+}

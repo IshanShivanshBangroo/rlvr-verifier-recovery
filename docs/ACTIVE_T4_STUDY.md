@@ -21,3 +21,7 @@ The [30 November active record](history/ACTIVE_T4_STUDY_20261130.md) preserves t
 The completion review around 05:00 Eastern found no active Colab sessions; reconnect was allocating. No GPU was allocated or model generation requested for final manuscript integration. No further purchase, sharing change or new experiment was made.
 
 The separate sixteen-implementation inference study has 1,280 main responses and 160 diagnostic responses. It is not sixteen trained recovery models and retains its resource amendment, provider-setting limitations and original results.
+
+## Expanded final reporting package
+
+The [current final-results record](FINAL_RESULTS_20261201.md) and [expanded paper delivery](FINAL_DELIVERY_20261201.md) add the complete analysis package and separately labeled fifteen-rule saved-output sensitivity. The earlier independent raw-evidence audit and completed presentation remain preserved. No new training or model generation is needed for this reporting update.

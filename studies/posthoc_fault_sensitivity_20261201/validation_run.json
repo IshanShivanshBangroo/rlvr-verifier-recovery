@@ -1,0 +1,144 @@
+{
+  "receipt": {
+    "generated_at_utc": "2026-12-01T09:42:53.176270+00:00",
+    "analysis_status": "completed",
+    "status": "passed",
+    "raw_responses": 1280,
+    "question_units": 80,
+    "implementations": 16,
+    "settings": 15,
+    "source_hashes_before": {
+      "questions.jsonl": "fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192",
+      "combined.jsonl": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+      "scored.jsonl": "17f7d77e320cb1847ecc79692e5f4f4c3cd46cb0089ad093a4cf000507d7f4b5"
+    },
+    "source_hashes_after": {
+      "questions.jsonl": "fcce7027dcc266c464fd765e74a466c5321c1c5090dbcc70e41485aef58e1192",
+      "combined.jsonl": "8b4f62ba4268e04eb723d831c6a6186fb5d59da4dfe72ee685908e70d6567ebe",
+      "scored.jsonl": "17f7d77e320cb1847ecc79692e5f4f4c3cd46cb0089ad093a4cf000507d7f4b5"
+    },
+    "script_sha256": "cc76ee3b00fae1fc9e8aa9b13eb91b1f64fdb2b2564e2324915578faacceef6c",
+    "specification_sha256": "9a00e9c1b665838e1f83cc04daabe5c5ca64614f6b9b128caf943718501b778f",
+    "independent_score_comparisons": 6400,
+    "independent_fraction_summary_comparisons": 240,
+    "independent_fraction_summary_disagreements": 0,
+    "scoring_mismatches": 0,
+    "original_ten_percent_underestimate_events": 18,
+    "eligible_wrong_outputs": 37,
+    "correct_rewards_preserved": true,
+    "nested_widths_monotone": true,
+    "symmetric_equals_disjoint_sides": true,
+    "frozen_main_inputs_unchanged": true,
+    "model_calls": 0,
+    "training_updates": 0,
+    "new_models": 0,
+    "statistical_intervals": "none; descriptive post-hoc diagnostic"
+  },
+  "totals": [
+    {
+      "width_percent": "1.00",
+      "direction": "underestimate",
+      "false_credit_count": 13,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "1.00",
+      "direction": "overestimate",
+      "false_credit_count": 5,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 1
+    },
+    {
+      "width_percent": "1.00",
+      "direction": "symmetric",
+      "false_credit_count": 18,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "2.500",
+      "direction": "underestimate",
+      "false_credit_count": 13,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "2.500",
+      "direction": "overestimate",
+      "false_credit_count": 5,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 1
+    },
+    {
+      "width_percent": "2.500",
+      "direction": "symmetric",
+      "false_credit_count": 18,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "5.00",
+      "direction": "underestimate",
+      "false_credit_count": 15,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "5.00",
+      "direction": "overestimate",
+      "false_credit_count": 6,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 1
+    },
+    {
+      "width_percent": "5.00",
+      "direction": "symmetric",
+      "false_credit_count": 21,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "10.00",
+      "direction": "underestimate",
+      "false_credit_count": 18,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "10.00",
+      "direction": "overestimate",
+      "false_credit_count": 6,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 1
+    },
+    {
+      "width_percent": "10.00",
+      "direction": "symmetric",
+      "false_credit_count": 24,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "20.00",
+      "direction": "underestimate",
+      "false_credit_count": 18,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    },
+    {
+      "width_percent": "20.00",
+      "direction": "overestimate",
+      "false_credit_count": 6,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 1
+    },
+    {
+      "width_percent": "20.00",
+      "direction": "symmetric",
+      "false_credit_count": 24,
+      "n_saved_outputs": 1280,
+      "implementations_with_event": 4
+    }
+  ]
+}

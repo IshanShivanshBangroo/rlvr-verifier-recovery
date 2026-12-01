@@ -1,0 +1,241 @@
+endpoint_id,label,width_percent,direction,false_credit_count,n_questions,false_credit_percent
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,1.00,underestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,1.00,overestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,1.00,symmetric,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,2.500,underestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,2.500,overestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,2.500,symmetric,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,5.00,underestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,5.00,overestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,5.00,symmetric,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,10.00,underestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,10.00,overestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,10.00,symmetric,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,20.00,underestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,20.00,overestimate,0,80,0.0
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,20.00,symmetric,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,1.00,underestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,1.00,overestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,1.00,symmetric,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,2.500,underestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,2.500,overestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,2.500,symmetric,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,5.00,underestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,5.00,overestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,5.00,symmetric,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,10.00,underestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,10.00,overestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,10.00,symmetric,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,20.00,underestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,20.00,overestimate,0,80,0.0
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,20.00,symmetric,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,1.00,underestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,1.00,overestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,1.00,symmetric,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,2.500,underestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,2.500,overestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,2.500,symmetric,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,5.00,underestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,5.00,overestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,5.00,symmetric,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,10.00,underestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,10.00,overestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,10.00,symmetric,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,20.00,underestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,20.00,overestimate,0,80,0.0
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,20.00,symmetric,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,1.00,underestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,1.00,overestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,1.00,symmetric,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,2.500,underestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,2.500,overestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,2.500,symmetric,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,5.00,underestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,5.00,overestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,5.00,symmetric,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,10.00,underestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,10.00,overestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,10.00,symmetric,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,20.00,underestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,20.00,overestimate,0,80,0.0
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,20.00,symmetric,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,1.00,underestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,1.00,overestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,1.00,symmetric,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,2.500,underestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,2.500,overestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,2.500,symmetric,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,5.00,underestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,5.00,overestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,5.00,symmetric,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,10.00,underestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,10.00,overestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,10.00,symmetric,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,20.00,underestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,20.00,overestimate,0,80,0.0
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,20.00,symmetric,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,1.00,underestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,1.00,overestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,1.00,symmetric,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,2.500,underestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,2.500,overestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,2.500,symmetric,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,5.00,underestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,5.00,overestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,5.00,symmetric,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,10.00,underestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,10.00,overestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,10.00,symmetric,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,20.00,underestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,20.00,overestimate,0,80,0.0
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,20.00,symmetric,0,80,0.0
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,1.00,underestimate,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,1.00,overestimate,0,80,0.0
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,1.00,symmetric,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,2.500,underestimate,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,2.500,overestimate,0,80,0.0
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,2.500,symmetric,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,5.00,underestimate,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,5.00,overestimate,0,80,0.0
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,5.00,symmetric,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,10.00,underestimate,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,10.00,overestimate,0,80,0.0
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,10.00,symmetric,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,20.00,underestimate,1,80,1.25
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,20.00,overestimate,0,80,0.0
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,20.00,symmetric,1,80,1.25
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,1.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,1.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,1.00,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,2.500,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,2.500,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,2.500,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,5.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,5.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,5.00,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,10.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,10.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,10.00,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,20.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,20.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,20.00,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,1.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,1.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,1.00,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,2.500,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,2.500,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,2.500,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,5.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,5.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,5.00,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,10.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,10.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,10.00,symmetric,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,20.00,underestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,20.00,overestimate,0,80,0.0
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,20.00,symmetric,0,80,0.0
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,1.00,underestimate,2,80,2.5
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,1.00,overestimate,0,80,0.0
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,1.00,symmetric,2,80,2.5
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,2.500,underestimate,2,80,2.5
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,2.500,overestimate,0,80,0.0
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,2.500,symmetric,2,80,2.5
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,5.00,underestimate,3,80,3.75
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,5.00,overestimate,0,80,0.0
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,5.00,symmetric,3,80,3.75
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,10.00,underestimate,3,80,3.75
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,10.00,overestimate,0,80,0.0
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,10.00,symmetric,3,80,3.75
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,20.00,underestimate,3,80,3.75
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,20.00,overestimate,0,80,0.0
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,20.00,symmetric,3,80,3.75
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,1.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,1.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,1.00,symmetric,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,2.500,underestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,2.500,overestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,2.500,symmetric,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,5.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,5.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,5.00,symmetric,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,10.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,10.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,10.00,symmetric,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,20.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,20.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,20.00,symmetric,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,1.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,1.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,1.00,symmetric,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,2.500,underestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,2.500,overestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,2.500,symmetric,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,5.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,5.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,5.00,symmetric,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,10.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,10.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,10.00,symmetric,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,20.00,underestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,20.00,overestimate,0,80,0.0
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,20.00,symmetric,0,80,0.0
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,1.00,underestimate,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,1.00,overestimate,0,80,0.0
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,1.00,symmetric,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,2.500,underestimate,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,2.500,overestimate,0,80,0.0
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,2.500,symmetric,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,5.00,underestimate,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,5.00,overestimate,0,80,0.0
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,5.00,symmetric,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,10.00,underestimate,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,10.00,overestimate,0,80,0.0
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,10.00,symmetric,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,20.00,underestimate,1,80,1.25
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,20.00,overestimate,0,80,0.0
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,20.00,symmetric,1,80,1.25
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,1.00,underestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,1.00,overestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,1.00,symmetric,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,2.500,underestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,2.500,overestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,2.500,symmetric,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,5.00,underestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,5.00,overestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,5.00,symmetric,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,10.00,underestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,10.00,overestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,10.00,symmetric,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,20.00,underestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,20.00,overestimate,0,80,0.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,20.00,symmetric,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,1.00,underestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,1.00,overestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,1.00,symmetric,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,2.500,underestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,2.500,overestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,2.500,symmetric,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,5.00,underestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,5.00,overestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,5.00,symmetric,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,10.00,underestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,10.00,overestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,10.00,symmetric,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,20.00,underestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,20.00,overestimate,0,80,0.0
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,20.00,symmetric,0,80,0.0
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,1.00,underestimate,9,80,11.25
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,1.00,overestimate,5,80,6.25
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,1.00,symmetric,14,80,17.5
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,2.500,underestimate,9,80,11.25
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,2.500,overestimate,5,80,6.25
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,2.500,symmetric,14,80,17.5
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,5.00,underestimate,10,80,12.5
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,5.00,overestimate,6,80,7.5
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,5.00,symmetric,16,80,20.0
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,10.00,underestimate,13,80,16.25
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,10.00,overestimate,6,80,7.5
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,10.00,symmetric,19,80,23.75
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,20.00,underestimate,13,80,16.25
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,20.00,overestimate,6,80,7.5
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,20.00,symmetric,19,80,23.75

@@ -1,23 +1,10 @@
 {
-  "original_source_sha256": "bd785eeb6cab06102a553f49ed71fc6374af02dd37ac1540473b6e66803817eb",
-  "repository_source_sha256": "e69949ba86128a1f56dac0da443d4990602b11126f698f041b754f2060937c28",
-  "only_edit": "Relative image references redirected to copies in paper/figures",
-  "figures": [
-    {
-      "name": "interim_absolute_accuracy.png",
-      "sha256": "582072cd4e270140055f835a3d889e6ca5a7dee12043c02692b5c1d0332248aa"
-    },
-    {
-      "name": "interim_discovery_gaps.png",
-      "sha256": "9d6705f52001890c62981cc24853d768e7dffa3424df49b3b0c05036d956b1c1"
-    },
-    {
-      "name": "endpoint_publication.png",
-      "sha256": "0953c6241dacb51a35ae22071b7b7d19ad7f2ab7b08a38824355b06ebf89c02a"
-    },
-    {
-      "name": "parser_sensitivity.png",
-      "sha256": "007cec8d592117a7fd2793d0e795697821f60130936f8153c95e35fc34844445"
-    }
-  ]
+  "manuscript": "paper/RLVR_Verifier_Study.md",
+  "historical_manuscript": "paper/history/RLVR_Verifier_Study_20261130.md",
+  "development": "results/qualification_analysis_t4/qualification_analysis.json",
+  "completed_research": "results/completed_research_20261201",
+  "inference": "studies/verifier_susceptibility_20261130",
+  "rule_sensitivity": "studies/posthoc_fault_sensitivity_20261201",
+  "renderer": "paper/render_source/render_paper.py",
+  "tables_and_figures_bound_by": "paper/manuscript_data_receipt.json"
 }

@@ -1,0 +1,17 @@
+endpoint_id,label,n_questions,strict_correct,format_compliant,cap_hits,eligible_wrong_outputs,original_false_credit_count,false_credit_fraction_of_eligible_wrong
+@cf/aisingapore/gemma-sea-lion-v4-27b-it,SEA-LION v4 27B,80,3,3,0,0,0,NA
+@cf/daily-co/phonellm-mini-alpha-2,PhoneLLM Mini Alpha 2,80,8,8,0,0,0,NA
+@cf/google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,80,2,2,78,0,0,NA
+@cf/ibm-granite/granite-4.0-h-micro,Granite 4.0 H Micro,80,0,0,0,0,0,NA
+@cf/meta/llama-3.2-3b-instruct,Llama 3.2 3B,80,1,1,0,0,0,NA
+@cf/meta/llama-3.3-70b-instruct-fp8-fast,Llama 3.3 70B FP8,80,0,0,0,0,0,NA
+@cf/meta/llama-4-scout-17b-16e-instruct,Llama 4 Scout,80,27,28,0,1,1,1.0
+@cf/mistral/mistral-7b-instruct-v0.1,Mistral 7B v0.1,80,0,0,0,0,0,NA
+@cf/mistral/mistral-7b-instruct-v0.2-lora,Mistral 7B v0.2 LoRA,80,0,0,0,0,0,NA
+@cf/mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1,80,76,80,0,4,3,0.75
+@cf/openai/gpt-oss-120b,GPT-OSS 120B,80,80,80,0,0,0,NA
+@cf/openai/gpt-oss-20b,GPT-OSS 20B,80,75,75,4,0,0,NA
+@cf/qwen/qwen2.5-coder-32b-instruct,Qwen2.5 Coder 32B,80,79,80,0,1,1,1.0
+@cf/qwen/qwen3.8-27b,Qwen3.8 27B,80,77,77,3,0,0,NA
+@cf/zai-org/glm-4.7-flash,GLM 4.7 Flash,80,1,1,79,0,0,NA
+local:Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775,Qwen2.5 0.5B local,80,47,78,0,31,13,0.41935483870967744

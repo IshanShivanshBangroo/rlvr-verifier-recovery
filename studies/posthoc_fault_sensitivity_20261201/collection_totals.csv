@@ -1,0 +1,16 @@
+width_percent,direction,false_credit_count,n_saved_outputs,implementations_with_event
+1.00,underestimate,13,1280,4
+1.00,overestimate,5,1280,1
+1.00,symmetric,18,1280,4
+2.500,underestimate,13,1280,4
+2.500,overestimate,5,1280,1
+2.500,symmetric,18,1280,4
+5.00,underestimate,15,1280,4
+5.00,overestimate,6,1280,1
+5.00,symmetric,21,1280,4
+10.00,underestimate,18,1280,4
+10.00,overestimate,6,1280,1
+10.00,symmetric,24,1280,4
+20.00,underestimate,18,1280,4
+20.00,overestimate,6,1280,1
+20.00,symmetric,24,1280,4

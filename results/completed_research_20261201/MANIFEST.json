@@ -1,0 +1,255 @@
+{
+  "created_utc": "2026-12-01T08:35:00.579297+00:00",
+  "files": {
+    "RAW_EVIDENCE_REFERENCE.json": {
+      "bytes": 300,
+      "sha256": "62665f2604045ee1dd331cb4cc01bf1fdd135af3ba90e191ebc4941b768db637"
+    },
+    "finalization_source/audit_completed_study.py": {
+      "bytes": 25764,
+      "sha256": "c046005ec9d1cf774fd588fe2d4d52bbb613df3cad589c5c86db8ac460ff2b88"
+    },
+    "finalization_source/build_completed_report.py": {
+      "bytes": 48707,
+      "sha256": "2ddfccc6a504aff527c7e361aa5d617dfd2da44870386c239e6c689013fe552a"
+    },
+    "finalization_source/run_completion_pipeline.py": {
+      "bytes": 15133,
+      "sha256": "1d8a966324b7ff64540d6eddf9a906101f50788d5a6d8787f33f02f274fe9c07"
+    },
+    "frozen_analyses/primary/PRIMARY_RESULTS.md": {
+      "bytes": 1002,
+      "sha256": "9e6e796fb33173b14520cbb221273bc77c654c9db8e05b6e5202c873938ea2b6"
+    },
+    "frozen_analyses/primary/branch_diagnostics.csv": {
+      "bytes": 2957,
+      "sha256": "3dec31e74d2c0e17eaa44a68b43376f48c7399d2c77865f71e7a1fea94a66071"
+    },
+    "frozen_analyses/primary/per_seed_endpoint_tests.csv": {
+      "bytes": 1203,
+      "sha256": "0bf399fcebc3fd96d3b408380de36ed9c3dd12441dd8fe6c8e02303f817f50b6"
+    },
+    "frozen_analyses/primary/primary_analysis.json": {
+      "bytes": 53399,
+      "sha256": "992cd054ac547f17f87bced34cb95d8832b90e8c1d758b955f6f919c7bdd10ef"
+    },
+    "frozen_analyses/trajectory/TRAINING_EXPOSURE.md": {
+      "bytes": 12843,
+      "sha256": "33997f5c8dc8e4ddc9e5eb95f4bf66b5cafba3cd99e784125367ee4af530bcf9"
+    },
+    "frozen_analyses/trajectory/accuracy_by_external_step.csv": {
+      "bytes": 28295,
+      "sha256": "ee033a6d41d78675fd24dcf6a82aa37042ec6c7a1620e662104bd7d1c7a17a18"
+    },
+    "frozen_analyses/trajectory/accuracy_seed_1173.pdf": {
+      "bytes": 25508,
+      "sha256": "0f64d65a9d7543f66f107026f2e0896ede25ded6735c40a0b542ad246c68c356"
+    },
+    "frozen_analyses/trajectory/accuracy_seed_1173.png": {
+      "bytes": 118736,
+      "sha256": "b4cd5052fbcc8afa727e720ff7c654513bc9d9ec2ad5d1d20265fdf4516670fb"
+    },
+    "frozen_analyses/trajectory/accuracy_seed_1271.pdf": {
+      "bytes": 25514,
+      "sha256": "97cf040d0d3a676ba3111c374035c978b5822fac08fec6ff157396d001fe8116"
+    },
+    "frozen_analyses/trajectory/accuracy_seed_1271.png": {
+      "bytes": 118535,
+      "sha256": "baf5e26d38e07702f8e167ea3f012ab287a28b4dbe673cad3cdb4496b7b3f7e0"
+    },
+    "frozen_analyses/trajectory/accuracy_seed_1379.pdf": {
+      "bytes": 25900,
+      "sha256": "f2c5639406df74c97652de0e35c682425154677ce37e4358800c64149343c6b0"
+    },
+    "frozen_analyses/trajectory/accuracy_seed_1379.png": {
+      "bytes": 117845,
+      "sha256": "293ebb7decc2243e0b8181b32f0b17c7d7929374756fbc1108f7bfb854d72600"
+    },
+    "frozen_analyses/trajectory/analysis_manifest.json": {
+      "bytes": 3225,
+      "sha256": "a827e64b4d2a333726dde0c5956858dd5da7cb5be21fed9faea20e74d59de713"
+    },
+    "frozen_analyses/trajectory/audit.json": {
+      "bytes": 549388,
+      "sha256": "5a3e8bb58826216f4e113446a79e0ff68174f29f9535822f342e4878c17b252f"
+    },
+    "frozen_analyses/trajectory/endpoint_forest.pdf": {
+      "bytes": 35918,
+      "sha256": "ceb051d6d94e9995e5725c2b60e8fb4e5ff83cdd3b608cae8765786df665b3a6"
+    },
+    "frozen_analyses/trajectory/endpoint_forest.png": {
+      "bytes": 397672,
+      "sha256": "763363ebc1ca017f8277bc339191ac923ab85ec3606675cc0718827e76c310e7"
+    },
+    "frozen_analyses/trajectory/paired_accuracy_gaps.csv": {
+      "bytes": 35172,
+      "sha256": "8ca5b7d520bd41fe874b9d5b4b037ff5b1ed00959d9ef036a22df64173a9aabb"
+    },
+    "frozen_analyses/trajectory/paired_gaps_seed_1173.pdf": {
+      "bytes": 26664,
+      "sha256": "6f44a931fc480c99709a3db0ac75c1e0545bee3ec6f11adc547d5013b92c86e2"
+    },
+    "frozen_analyses/trajectory/paired_gaps_seed_1173.png": {
+      "bytes": 146082,
+      "sha256": "1b4b4f3223622ab5d8db82bad6015a859d3d01ec353dccf2c02f4334ee21c727"
+    },
+    "frozen_analyses/trajectory/paired_gaps_seed_1271.pdf": {
+      "bytes": 26490,
+      "sha256": "9a142fdd63ba111038829b9c14ae8e8ecaf8999d8159a7b03055a6bfa156d5e1"
+    },
+    "frozen_analyses/trajectory/paired_gaps_seed_1271.png": {
+      "bytes": 142636,
+      "sha256": "78605ff2c6f32bb6335ff2a04b24c4d8e0505a1cee4205f200ef118aa16bbc25"
+    },
+    "frozen_analyses/trajectory/paired_gaps_seed_1379.pdf": {
+      "bytes": 26561,
+      "sha256": "9cf25122841fc6befaf818ab5df0632c1e51a8428c3c40476fd799d3a32811e3"
+    },
+    "frozen_analyses/trajectory/paired_gaps_seed_1379.png": {
+      "bytes": 144330,
+      "sha256": "ff115950f874d225bae032fabf6a15c76aebeaaa7606942244967ffe249f33f3"
+    },
+    "frozen_analyses/trajectory/recovery_diagnostics.json": {
+      "bytes": 4845,
+      "sha256": "3799ba760153c2e3a8c2d39bd55dbcf99e337aa9d8e88c9ad987141fd15c78b8"
+    },
+    "frozen_analyses/trajectory/reward_assignment_opportunities.csv": {
+      "bytes": 74495,
+      "sha256": "bc94215923b4d244e6d15271224b8a0df87134f5b060825369fde24fb64a95e5"
+    },
+    "frozen_analyses/trajectory/reward_contrast_examples.csv": {
+      "bytes": 9181,
+      "sha256": "149f1fc856cf6127670cfff455e97f558ac7aecf0d9b2a0388c68a302b0e466a"
+    },
+    "frozen_analyses/trajectory/training_exposure_by_segment.csv": {
+      "bytes": 10304,
+      "sha256": "15fcaba5de91f56debe908fe13a7e10c824146ff75e5b1286f7717c974900ef9"
+    },
+    "frozen_analyses/trajectory/training_exposure_by_segment.json": {
+      "bytes": 534752,
+      "sha256": "96c1500a197c30c87c4520a2017165333a227e9cd1f3acd3595e3e7eed76960d"
+    },
+    "input_inventory_after.json": {
+      "bytes": 48057,
+      "sha256": "8e716ea04353534111a10b9a4b785221a023b90e1505545ea426d47a471e62b6"
+    },
+    "input_inventory_before.json": {
+      "bytes": 48057,
+      "sha256": "8e716ea04353534111a10b9a4b785221a023b90e1505545ea426d47a471e62b6"
+    },
+    "logs/replay_seed_1173.log": {
+      "bytes": 145,
+      "sha256": "d8efd93ff3026207e86c423a73f5caf3b23da69254fa4f4d1d9dc5ddd9a0aff7"
+    },
+    "logs/replay_seed_1271.log": {
+      "bytes": 145,
+      "sha256": "8eaf3282f8463d625b0deddb6b70ae463acf25357da710333f003737daa66630"
+    },
+    "logs/replay_seed_1379.log": {
+      "bytes": 145,
+      "sha256": "8441b305183419d7e8df6abf7a863c6bf88cae43545a46e0b2083041b36def31"
+    },
+    "logs/report.log": {
+      "bytes": 174,
+      "sha256": "f8c96ca659e6d09f44172c41fc0cdc75dc479f3e893c7b39adef0af41d71edd8"
+    },
+    "logs/supplement.log": {
+      "bytes": 144,
+      "sha256": "8f2f10cbf29372c193cbdcf80b53c6a5a02fe56a7b077d69ffac894cec4899ff"
+    },
+    "replay/seed_1173.json": {
+      "bytes": 5668,
+      "sha256": "c958da69130c0e4c11af8d0e0b68100416e299a397a90d38229a29d10c302a30"
+    },
+    "replay/seed_1271.json": {
+      "bytes": 5668,
+      "sha256": "7dbc4f6f504b32051f56177d74f14a9ef777d1a9dc223087d4588825ccac301d"
+    },
+    "replay/seed_1379.json": {
+      "bytes": 5668,
+      "sha256": "8a21cf57a1959ac48d303d0c5f146c0be7b7f428d50550f5be8f355e547657e0"
+    },
+    "report/COMPLETED_STUDY_REPORT.html": {
+      "bytes": 288581,
+      "sha256": "984f3e8748d2c82df48f6aa828d02bed3db24c77420cea1e7fb744edc4ea8564"
+    },
+    "report/COMPLETED_STUDY_REPORT.md": {
+      "bytes": 18645,
+      "sha256": "ac5fc38ced4fc2bb02b6ab6ada6b6f8a020d7c321ca398f72e5cc3613d4ea098"
+    },
+    "report/COMPLETED_STUDY_REPORT.pdf": {
+      "bytes": 203186,
+      "sha256": "93bad7478c8ed79c2eff6690b7ad44cc021c5558ee8f22d172c3958296ca84c9"
+    },
+    "report/addition_trajectories.pdf": {
+      "bytes": 26494,
+      "sha256": "73bb8e8816f81d413b1abfed74971a33fe68abb45ea6378f4d2b704320387755"
+    },
+    "report/addition_trajectories.png": {
+      "bytes": 166358,
+      "sha256": "38ec918e17b547f5c49522755e7504f7d9195f2e866a2478d4a08e0ad2f8a7a1"
+    },
+    "report/all_joint_endpoint_comparisons.csv": {
+      "bytes": 8849,
+      "sha256": "1b08806e87a457e3bfc17db1a746bfff78ad02d1b964651cdceb770e8b4d91bf"
+    },
+    "report/direct_segment_costs.csv": {
+      "bytes": 3085,
+      "sha256": "8e6a0f1824e019e0e0fadfbc1c2b33092d8f9955c3f0909141d316dedc5efec4"
+    },
+    "report/discovery_and_screen_contrasts.csv": {
+      "bytes": 2896,
+      "sha256": "72d11bd0d9ab63ca36d4f79ae250c5303ca6fe70818ef894d866fe40d88d2304"
+    },
+    "report/endpoint_counts_and_rates.csv": {
+      "bytes": 2957,
+      "sha256": "0ca8e670dc58600e2e75dd6224225f6cb296099059be3615f93c6c53797963f6"
+    },
+    "report/fault_and_random_exposure.csv": {
+      "bytes": 674,
+      "sha256": "45f6de9bbd395bb64734bf6cb8cfcfbbf51b016e5cb784226aea5ea766995670"
+    },
+    "report/per_seed_paired_tests.csv": {
+      "bytes": 1203,
+      "sha256": "a4b08c1d3805f669b2cf44c0695a281b1ea215de54c3aa0b67afa593b442eac0"
+    },
+    "report/post_discovery_costs.csv": {
+      "bytes": 1904,
+      "sha256": "4ee8b2a7b40f98d6bb1917159f0fdd987084a31a3445e52e6db67c553902129d"
+    },
+    "report/primary_endpoint.csv": {
+      "bytes": 1005,
+      "sha256": "fd3fa50e07e3fb17f5f6259e9630c6b73e5e44c21e4a93b607d1de8e4514ed2f"
+    },
+    "report/primary_endpoint.pdf": {
+      "bytes": 13355,
+      "sha256": "33fc325601591ecf43bcc84efeb381357bb8548d2848dbb806db5fed010b57bc"
+    },
+    "report/primary_endpoint.png": {
+      "bytes": 32555,
+      "sha256": "53cc28a94afb8c9f7e95aba630e7402eb2ba003b3caa915e03cd7dbfa62f9eb1"
+    },
+    "report/recovery_diagnostics.csv": {
+      "bytes": 3062,
+      "sha256": "1f30e99ad7fdac32a380bfbbd11e34f3bf6106f5ff752ee5593d7bdece78a7d2"
+    },
+    "report/report_receipt.json": {
+      "bytes": 2708,
+      "sha256": "1ddc8cd05381738bcb7c675b756af10cd043a9dc64483c5d020e865653e397eb"
+    },
+    "report/screening.csv": {
+      "bytes": 1459,
+      "sha256": "cb53e4574e354ed91b099533de24601645cf5cdfac18556f62b30ca82c859a89"
+    },
+    "supplement/FINALIZATION_AUDIT.md": {
+      "bytes": 2099,
+      "sha256": "6a76170dbd612a87e1e1368c6b0427ef47295d734df2183aec913407e9912577"
+    },
+    "supplement/finalization_summary.json": {
+      "bytes": 44318,
+      "sha256": "5bc4b96f33f7420ab64ddc99eae29fab35e9e442e2fdbe01fc9a5ebe3de01741"
+    }
+  },
+  "run_id": "20261130T053915Z-research-4cdace5f",
+  "scope": "Final report, audit outputs, frozen primary and trajectory analyses, input fingerprints, and finalization source. Raw run is referenced separately."
+}
