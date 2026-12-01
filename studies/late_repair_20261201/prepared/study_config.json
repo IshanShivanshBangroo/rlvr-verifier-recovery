@@ -1,0 +1,159 @@
+{
+  "bootstrap_resamples": 19999,
+  "bootstrap_seed": 2026120101,
+  "branches": [
+    "clean",
+    "never_fixed",
+    "continue",
+    "rollback"
+  ],
+  "design_status": "prospectively_frozen_followup_after_observed_original_results",
+  "discovery_deficit_pp": 5.0,
+  "eval_generation_batch_size": 64,
+  "evaluation_rounds_addition": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "evaluation_rounds_subtraction": [
+    0,
+    30
+  ],
+  "heldout_per_task": 2048,
+  "holdout_seed": 951203,
+  "original_training_config": {
+    "branches": [
+      "clean",
+      "never_fixed",
+      "continue",
+      "rollback",
+      "random"
+    ],
+    "checkpoint_every": 10,
+    "clean_steps": 5,
+    "compact_checkpoints": true,
+    "data": {
+      "dev_n": 32,
+      "screen_n": 128,
+      "seed": 871032,
+      "test_n": 2048,
+      "train_n": 512
+    },
+    "development_gate_path": "/content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/gate.json",
+    "device": "cuda",
+    "eval_every": 10,
+    "eval_generation_batch_size": 16,
+    "eval_limit": null,
+    "eval_max_new_tokens": 32,
+    "fault_steps": 30,
+    "generation_batch_size": 4,
+    "group_size": 8,
+    "learning_rate": 0.0001,
+    "lora_rank": 8,
+    "max_new_tokens": 32,
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "prompt_style": "fewshot",
+    "prompts_per_step": 8,
+    "protocol_path": "/content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/protocol.md",
+    "protocol_sha256": "f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee",
+    "recovery_steps": 30,
+    "resume_every": 5,
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "screen_samples": 8,
+    "screen_threshold": 7,
+    "seeds": [
+      1173,
+      1271,
+      1379
+    ],
+    "stage": "research",
+    "update_microbatch_size": 1
+  },
+  "primary": "rollback_minus_continue_strict_addition_at_followup_round_30",
+  "rounds": 30,
+  "scope": "Conditional follow-up of the same three trained trajectories, not fresh training-seed replication",
+  "seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "source_archive_sha256": "482959920b08fd17b947afdd0f047f620ff0f7706c43d2e0afd6478074582807",
+  "source_lineage": {
+    "1173/clean": {
+      "original_external_round": 65,
+      "path": "seed_1173/checkpoints/clean/final.pt",
+      "reward_mode": "clean",
+      "sha256": "aa2580186a0d4763ad2afa96735cd7d92f2cd28bf3eff6a88c6af01c1cae9c77"
+    },
+    "1173/continue": {
+      "original_external_round": 65,
+      "path": "seed_1173/checkpoints/never_fixed/final.pt",
+      "reward_mode": "clean",
+      "sha256": "e02972547f5ce275a7f2610f2d5664c34fb5038f09c68968c1c482ba89d71a0d"
+    },
+    "1173/never_fixed": {
+      "original_external_round": 65,
+      "path": "seed_1173/checkpoints/never_fixed/final.pt",
+      "reward_mode": "systematic",
+      "sha256": "e02972547f5ce275a7f2610f2d5664c34fb5038f09c68968c1c482ba89d71a0d"
+    },
+    "1173/rollback": {
+      "original_external_round": 5,
+      "path": "seed_1173/checkpoints/pre_fault.pt",
+      "reward_mode": "clean",
+      "sha256": "e9422d6ee786394f87801d769e57bae7a777c3c539420d6d0ead250569505642"
+    },
+    "1271/clean": {
+      "original_external_round": 65,
+      "path": "seed_1271/checkpoints/clean/final.pt",
+      "reward_mode": "clean",
+      "sha256": "5c6b0004702bad2364a12025b62f221d3a4dd25d5761639290ab0b78b195ea87"
+    },
+    "1271/continue": {
+      "original_external_round": 65,
+      "path": "seed_1271/checkpoints/never_fixed/final.pt",
+      "reward_mode": "clean",
+      "sha256": "f37fe885f16859d85e280a5e47df9d6a6122a03d882fe011a4270a0e33695c35"
+    },
+    "1271/never_fixed": {
+      "original_external_round": 65,
+      "path": "seed_1271/checkpoints/never_fixed/final.pt",
+      "reward_mode": "systematic",
+      "sha256": "f37fe885f16859d85e280a5e47df9d6a6122a03d882fe011a4270a0e33695c35"
+    },
+    "1271/rollback": {
+      "original_external_round": 5,
+      "path": "seed_1271/checkpoints/pre_fault.pt",
+      "reward_mode": "clean",
+      "sha256": "f286e826a7824e2a1500daad0414ffef9c71e33704b2082b2c17b394100f6fdc"
+    },
+    "1379/clean": {
+      "original_external_round": 65,
+      "path": "seed_1379/checkpoints/clean/final.pt",
+      "reward_mode": "clean",
+      "sha256": "ffc9f587832dc16ec6fd7eae83ab6051cd6b7a34b746b08747b319cb026fcfe0"
+    },
+    "1379/continue": {
+      "original_external_round": 65,
+      "path": "seed_1379/checkpoints/never_fixed/final.pt",
+      "reward_mode": "clean",
+      "sha256": "f3407bc4b3342a50f00d880b600ae621fc4095c42cbd887247f6e83d17f72888"
+    },
+    "1379/never_fixed": {
+      "original_external_round": 65,
+      "path": "seed_1379/checkpoints/never_fixed/final.pt",
+      "reward_mode": "systematic",
+      "sha256": "f3407bc4b3342a50f00d880b600ae621fc4095c42cbd887247f6e83d17f72888"
+    },
+    "1379/rollback": {
+      "original_external_round": 5,
+      "path": "seed_1379/checkpoints/pre_fault.pt",
+      "reward_mode": "clean",
+      "sha256": "21fb01ba24f4f513985dbc3aafcee68ecbc6ba6b6631a47f3eb32487ed777070"
+    }
+  },
+  "source_run_id": "20261130T053915Z-research-4cdace5f",
+  "study": "late_repair_followup_20261201",
+  "subtraction_bootstrap_seed": 2026120102
+}

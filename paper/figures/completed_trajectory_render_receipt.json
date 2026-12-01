@@ -1,0 +1,40 @@
+{
+  "source_table_sha256": "ee033a6d41d78675fd24dcf6a82aa37042ec6c7a1620e662104bd7d1c7a17a18",
+  "source_validator_sha256": "2ddfccc6a504aff527c7e361aa5d617dfd2da44870386c239e6c689013fe552a",
+  "script_sha256": "228291861daa07e3342018baf67c05d9717962ab72ed2b1426d8289b8f1b92d8",
+  "point_counts": {
+    "1173": {
+      "clean": 7,
+      "never_fixed": 4,
+      "continue": 4,
+      "rollback": 4,
+      "random": 7,
+      "shared_clean": 2,
+      "shared_fault": 4,
+      "rollback_restore": 2
+    },
+    "1271": {
+      "clean": 7,
+      "never_fixed": 4,
+      "continue": 4,
+      "rollback": 4,
+      "random": 7,
+      "shared_clean": 2,
+      "shared_fault": 4,
+      "rollback_restore": 2
+    },
+    "1379": {
+      "clean": 7,
+      "never_fixed": 4,
+      "continue": 4,
+      "rollback": 4,
+      "random": 7,
+      "shared_clean": 2,
+      "shared_fault": 4,
+      "rollback_restore": 2
+    }
+  },
+  "scientific_data_modified": false,
+  "restored_and_faulty_states_share_external_round": 35,
+  "layout": "three vertical panels; common axes; all recorded branches retained"
+}

@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "selected_eval_batch_size": 64,
+  "questions": 64,
+  "question_source": "original dev32 plus first32 original screen questions; no new holdout",
+  "question_sha256": "4b2293494ee58089f1c30a8a0b0e839f8a3831bee38923d3e6ef69d97fc3f0a9",
+  "new_policy_updates": 0,
+  "checks": [
+    {
+      "seed": 1173,
+      "checkpoint": "pre_fault",
+      "same_outputs": true,
+      "timings": {
+        "16": 8.85488024099999,
+        "64": 1.9096737469999994
+      },
+      "checkpoint_sha256": "e9422d6ee786394f87801d769e57bae7a777c3c539420d6d0ead250569505642"
+    },
+    {
+      "seed": 1173,
+      "checkpoint": "never_fixed/final",
+      "same_outputs": true,
+      "timings": {
+        "16": 3.120134328000006,
+        "64": 1.9122381489999611
+      },
+      "checkpoint_sha256": "e02972547f5ce275a7f2610f2d5664c34fb5038f09c68968c1c482ba89d71a0d"
+    },
+    {
+      "seed": 1271,
+      "checkpoint": "pre_fault",
+      "same_outputs": true,
+      "timings": {
+        "16": 3.097792388000016,
+        "64": 1.903717768999968
+      },
+      "checkpoint_sha256": "f286e826a7824e2a1500daad0414ffef9c71e33704b2082b2c17b394100f6fdc"
+    },
+    {
+      "seed": 1271,
+      "checkpoint": "never_fixed/final",
+      "same_outputs": true,
+      "timings": {
+        "16": 3.1231419409999717,
+        "64": 1.9212404099999958
+      },
+      "checkpoint_sha256": "f37fe885f16859d85e280a5e47df9d6a6122a03d882fe011a4270a0e33695c35"
+    },
+    {
+      "seed": 1379,
+      "checkpoint": "pre_fault",
+      "same_outputs": true,
+      "timings": {
+        "16": 3.0921829799999614,
+        "64": 2.0753333540000085
+      },
+      "checkpoint_sha256": "21fb01ba24f4f513985dbc3aafcee68ecbc6ba6b6631a47f3eb32487ed777070"
+    },
+    {
+      "seed": 1379,
+      "checkpoint": "never_fixed/final",
+      "same_outputs": true,
+      "timings": {
+        "16": 3.08422330399992,
+        "64": 1.907071879
+      },
+      "checkpoint_sha256": "f3407bc4b3342a50f00d880b600ae621fc4095c42cbd887247f6e83d17f72888"
+    }
+  ],
+  "runtime": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cuda",
+    "dtype": "float32",
+    "lora_rank": 8,
+    "parameters": 494573440,
+    "gradient_checkpointing": true,
+    "gradient_checkpointing_use_reentrant": false,
+    "trainable_parameters": 540672,
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.4.6"
+    },
+    "cuda": "13.0",
+    "gpu": "Tesla T4"
+  },
+  "peak_allocated_gib": 2.5520429611206055
+}

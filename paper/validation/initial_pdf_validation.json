@@ -1,0 +1,88 @@
+{
+  "reviewed_at_utc": "2026-12-01T09:48:26.257651+00:00",
+  "status": "corrections_required",
+  "pdf_sha256": "166dc3fa60af16f8a74c53e8c84de2632a28d77f94a6bbf1a286be7a02700015",
+  "source_sha256": "70f798273ce8456f3fa432a6f45ac7240c7e311fd220b1fb5ac52af3cd3d870f",
+  "page_count": 27,
+  "all_pages_visually_inspected": true,
+  "contact_sheet_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "full_resolution_pages": [
+    9,
+    12,
+    13,
+    14,
+    16,
+    18,
+    20,
+    21,
+    22,
+    28
+  ],
+  "text_outside_page_bounds": 0,
+  "unicode_replacement_characters": 0,
+  "metadata": {
+    "format": "PDF 1.4",
+    "title": "Training outcomes, verifier correction and cross-model numerical false credit",
+    "author": "Ishan Shivansh Bangroo",
+    "subject": "Completed verifier-fault training and cross-model inference study",
+    "keywords": "",
+    "creator": "(unspecified)",
+    "producer": "ReportLab PDF Library - (opensource)",
+    "creationDate": "D:20261201044822-05'00'",
+    "modDate": "D:20261201044822-05'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "scientific_claim_review": "Completed status, primary interval, failed discovery gate, exploratory late fault deficit and separate post-hoc15-rule diagnostic are correctly distinguished. No new substantive scientific issue found.",
+  "defects": [
+    {
+      "severity": "fix_before_delivery",
+      "page": 9,
+      "issue": "Only three continuation lines before forced results page break; almost entirely blank page."
+    },
+    {
+      "severity": "fix_before_delivery",
+      "page": 13,
+      "issue": "Figure1 Seed1173 title overlaps Fault starts annotation."
+    },
+    {
+      "severity": "minor",
+      "page": 20,
+      "issue": "Table8 headers Difference and Discordant wrap midword."
+    },
+    {
+      "severity": "minor",
+      "page": 21,
+      "issue": "Table10 Training-round seconds header wraps midword."
+    }
+  ]
+}

@@ -59,11 +59,11 @@ def table_flow(lines):
     elif 'model implementation' in head and n==5:ratios=[.34,.10,.12,.30,.14]
     elif 'implementation and question' in head and n==5:ratios=[.30,.27,.15,.15,.13]
     elif 'implementation and setting' in head and n==5:ratios=[.34,.165,.165,.165,.165]
+    elif n==7 and 'discordant' in head:ratios=[.09,.15,.17,.14,.15,.15,.15]
+    elif n==6 and 'strategy' in head:ratios=[.10,.17,.17,.17,.19,.20]
     elif n==2:ratios=[.60,.40]
     elif n==3:ratios=[.48,.26,.26]
     elif n==4:ratios=[.37,.21,.21,.21]
-    elif 'addition counts' in head and n==5:ratios=[.20,.27,.13,.27,.13]
-    elif 'seed and branch' in head and n==5:ratios=[.28,.16,.13,.20,.23]
     elif n==5:ratios=[.09,.30,.20,.16,.25]
     elif n==6:ratios=[.30,.14,.14,.14,.14,.14]
     elif n==7:ratios=[.28]+[.12]*6
@@ -118,7 +118,6 @@ def render(source,out,preview=False):
             if level==1:title=text
             if level==2:
                 section=text
-                if text.startswith('4 Results'):story.append(PageBreak())
             kind={1:'PaperTitle',2:'PaperH2',3:'PaperH3'}[level]
             story.append(Paragraph(inline(text),styles[kind]));i+=1;continue
         if line in ['---','***']:
@@ -133,7 +132,7 @@ def render(source,out,preview=False):
         style='PaperRef' if section=='References' else 'PaperTableCaption' if line.startswith('**Table ') else 'PaperAppendix' if section.startswith('Appendix ') else 'PaperBody'
         story.append(Paragraph(body,styles[style]))
     out.parent.mkdir(parents=True,exist_ok=True)
-    doc=SimpleDocTemplate(str(out),pagesize=A4,rightMargin=MARGIN,leftMargin=MARGIN,topMargin=43,bottomMargin=43,title=title,author='Ishan Shivansh Bangroo',subject='Numerical verifier faults, development training and cross-model inference',allowSplitting=True)
+    doc=SimpleDocTemplate(str(out),pagesize=A4,rightMargin=MARGIN,leftMargin=MARGIN,topMargin=43,bottomMargin=43,title=title,author='Ishan Shivansh Bangroo',subject='Completed verifier-fault training and cross-model inference study',allowSplitting=True)
     doc.build(story,onFirstPage=page,onLaterPages=page)
     figure_dest=out.parent/(out.stem+'_figures');figure_dest.mkdir(exist_ok=True)
     copy=raw
@@ -151,9 +150,9 @@ def render(source,out,preview=False):
         figure_records.append({'source':str(p),'source_markdown_target':rel,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'pixel_dimensions':dimensions})
     receipt={'rendered_at_utc':datetime.now(timezone.utc).isoformat(),'source':str(source),'source_sha256':hashlib.sha256(raw.encode()).hexdigest(),'pdf':str(out),'pdf_sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'pdf_bytes':out.stat().st_size,'page_count':len(pdf),'figures':len(figures),'figure_sources':figure_records,'preview_only':preview,'page_preview_folder':str(previews),'author':pdf.metadata['author'],'scientific_records_modified':False,'renderer_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'page_image_sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(previews.glob('page_*.png'))}}
     if source.read_text()!=raw:raise RuntimeError('Manuscript changed during rendering; render the finalized source again.')
-    receipt_path=ROOT/'current_review/paper'/('preview_render_receipt.json' if preview else 'final_render_receipt.json');receipt_path.write_text(json.dumps(receipt,indent=2)+'\n')
+    receipt_path=ROOT/'paper/validation'/('preview_render_receipt.json' if preview else 'final_render_receipt.json');receipt_path.parent.mkdir(parents=True,exist_ok=True);receipt_path.write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps(receipt,indent=2))
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser();ap.add_argument('--source',type=Path,default=ROOT/'current_review/paper/RLVR_Verifier_Study.md');ap.add_argument('--out',type=Path,default=ROOT/'deliverables/RLVR_Verifier_Study_2026-11-30.pdf');ap.add_argument('--preview',action='store_true');a=ap.parse_args();render(a.source,a.out,a.preview)
+    ap=argparse.ArgumentParser();ap.add_argument('--source',type=Path,default=ROOT/'paper/RLVR_Verifier_Study.md');ap.add_argument('--out',type=Path,default=ROOT/'deliverables/RLVR_Verifier_Study_2026-12-01.pdf');ap.add_argument('--preview',action='store_true');a=ap.parse_args();render(a.source,a.out,a.preview)
 

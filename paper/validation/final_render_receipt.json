@@ -1,34 +1,25 @@
 {
-  "rendered_at_utc": "2026-11-30T10:50:21.671858+00:00",
-  "source": "/workspace/scratch/7085a0646705/current_review/paper/RLVR_Verifier_Study.md",
-  "source_sha256": "bd785eeb6cab06102a553f49ed71fc6374af02dd37ac1540473b6e66803817eb",
-  "pdf": "/workspace/scratch/7085a0646705/deliverables/RLVR_Verifier_Study_2026-11-30.pdf",
-  "pdf_sha256": "ec2eec4aef252124badddcd10be49e53dcbad4d793e826ff055881ff9e6a25a2",
-  "pdf_bytes": 1347421,
-  "page_count": 20,
+  "rendered_at_utc": "2026-12-01T09:48:23.995102+00:00",
+  "source": "/workspace/scratch/7085a0646705/final_results_20261201/repo/paper/RLVR_Verifier_Study.md",
+  "source_sha256": "70f798273ce8456f3fa432a6f45ac7240c7e311fd220b1fb5ac52af3cd3d870f",
+  "pdf": "final_results_20261201/deliverables/RLVR_Verifier_Study_2026-12-01.pdf",
+  "pdf_sha256": "166dc3fa60af16f8a74c53e8c84de2632a28d77f94a6bbf1a286be7a02700015",
+  "pdf_bytes": 1176706,
+  "page_count": 27,
   "figures": 4,
   "figure_sources": [
     {
-      "source": "/workspace/scratch/7085a0646705/current_review/figures/interim_absolute_accuracy.png",
-      "source_markdown_target": "../figures/interim_absolute_accuracy.png",
-      "sha256": "582072cd4e270140055f835a3d889e6ca5a7dee12043c02692b5c1d0332248aa",
+      "source": "/workspace/scratch/7085a0646705/final_results_20261201/repo/paper/figures/completed_addition_trajectories.png",
+      "source_markdown_target": "figures/completed_addition_trajectories.png",
+      "sha256": "f5e91689736a780e7b5c9e4d9536c39d8a59977c22e091785583253539c70f2b",
       "pixel_dimensions": [
-        2160,
-        1380
+        1540,
+        1848
       ]
     },
     {
-      "source": "/workspace/scratch/7085a0646705/current_review/figures/interim_discovery_gaps.png",
-      "source_markdown_target": "../figures/interim_discovery_gaps.png",
-      "sha256": "9d6705f52001890c62981cc24853d768e7dffa3424df49b3b0c05036d956b1c1",
-      "pixel_dimensions": [
-        2160,
-        1440
-      ]
-    },
-    {
-      "source": "/workspace/scratch/7085a0646705/current_review/multimodel/analysis_v2/publication_figure/endpoint_publication.png",
-      "source_markdown_target": "../multimodel/analysis_v2/publication_figure/endpoint_publication.png",
+      "source": "/workspace/scratch/7085a0646705/final_results_20261201/repo/paper/figures/endpoint_publication.png",
+      "source_markdown_target": "figures/endpoint_publication.png",
       "sha256": "0953c6241dacb51a35ae22071b7b7d19ad7f2ab7b08a38824355b06ebf89c02a",
       "pixel_dimensions": [
         2100,
@@ -36,40 +27,56 @@
       ]
     },
     {
-      "source": "/workspace/scratch/7085a0646705/current_review/multimodel/parser_sensitivity/analysis/figure/parser_sensitivity.png",
-      "source_markdown_target": "../multimodel/parser_sensitivity/analysis/figure/parser_sensitivity.png",
+      "source": "/workspace/scratch/7085a0646705/final_results_20261201/repo/paper/figures/parser_sensitivity.png",
+      "source_markdown_target": "figures/parser_sensitivity.png",
       "sha256": "007cec8d592117a7fd2793d0e795697821f60130936f8153c95e35fc34844445",
       "pixel_dimensions": [
         2100,
         2340
       ]
+    },
+    {
+      "source": "/workspace/scratch/7085a0646705/final_results_20261201/repo/paper/figures/completed_primary_endpoint.png",
+      "source_markdown_target": "figures/completed_primary_endpoint.png",
+      "sha256": "53cc28a94afb8c9f7e95aba630e7402eb2ba003b3caa915e03cd7dbfa62f9eb1",
+      "pixel_dimensions": [
+        1440,
+        503
+      ]
     }
   ],
   "preview_only": false,
-  "page_preview_folder": "/workspace/scratch/7085a0646705/tmp/pdfs/RLVR_Verifier_Study_2026-11-30",
+  "page_preview_folder": "/workspace/scratch/7085a0646705/final_results_20261201/repo/tmp/pdfs/RLVR_Verifier_Study_2026-12-01",
   "author": "Ishan Shivansh Bangroo",
   "scientific_records_modified": false,
-  "renderer_sha256": "dad564f921fc3bd7f7fe312000e52d75e256dea7ed197a18dab2dbcd54fd0a65",
+  "renderer_sha256": "af45f400aec1cc75ed890176ede7268e599dd31aa15934334e33dc3087f1b7a1",
   "page_image_sha256": {
-    "page_01.png": "a4336f53fb0580f96e8bdcf535238bb163ddf00f2131f5b8b410b954357a3d4c",
-    "page_02.png": "6e82440cae44254a6c2a80a0a8752e6d1dfbf21065b93a02ed4bf8cd946395f4",
-    "page_03.png": "42588ab2a9e621b51f2e652a99a012266f07275bda564939556ba60a0ee0bbd3",
-    "page_04.png": "4edf0a97dcef3418f3bfd7692129bb2d42af9d9a2988cbc2a12e3a3bc2ac901a",
-    "page_05.png": "516fa3f1cb90e6b764df3bf67101501158045c38e3f823ef865b4bf6075fc251",
-    "page_06.png": "937cd8250c7290a531251f7399eb4fc1729b395bd14f8f310c2fddcc6952d581",
-    "page_07.png": "913abd2d2111cdaf9bbfe1c576dd1c558d140d4e691c517daedc62a23d103427",
-    "page_08.png": "4d60210341933a99bee55e95d4dc58a26480ab4b9ca5946568eda649b4c2028d",
-    "page_09.png": "83bc4ad8ec1e84a95e56f0a2f4d54af7513a096bbcc633b8c3c60dd9b4082ba0",
-    "page_10.png": "a23d9b82077acbb03cfe6efe1fb7d6868161ea33feff39fcc4c9fb79a627d358",
-    "page_11.png": "d8844a98bd22dd59b15edc3de870aa0003fe85a144af704fede76eb221b16ae0",
-    "page_12.png": "bf9f50ffbc35b62ccbceb979a745da5711eb29fc85b2754ae235b0f647ac23aa",
-    "page_13.png": "620b40e7a596edb48936bfcf42b60947cd6f990d12265d81a839a054a8612a8e",
-    "page_14.png": "98d18823e3a58eab69fc72c2d614212856b7ea5d8381c51dc808979f73890914",
-    "page_15.png": "a27b7e24a8fc2474d46599873966cdb2b9087309d9c2fe7a0cf7567db99267c2",
-    "page_16.png": "0fc380542b005a8b2722ed8dd97fadc80f53265896cf06676e4c508b455b3067",
-    "page_17.png": "3bb7e5d82190458a47627ed9f6018be0c27dd657e0bfa71a2c17d809ceade315",
-    "page_18.png": "eabaef085014404eff8d3705e3c56794d5e956813096075248ca0cf769469d19",
-    "page_19.png": "b5c71f3993a7d9fa6788eac9b75ba8694b1500e3615c77cfeafe5a10407ba11e",
-    "page_20.png": "2aa0951520d9e29120ee7be5dc8fa6eaa9afbbfc15ed408395422a81bdc94172"
+    "page_01.png": "a4477b4aba4e86228713a9bff1ecee89275b2e97a2d4f7d636680c707e4d603a",
+    "page_02.png": "1bc82e2af6f37fa930b1c8844a29ed696ecaaeddc400684fc4086b13a09e5604",
+    "page_03.png": "1655e827e1ecda50d4a02d3c3e5f686d4bb5af084e51a34039bd7397f748b45a",
+    "page_04.png": "0c661f40375093c63c5b36df0b913ce8bc3961e2d332225dedca8c9e34dcd7d0",
+    "page_05.png": "e0d0c817406bbc8eb1ee84b9672453c1ff9a6047af6caa0f64f8b2fd7afa68ee",
+    "page_06.png": "9b1e79a4903a34180cfa857df25c3379b508bc349a9d4bafd748dd4ac3a9c2fa",
+    "page_07.png": "696bec7e082cdf496fa7aa80587a27f1040625577acc109969d6a1d62d93c16c",
+    "page_08.png": "2253eeadcdb8ff75a104b5d8b978c5e9e19e3a7706ce7faf21fbff654c9e3731",
+    "page_09.png": "f602c95a34f65cc90f0ceb35f4dbaa9f4209ec24f9137ef404c7813a96fbc796",
+    "page_10.png": "aa540565c3173eab2b3f26aeceb23086f334dd4d547c2da98c72058e3f7b06b1",
+    "page_11.png": "6394d5d93e6c4d12581345152cf823b9adbf9d35086c1a3bdd0c1a50acd2e1d0",
+    "page_12.png": "a634b0e3a4bccc4bb56c0ec55e1f923417f37a2b11daa86e55175cad4d560e37",
+    "page_13.png": "39b785969150f654611d205b45b22d762b092dcc8500b079f37091dc7030f074",
+    "page_14.png": "b01eaf681c569999289f9d35c4b9d724065b635c25f498cea83f28de791b9ff0",
+    "page_15.png": "34b87ff1454a92922d17e7e682403bf9258e52a580aeb72a13650503cc61c7df",
+    "page_16.png": "d7c3e256da4d3762950269f9edcbff2cb75870fddb4e008e23aaa3a9287c8cce",
+    "page_17.png": "a4a39cf851cb5b0f507c17009b2c37585ad6342588ae6dde159891d956228f5d",
+    "page_18.png": "e5d5e31d10a6a71933efd6e62c649c450120327da980b606846713b8bc8e443e",
+    "page_19.png": "2b77bd103fbda13be45690d3ce4ab200af560ee25f7f83ff0b3c01437e739ad8",
+    "page_20.png": "65009422e1aa73a450d9ed3b86de183648e7398f516c0ad864652b02a2b9a2bf",
+    "page_21.png": "8d52e693e3645c827f289f854be624dba3bb86d2eb0e3da825be12e92ab39d47",
+    "page_22.png": "1bf9cd3e4375645d97141737c3385ed60b0156a03afe93a1e07d9c9483e759f5",
+    "page_23.png": "5b3d080d19ddce210902106592cdf170f9ee0a028ef984b6842181acd9f783b6",
+    "page_24.png": "39a5ea971284ddc1a579398404b33d8e5deb7efff301bd59d8586f98423cae15",
+    "page_25.png": "9c423205cedde0eb3cf50aa69b938e12298a2b20f03db329d321246a42e74404",
+    "page_26.png": "10f37a6764f6147d1f1e888b293425f2926693aaf2415618025c647f38175949",
+    "page_27.png": "ae36850f6bb9da5627c0e8c4979f2ebe6d462efec6141cf3097c890d4438a5bc"
   }
 }

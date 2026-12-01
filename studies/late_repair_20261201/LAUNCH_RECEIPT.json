@@ -1,0 +1,14 @@
+{
+  "status": "launched_runtime_verified",
+  "observed_started_utc": "2026-12-01T15:24:57.713672+00:00",
+  "protocol_commit": "140fe209a2fe4c01e720cf929d9f1719bc8dbd39",
+  "freeze_sha256": "a0eb806f8d3cc9dd4a098d8a7eeadea0b0f022f59d517cb7a08d94b63b3c0f79",
+  "driver_sha256": "0a44113447a74e10e6098805241931900cab1623f7c62d01aafbb47cfb8b7f48",
+  "driver_pid": 8148,
+  "training_pid": 8149,
+  "preflight_runtime_verified": true,
+  "result_status": "pending",
+  "run_directory": "/content/rlvr-late-repair-run",
+  "log_path": "/content/late_repair_pipeline.log",
+  "private_drive_folder": "RLVR_Verifier_Recovery/late_repair_20261201"
+}
