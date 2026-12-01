@@ -1,10 +1,10 @@
 # Active T4 recovery study
 
-**Current status on 30 November 2026:** Colab refused the T4 connection because GPU usage limits had been reached. The frozen study remains incomplete in the verified evidence, and no completed three-seed primary endpoint or completed-run audit was verified. A retained notebook output does not establish that the process is currently active or that the run finished.
+**Current status at 21:06 Eastern on 30 November 2026:** The user purchased 100 Colab compute units, a matching T4 runtime connected, and the original frozen run resumed from verified sequence 40. Fresh progress and a new sequence-47 Drive backup were verified. Four branches were complete in the later manifest observation; no seed was complete. Training, automatic completion checks and a queued reporting supplement are active, but the full primary endpoint is not yet complete. See [the paid continuation record](PAID_T4_RESUME_20261130.md).
 
 The run `20261130T053915Z-research-4cdace5f` started at 00:39 Eastern on 30 November 2026. The historical observation at **03:35 Eastern** showed seed 1173 in random-control round 49. This timestamp records the earlier observation only; it is not a statement about present runtime availability.
 
-The [private notebook](https://colab.research.google.com/drive/18JSgYRQAk-UQUonPLLfn4fgt440Pejb3) contains the execution record. Its [private evidence folder](https://drive.google.com/drive/u/0/folders/1y5b46okxd4E_n5BjxfP80ynhOchUZCy3) stores the source packages, checkpoint backups and final exports. Visibility remains private. No paid compute was selected.
+The [private notebook](https://colab.research.google.com/drive/18JSgYRQAk-UQUonPLLfn4fgt440Pejb3) contains the execution record. Its [private evidence folder](https://drive.google.com/drive/u/0/folders/1y5b46okxd4E_n5BjxfP80ynhOchUZCy3) stores the source packages, checkpoint backups and final exports. Visibility remains private. The original free-runtime attempt was interrupted; the continuation now uses the user's purchased compute units.
 
 ## Frozen design
 
@@ -62,4 +62,4 @@ The updated report renderer includes the shared systematic-fault observations at
 
 The current partial-snapshot audit independently rescored 6,462 selected addition responses with zero discrepancies. This confirms those saved measurements, not completion of the experiment. See [current review notes](review_20261130/current/) and [the current validation receipt](../tools/finalization/validation_review_20261130.json). The earlier `COLAB_QUEUE_RECEIPT.json`, `validation_20261130.json` and bundled-tools hash above remain historical records and have not been overwritten.
 
-A separate [16-model inference protocol](../studies/verifier_susceptibility_20261130/protocol.md) was committed as `a4ccbf6` before response collection. Its collection is in progress. It evaluates verifier susceptibility on new responses without policy updates. It does not change this frozen study, establish persistence or recovery, or replace its missing primary endpoint.
+A separate [16-model inference protocol](../studies/verifier_susceptibility_20261130/protocol.md) was committed as `a4ccbf6` before response collection. The amended eighty-question comparison is complete, with 1,280 main responses and 160 separately identified setting-diagnostic responses. See [the final paper scope](FINAL_PAPER_SCOPE_20261130.md). It evaluates verifier susceptibility on new responses without policy updates. It does not change this frozen study, establish persistence or recovery, or replace its missing primary endpoint.
