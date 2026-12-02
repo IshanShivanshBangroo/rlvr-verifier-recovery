@@ -29,11 +29,11 @@ The two families are publicly available, but running them still requires compute
 
 ## Infrastructure status
 
-The connected GitHub account is `IshanShivanshBangroo`. The project repository has been created privately at https://github.com/IshanShivanshBangroo/rlvr-verifier-recovery. The user approved adding only this repository to the existing connector installation; the other selected repositories were retained. Public access is not enabled.
+The project repository had been created at https://github.com/IshanShivanshBangroo/rlvr-verifier-recovery. It remained private at this dated check; this infrastructure work added no experimental evidence.
 
-The shared historical Colab notebook was readable in the cloud browser. A signed-in GPU runtime was not available for new execution. New runs recorded in this package therefore identify their actual CPU hardware and are not described as T4 runs.
+The shared historical Colab notebook was readable in the cloud browser. A GPU runtime was not available for new execution in that session. New runs recorded in this package therefore identify their actual CPU hardware and are not described as T4 runs.
 
 The [completed results](RESULTS.md) report all five branches and both seeds. The research template remains explicitly unrun. In 23 of 24 random-mode batches, error placement was forced, so a distinct systematic-versus-random conclusion is unsupported.
 
-Both account connections were rechecked on 29 November 2026 (America/New_York). GitHub authentication and repository write access now work after browser creation and the approved repository-access update. Cloudflare account access and the model catalog work; remaining free usage could not be verified, and the available Workers AI interface does not execute this training-and-restoration study. No cloud training or inference job was launched during this connection check. See [the readiness assessment](RESEARCH_READINESS.md).
+The capability check on 29 November 2026 (America/New_York) found that the available Workers AI interface does not execute this training-and-restoration study. No cloud training or inference job was launched during that check. See [the readiness assessment](RESEARCH_READINESS.md).
 

@@ -159,11 +159,11 @@ The larger development configuration, future research template and Colab noteboo
 
 ### Connected services and remaining access
 
-GitHub setup was completed after this assessment. The repository https://github.com/IshanShivanshBangroo/rlvr-verifier-recovery was created privately under `IshanShivanshBangroo`. The user approved adding this repository to the existing connector installation, and read/write access is verified. The repository remains private, as requested. This infrastructure update adds no experimental evidence.
+GitHub setup was completed after this assessment. The project repository https://github.com/IshanShivanshBangroo/rlvr-verifier-recovery was created privately and remained private at this dated check. This infrastructure update adds no experimental evidence.
 
-Cloudflare authentication, account access and the Workers AI model catalog work. The available Workers AI fine-tuning interface serves externally trained adapters; it does not expose this project's training loop and complete optimizer-state restoration. Remaining free allowance could not be verified because subscription access was denied. No paid inference or training job was launched. Cloudflare is a possible inference or presentation host, not an executed recovery experiment.
+The available Workers AI fine-tuning interface serves externally trained adapters; it does not expose this project's training loop and complete optimizer-state restoration. No paid inference or training job was launched. Cloudflare is a possible inference or presentation host, not an executed recovery experiment.
 
-The project files are prepared for the private GitHub repository. A further qualification study has been requested; it must be reported separately from the completed results. A signed-in GPU runtime would allow benchmarking and attempting the prepared larger study; no new T4 result is claimed.
+The project files are prepared for the private GitHub repository. A further qualification study has been requested; it must be reported separately from the completed results. A compatible GPU runtime would allow benchmarking and attempting the prepared larger study; no new T4 result is claimed.
 
 ### Sources and evidence
 

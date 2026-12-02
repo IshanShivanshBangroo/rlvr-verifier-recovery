@@ -1,6 +1,6 @@
 # Cloudflare resource check
 
-Checked 30 November 2026 through the connected account API. All requests were read-only. No inference, training, deployment, configuration change, or external feedback was sent.
+Checked 30 November 2026 through resource-inventory APIs. All requests were read-only. No inference, training, deployment, configuration change, or external feedback was sent.
 
 ## Result
 
@@ -8,15 +8,15 @@ No resource named for RLVR, verifier recovery, or AmendBench was present in the 
 
 | Resource | Current inventory | Relevance to this study |
 |---|---|---|
-| Workers | best-of-n-classroom, mudan-workbench, platear-classroom | No RLVR resource |
-| Pages | signalsteward, aware-agent-lab, inner-voice-coach-labs, agency-checkpoint, ivc, kindverse, psydt, kindlineguide, shiftworksplatform, kindline-guide | No RLVR resource |
-| D1 | signal-steward-preview, best-of-n-classroom-db, agency_checkpoint, aware_agent_lab, cscw_signal_steward | No RLVR database |
+| Workers | Three scripts | No RLVR resource |
+| Pages | Ten projects | No RLVR resource |
+| D1 | Five databases | No RLVR database |
 | Workers KV | Zero namespaces | No KV backup |
 | Workflows | Zero workflows | No research workflow |
 | Workers AI finetunes | Zero finetunes | No uploaded study adapter |
 | R2 | API reports R2 must be enabled in the dashboard | No accessible R2 store; service was not enabled during this review |
 
-The inventories are account metadata, not a content search through unrelated applications. Their names and the local study records supply no reason to inspect unrelated application data.
+Only resource types, counts and study-specific findings are retained here. Unrelated resource names are omitted; no unrelated application content was inspected.
 
 ## Interpretation
 
