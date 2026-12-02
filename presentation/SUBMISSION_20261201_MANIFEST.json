@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "name": "RLVR_Research_Poster_Final.pdf",
+      "size": 46103,
+      "sha256": "029e25a590940b47164e74551119119e6891b00c8b61bc1d389ed2f6f93cb909"
+    },
+    {
+      "name": "RLVR_Research_Poster_Final.svg",
+      "size": 66505,
+      "sha256": "475139f03c7c9aa30eaeaf58adb0fb33a4209a2cdd1da4d0c44705cfa5ea0506"
+    },
+    {
+      "name": "RLVR_Research_Poster_Editable_Package.zip",
+      "size": 991105,
+      "sha256": "09989dd39e600a5ff01471abfbb3969dc853f74573df382a204f46fc092115ca"
+    },
+    {
+      "name": "RLVR_Research_Presentation_Final.pptx",
+      "size": 2290675,
+      "sha256": "494b3ebcb59f96c3247affbe89d51e48019b818063212b680080a04a211812c7"
+    },
+    {
+      "name": "RLVR_Research_Presentation.pdf",
+      "size": 1624265,
+      "sha256": "bda800dd01f8e9d50c9c761447379d9b60c40da73d4529d88985aeb619a64a37"
+    },
+    {
+      "name": "RLVR_Speaker_Script.pdf",
+      "size": 58777,
+      "sha256": "8e38f65bac35ba6090579c2754f49540a90c03a2910ac0f536a9cff975888ab5"
+    },
+    {
+      "name": "RLVR_Speaker_Script.docx",
+      "size": 40287,
+      "sha256": "c54b033eb3b6e1365c3ccbbaea45e7313233022e4aebb75a835c3d42dc2b66c0"
+    },
+    {
+      "name": "RECORD_AND_SUBMIT.md",
+      "size": 3098,
+      "sha256": "2b88c479df4a3167f701203e884df8aae0c41d14d8792a21a74591635a83a101"
+    },
+    {
+      "name": "RLVR_Final_Submission_Package.zip",
+      "size": 5770665,
+      "sha256": "22479a65810cdae0fa83c2551d71d5e3830ff8b9b8cbd4f5b0ac653ef65926e7"
+    }
+  ]
+}
