@@ -39,6 +39,18 @@ The recovered original notice is [After Holiday Plan on Canvas](https://psu.inst
 
 A detailed final-project grading rubric has not been found. The course mapping above supports a careful completeness review, not a promised score. The lecturer's research interests and publications can inform the discussion of related work, but they are not a substitute for course instructions or evidence of private grading preferences.
 
+## Recovered initial research-gap requirement
+
+A targeted retrieval of the initial Develop AmenBench discussion recovered the user’s 13 September 2026 report of Jinghui Chen’s guidance. The report called for a connected body of existing research, an existing research gap, an explanation of the contribution and intended beneficiaries, relevant existing approaches, and an explanation of the proposed improvement. It also reported that human participants were not required for research-oriented work. The user then emphasized that the study should resolve a real gap and a clear problem, rather than provide a precise comparison alone. On 14 September the user repeated the presentation instruction to explain novelty and compare with existing literature.
+
+This provenance is a recovered user report of the instructor’s feedback, not a newly obtained direct message from the instructor or a complete verbatim transcript. The original logistics slides independently support the substance. Slide 19 asks what is novel, what weaknesses or problems current methods have, and how the idea may advance them. This requirement must remain explicit in future grading and research-strength reviews.
+
+For the completed study, the defensible gap is missing comparative evidence about recovery after a known systematic verifier fault is corrected. In the inspected related work, the specific operational choice between retaining the affected training state and restoring the complete last-clean state was not directly settled using both recovery-trajectory and final-endpoint measures under a fixed additional-round budget. This is a bounded literature claim, not proof that no prior study exists.
+
+The intended beneficiaries are researchers and training engineers deciding what state to resume after discovering faulty reward feedback. The completed late result shows why the criterion matters: rollback produced earlier operational recovery and less time-averaged deficit, while corrected continuation produced higher final accuracy in the three selected histories. That supplies evidence about a concrete checkpoint decision. It does not establish a general decision rule, total-cost advantage, or the mechanism responsible for the difference.
+
+A research-gap claim therefore needs five linked parts in the final account: established prior evidence, the unresolved question, why answering it matters, the comparison that answers it, and the actual result with its scope. Reproducibility and successful audits strengthen confidence in that answer, but do not by themselves establish novelty. The earlier proposed semantic-method-rejection study, including choice-versus-execution tests and targeted method repair, must not be presented as completed by the numerical false-positive experiment.
+
 ## Evidence ledger
 
 Each row is a different evidence set. Repeated evaluations of the same questions are response records, not independent questions. Branch counts are not independent training-seed counts. Audit and endpoint totals overlap where noted and must not be added indiscriminately.
