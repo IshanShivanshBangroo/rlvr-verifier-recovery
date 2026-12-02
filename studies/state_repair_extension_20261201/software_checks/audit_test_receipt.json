@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "command": "python -m unittest discover -s component_extension/studies/state_repair_extension_20261201 -p test_component_audit.py -v",
+  "tests": 9,
+  "elapsed_seconds_reported_by_unittest": 23.466,
+  "auditor_sha256": "adbb4a273fdb45a06b86cfcaa81bccd145cc51eba8a03483ca3eb38393963b4b",
+  "test_source_sha256": "9d34fd64a131fb9f6c5d186ffad5c7b7f0152da70119f2af54ed12f029411aca",
+  "complete_synthetic_evaluation_records": 46080,
+  "complete_synthetic_training_records": 28800,
+  "rejected_mutations": [
+    "duplicate response sample",
+    "recorded score disagrees with independent scoring",
+    "wrong exact reward",
+    "changed scheduled RNG seed",
+    "round-zero keep/reset predictions differ",
+    "optimizer update disagrees with group-relative reward variation",
+    "reset arm retains optimizer moments"
+  ],
+  "parser_edge_cases_checked": true,
+  "model_calls": 0,
+  "training_updates": 0,
+  "scope": "Software tests use synthetic saved records, not scientific outcomes. GPU qualification remains required."
+}

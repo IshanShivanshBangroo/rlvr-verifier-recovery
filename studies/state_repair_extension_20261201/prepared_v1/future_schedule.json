@@ -1,0 +1,2258 @@
+{
+  "1173": [
+    {
+      "generation_seed": 3150073690,
+      "round": 1,
+      "task_ids": [
+        "train-00380",
+        "train-00344",
+        "train-00294",
+        "train-00140",
+        "train-00361",
+        "train-00302",
+        "train-00358",
+        "train-00057"
+      ],
+      "training_indices": [
+        380,
+        344,
+        294,
+        140,
+        361,
+        302,
+        358,
+        57
+      ],
+      "update_seed": 253303454
+    },
+    {
+      "generation_seed": 890416405,
+      "round": 2,
+      "task_ids": [
+        "train-00505",
+        "train-00359",
+        "train-00068",
+        "train-00243",
+        "train-00260",
+        "train-00398",
+        "train-00015",
+        "train-00271"
+      ],
+      "training_indices": [
+        505,
+        359,
+        68,
+        243,
+        260,
+        398,
+        15,
+        271
+      ],
+      "update_seed": 2408917723
+    },
+    {
+      "generation_seed": 1465246991,
+      "round": 3,
+      "task_ids": [
+        "train-00048",
+        "train-00489",
+        "train-00076",
+        "train-00045",
+        "train-00272",
+        "train-00165",
+        "train-00304",
+        "train-00101"
+      ],
+      "training_indices": [
+        48,
+        489,
+        76,
+        45,
+        272,
+        165,
+        304,
+        101
+      ],
+      "update_seed": 2556926280
+    },
+    {
+      "generation_seed": 1523295632,
+      "round": 4,
+      "task_ids": [
+        "train-00328",
+        "train-00387",
+        "train-00200",
+        "train-00090",
+        "train-00108",
+        "train-00343",
+        "train-00084",
+        "train-00242"
+      ],
+      "training_indices": [
+        328,
+        387,
+        200,
+        90,
+        108,
+        343,
+        84,
+        242
+      ],
+      "update_seed": 1550630877
+    },
+    {
+      "generation_seed": 2953414066,
+      "round": 5,
+      "task_ids": [
+        "train-00124",
+        "train-00126",
+        "train-00148",
+        "train-00409",
+        "train-00318",
+        "train-00326",
+        "train-00244",
+        "train-00410"
+      ],
+      "training_indices": [
+        124,
+        126,
+        148,
+        409,
+        318,
+        326,
+        244,
+        410
+      ],
+      "update_seed": 156267889
+    },
+    {
+      "generation_seed": 732311114,
+      "round": 6,
+      "task_ids": [
+        "train-00067",
+        "train-00194",
+        "train-00073",
+        "train-00025",
+        "train-00144",
+        "train-00051",
+        "train-00395",
+        "train-00323"
+      ],
+      "training_indices": [
+        67,
+        194,
+        73,
+        25,
+        144,
+        51,
+        395,
+        323
+      ],
+      "update_seed": 827896989
+    },
+    {
+      "generation_seed": 1153532770,
+      "round": 7,
+      "task_ids": [
+        "train-00129",
+        "train-00482",
+        "train-00157",
+        "train-00383",
+        "train-00437",
+        "train-00080",
+        "train-00274",
+        "train-00284"
+      ],
+      "training_indices": [
+        129,
+        482,
+        157,
+        383,
+        437,
+        80,
+        274,
+        284
+      ],
+      "update_seed": 1881614115
+    },
+    {
+      "generation_seed": 3280097502,
+      "round": 8,
+      "task_ids": [
+        "train-00004",
+        "train-00510",
+        "train-00115",
+        "train-00211",
+        "train-00118",
+        "train-00105",
+        "train-00110",
+        "train-00404"
+      ],
+      "training_indices": [
+        4,
+        510,
+        115,
+        211,
+        118,
+        105,
+        110,
+        404
+      ],
+      "update_seed": 3106099465
+    },
+    {
+      "generation_seed": 1751656828,
+      "round": 9,
+      "task_ids": [
+        "train-00496",
+        "train-00506",
+        "train-00492",
+        "train-00403",
+        "train-00431",
+        "train-00043",
+        "train-00098",
+        "train-00445"
+      ],
+      "training_indices": [
+        496,
+        506,
+        492,
+        403,
+        431,
+        43,
+        98,
+        445
+      ],
+      "update_seed": 1227492678
+    },
+    {
+      "generation_seed": 68047549,
+      "round": 10,
+      "task_ids": [
+        "train-00252",
+        "train-00171",
+        "train-00369",
+        "train-00283",
+        "train-00060",
+        "train-00245",
+        "train-00138",
+        "train-00450"
+      ],
+      "training_indices": [
+        252,
+        171,
+        369,
+        283,
+        60,
+        245,
+        138,
+        450
+      ],
+      "update_seed": 3573698758
+    },
+    {
+      "generation_seed": 851898045,
+      "round": 11,
+      "task_ids": [
+        "train-00190",
+        "train-00107",
+        "train-00269",
+        "train-00178",
+        "train-00117",
+        "train-00112",
+        "train-00429",
+        "train-00357"
+      ],
+      "training_indices": [
+        190,
+        107,
+        269,
+        178,
+        117,
+        112,
+        429,
+        357
+      ],
+      "update_seed": 2385847606
+    },
+    {
+      "generation_seed": 2883056313,
+      "round": 12,
+      "task_ids": [
+        "train-00340",
+        "train-00254",
+        "train-00218",
+        "train-00281",
+        "train-00499",
+        "train-00507",
+        "train-00258",
+        "train-00448"
+      ],
+      "training_indices": [
+        340,
+        254,
+        218,
+        281,
+        499,
+        507,
+        258,
+        448
+      ],
+      "update_seed": 1877482287
+    },
+    {
+      "generation_seed": 452565372,
+      "round": 13,
+      "task_ids": [
+        "train-00320",
+        "train-00246",
+        "train-00425",
+        "train-00247",
+        "train-00188",
+        "train-00354",
+        "train-00372",
+        "train-00056"
+      ],
+      "training_indices": [
+        320,
+        246,
+        425,
+        247,
+        188,
+        354,
+        372,
+        56
+      ],
+      "update_seed": 2085257509
+    },
+    {
+      "generation_seed": 4202956143,
+      "round": 14,
+      "task_ids": [
+        "train-00494",
+        "train-00454",
+        "train-00191",
+        "train-00293",
+        "train-00297",
+        "train-00422",
+        "train-00290",
+        "train-00041"
+      ],
+      "training_indices": [
+        494,
+        454,
+        191,
+        293,
+        297,
+        422,
+        290,
+        41
+      ],
+      "update_seed": 1097576351
+    },
+    {
+      "generation_seed": 3225057413,
+      "round": 15,
+      "task_ids": [
+        "train-00440",
+        "train-00407",
+        "train-00143",
+        "train-00436",
+        "train-00203",
+        "train-00085",
+        "train-00002",
+        "train-00268"
+      ],
+      "training_indices": [
+        440,
+        407,
+        143,
+        436,
+        203,
+        85,
+        2,
+        268
+      ],
+      "update_seed": 2222565001
+    },
+    {
+      "generation_seed": 2863415018,
+      "round": 16,
+      "task_ids": [
+        "train-00094",
+        "train-00079",
+        "train-00416",
+        "train-00362",
+        "train-00064",
+        "train-00428",
+        "train-00262",
+        "train-00487"
+      ],
+      "training_indices": [
+        94,
+        79,
+        416,
+        362,
+        64,
+        428,
+        262,
+        487
+      ],
+      "update_seed": 472925363
+    },
+    {
+      "generation_seed": 889930753,
+      "round": 17,
+      "task_ids": [
+        "train-00153",
+        "train-00151",
+        "train-00503",
+        "train-00511",
+        "train-00384",
+        "train-00006",
+        "train-00217",
+        "train-00319"
+      ],
+      "training_indices": [
+        153,
+        151,
+        503,
+        511,
+        384,
+        6,
+        217,
+        319
+      ],
+      "update_seed": 1550827277
+    },
+    {
+      "generation_seed": 2250212825,
+      "round": 18,
+      "task_ids": [
+        "train-00249",
+        "train-00315",
+        "train-00014",
+        "train-00301",
+        "train-00028",
+        "train-00181",
+        "train-00452",
+        "train-00008"
+      ],
+      "training_indices": [
+        249,
+        315,
+        14,
+        301,
+        28,
+        181,
+        452,
+        8
+      ],
+      "update_seed": 848484845
+    },
+    {
+      "generation_seed": 1455243750,
+      "round": 19,
+      "task_ids": [
+        "train-00046",
+        "train-00391",
+        "train-00075",
+        "train-00136",
+        "train-00049",
+        "train-00341",
+        "train-00210",
+        "train-00485"
+      ],
+      "training_indices": [
+        46,
+        391,
+        75,
+        136,
+        49,
+        341,
+        210,
+        485
+      ],
+      "update_seed": 2346653245
+    },
+    {
+      "generation_seed": 768210666,
+      "round": 20,
+      "task_ids": [
+        "train-00475",
+        "train-00303",
+        "train-00023",
+        "train-00161",
+        "train-00324",
+        "train-00255",
+        "train-00104",
+        "train-00149"
+      ],
+      "training_indices": [
+        475,
+        303,
+        23,
+        161,
+        324,
+        255,
+        104,
+        149
+      ],
+      "update_seed": 661291899
+    },
+    {
+      "generation_seed": 375367268,
+      "round": 21,
+      "task_ids": [
+        "train-00367",
+        "train-00460",
+        "train-00259",
+        "train-00088",
+        "train-00066",
+        "train-00091",
+        "train-00265",
+        "train-00433"
+      ],
+      "training_indices": [
+        367,
+        460,
+        259,
+        88,
+        66,
+        91,
+        265,
+        433
+      ],
+      "update_seed": 4039038138
+    },
+    {
+      "generation_seed": 3886003298,
+      "round": 22,
+      "task_ids": [
+        "train-00476",
+        "train-00321",
+        "train-00031",
+        "train-00175",
+        "train-00273",
+        "train-00039",
+        "train-00010",
+        "train-00133"
+      ],
+      "training_indices": [
+        476,
+        321,
+        31,
+        175,
+        273,
+        39,
+        10,
+        133
+      ],
+      "update_seed": 3042022052
+    },
+    {
+      "generation_seed": 299558119,
+      "round": 23,
+      "task_ids": [
+        "train-00473",
+        "train-00198",
+        "train-00236",
+        "train-00099",
+        "train-00021",
+        "train-00382",
+        "train-00412",
+        "train-00346"
+      ],
+      "training_indices": [
+        473,
+        198,
+        236,
+        99,
+        21,
+        382,
+        412,
+        346
+      ],
+      "update_seed": 146851721
+    },
+    {
+      "generation_seed": 606812793,
+      "round": 24,
+      "task_ids": [
+        "train-00069",
+        "train-00106",
+        "train-00296",
+        "train-00266",
+        "train-00127",
+        "train-00427",
+        "train-00097",
+        "train-00435"
+      ],
+      "training_indices": [
+        69,
+        106,
+        296,
+        266,
+        127,
+        427,
+        97,
+        435
+      ],
+      "update_seed": 1965014253
+    },
+    {
+      "generation_seed": 2556181707,
+      "round": 25,
+      "task_ids": [
+        "train-00356",
+        "train-00233",
+        "train-00239",
+        "train-00071",
+        "train-00334",
+        "train-00298",
+        "train-00034",
+        "train-00300"
+      ],
+      "training_indices": [
+        356,
+        233,
+        239,
+        71,
+        334,
+        298,
+        34,
+        300
+      ],
+      "update_seed": 3894591541
+    },
+    {
+      "generation_seed": 3216113224,
+      "round": 26,
+      "task_ids": [
+        "train-00317",
+        "train-00389",
+        "train-00257",
+        "train-00335",
+        "train-00267",
+        "train-00495",
+        "train-00314",
+        "train-00145"
+      ],
+      "training_indices": [
+        317,
+        389,
+        257,
+        335,
+        267,
+        495,
+        314,
+        145
+      ],
+      "update_seed": 2649579041
+    },
+    {
+      "generation_seed": 3433179621,
+      "round": 27,
+      "task_ids": [
+        "train-00061",
+        "train-00401",
+        "train-00229",
+        "train-00186",
+        "train-00172",
+        "train-00150",
+        "train-00292",
+        "train-00426"
+      ],
+      "training_indices": [
+        61,
+        401,
+        229,
+        186,
+        172,
+        150,
+        292,
+        426
+      ],
+      "update_seed": 845888631
+    },
+    {
+      "generation_seed": 3818185245,
+      "round": 28,
+      "task_ids": [
+        "train-00141",
+        "train-00330",
+        "train-00471",
+        "train-00282",
+        "train-00400",
+        "train-00430",
+        "train-00350",
+        "train-00205"
+      ],
+      "training_indices": [
+        141,
+        330,
+        471,
+        282,
+        400,
+        430,
+        350,
+        205
+      ],
+      "update_seed": 943524921
+    },
+    {
+      "generation_seed": 620786673,
+      "round": 29,
+      "task_ids": [
+        "train-00449",
+        "train-00264",
+        "train-00216",
+        "train-00490",
+        "train-00040",
+        "train-00159",
+        "train-00001",
+        "train-00130"
+      ],
+      "training_indices": [
+        449,
+        264,
+        216,
+        490,
+        40,
+        159,
+        1,
+        130
+      ],
+      "update_seed": 1669450589
+    },
+    {
+      "generation_seed": 1872942320,
+      "round": 30,
+      "task_ids": [
+        "train-00368",
+        "train-00212",
+        "train-00419",
+        "train-00207",
+        "train-00414",
+        "train-00331",
+        "train-00443",
+        "train-00169"
+      ],
+      "training_indices": [
+        368,
+        212,
+        419,
+        207,
+        414,
+        331,
+        443,
+        169
+      ],
+      "update_seed": 973239121
+    }
+  ],
+  "1271": [
+    {
+      "generation_seed": 2398956952,
+      "round": 1,
+      "task_ids": [
+        "train-00462",
+        "train-00253",
+        "train-00244",
+        "train-00236",
+        "train-00339",
+        "train-00160",
+        "train-00099",
+        "train-00380"
+      ],
+      "training_indices": [
+        462,
+        253,
+        244,
+        236,
+        339,
+        160,
+        99,
+        380
+      ],
+      "update_seed": 661365912
+    },
+    {
+      "generation_seed": 289799321,
+      "round": 2,
+      "task_ids": [
+        "train-00129",
+        "train-00077",
+        "train-00482",
+        "train-00107",
+        "train-00325",
+        "train-00299",
+        "train-00430",
+        "train-00450"
+      ],
+      "training_indices": [
+        129,
+        77,
+        482,
+        107,
+        325,
+        299,
+        430,
+        450
+      ],
+      "update_seed": 3929740483
+    },
+    {
+      "generation_seed": 1146974085,
+      "round": 3,
+      "task_ids": [
+        "train-00460",
+        "train-00228",
+        "train-00004",
+        "train-00248",
+        "train-00187",
+        "train-00494",
+        "train-00140",
+        "train-00311"
+      ],
+      "training_indices": [
+        460,
+        228,
+        4,
+        248,
+        187,
+        494,
+        140,
+        311
+      ],
+      "update_seed": 3387306606
+    },
+    {
+      "generation_seed": 2470720581,
+      "round": 4,
+      "task_ids": [
+        "train-00116",
+        "train-00484",
+        "train-00395",
+        "train-00024",
+        "train-00303",
+        "train-00056",
+        "train-00245",
+        "train-00400"
+      ],
+      "training_indices": [
+        116,
+        484,
+        395,
+        24,
+        303,
+        56,
+        245,
+        400
+      ],
+      "update_seed": 1411023285
+    },
+    {
+      "generation_seed": 2011653414,
+      "round": 5,
+      "task_ids": [
+        "train-00064",
+        "train-00405",
+        "train-00360",
+        "train-00459",
+        "train-00044",
+        "train-00280",
+        "train-00435",
+        "train-00002"
+      ],
+      "training_indices": [
+        64,
+        405,
+        360,
+        459,
+        44,
+        280,
+        435,
+        2
+      ],
+      "update_seed": 1656870496
+    },
+    {
+      "generation_seed": 37773938,
+      "round": 6,
+      "task_ids": [
+        "train-00257",
+        "train-00273",
+        "train-00184",
+        "train-00210",
+        "train-00007",
+        "train-00054",
+        "train-00313",
+        "train-00225"
+      ],
+      "training_indices": [
+        257,
+        273,
+        184,
+        210,
+        7,
+        54,
+        313,
+        225
+      ],
+      "update_seed": 3087891238
+    },
+    {
+      "generation_seed": 1116237752,
+      "round": 7,
+      "task_ids": [
+        "train-00062",
+        "train-00128",
+        "train-00314",
+        "train-00063",
+        "train-00483",
+        "train-00247",
+        "train-00320",
+        "train-00165"
+      ],
+      "training_indices": [
+        62,
+        128,
+        314,
+        63,
+        483,
+        247,
+        320,
+        165
+      ],
+      "update_seed": 3807796729
+    },
+    {
+      "generation_seed": 3862108726,
+      "round": 8,
+      "task_ids": [
+        "train-00407",
+        "train-00170",
+        "train-00272",
+        "train-00090",
+        "train-00425",
+        "train-00153",
+        "train-00353",
+        "train-00086"
+      ],
+      "training_indices": [
+        407,
+        170,
+        272,
+        90,
+        425,
+        153,
+        353,
+        86
+      ],
+      "update_seed": 3783326
+    },
+    {
+      "generation_seed": 2233204023,
+      "round": 9,
+      "task_ids": [
+        "train-00322",
+        "train-00157",
+        "train-00374",
+        "train-00350",
+        "train-00100",
+        "train-00058",
+        "train-00093",
+        "train-00330"
+      ],
+      "training_indices": [
+        322,
+        157,
+        374,
+        350,
+        100,
+        58,
+        93,
+        330
+      ],
+      "update_seed": 4288019452
+    },
+    {
+      "generation_seed": 2982273965,
+      "round": 10,
+      "task_ids": [
+        "train-00413",
+        "train-00204",
+        "train-00265",
+        "train-00145",
+        "train-00275",
+        "train-00420",
+        "train-00052",
+        "train-00455"
+      ],
+      "training_indices": [
+        413,
+        204,
+        265,
+        145,
+        275,
+        420,
+        52,
+        455
+      ],
+      "update_seed": 2147903124
+    },
+    {
+      "generation_seed": 476353507,
+      "round": 11,
+      "task_ids": [
+        "train-00506",
+        "train-00102",
+        "train-00097",
+        "train-00191",
+        "train-00070",
+        "train-00357",
+        "train-00156",
+        "train-00200"
+      ],
+      "training_indices": [
+        506,
+        102,
+        97,
+        191,
+        70,
+        357,
+        156,
+        200
+      ],
+      "update_seed": 394435044
+    },
+    {
+      "generation_seed": 270642029,
+      "round": 12,
+      "task_ids": [
+        "train-00219",
+        "train-00089",
+        "train-00274",
+        "train-00158",
+        "train-00119",
+        "train-00378",
+        "train-00038",
+        "train-00013"
+      ],
+      "training_indices": [
+        219,
+        89,
+        274,
+        158,
+        119,
+        378,
+        38,
+        13
+      ],
+      "update_seed": 2425457263
+    },
+    {
+      "generation_seed": 3542612848,
+      "round": 13,
+      "task_ids": [
+        "train-00109",
+        "train-00214",
+        "train-00461",
+        "train-00386",
+        "train-00233",
+        "train-00242",
+        "train-00231",
+        "train-00251"
+      ],
+      "training_indices": [
+        109,
+        214,
+        461,
+        386,
+        233,
+        242,
+        231,
+        251
+      ],
+      "update_seed": 3246424000
+    },
+    {
+      "generation_seed": 1494774037,
+      "round": 14,
+      "task_ids": [
+        "train-00465",
+        "train-00487",
+        "train-00355",
+        "train-00006",
+        "train-00318",
+        "train-00485",
+        "train-00159",
+        "train-00183"
+      ],
+      "training_indices": [
+        465,
+        487,
+        355,
+        6,
+        318,
+        485,
+        159,
+        183
+      ],
+      "update_seed": 1413139247
+    },
+    {
+      "generation_seed": 616237356,
+      "round": 15,
+      "task_ids": [
+        "train-00207",
+        "train-00174",
+        "train-00507",
+        "train-00442",
+        "train-00399",
+        "train-00047",
+        "train-00486",
+        "train-00444"
+      ],
+      "training_indices": [
+        207,
+        174,
+        507,
+        442,
+        399,
+        47,
+        486,
+        444
+      ],
+      "update_seed": 121044949
+    },
+    {
+      "generation_seed": 3687199356,
+      "round": 16,
+      "task_ids": [
+        "train-00230",
+        "train-00133",
+        "train-00305",
+        "train-00185",
+        "train-00001",
+        "train-00454",
+        "train-00164",
+        "train-00321"
+      ],
+      "training_indices": [
+        230,
+        133,
+        305,
+        185,
+        1,
+        454,
+        164,
+        321
+      ],
+      "update_seed": 568454688
+    },
+    {
+      "generation_seed": 1015801027,
+      "round": 17,
+      "task_ids": [
+        "train-00479",
+        "train-00255",
+        "train-00041",
+        "train-00467",
+        "train-00382",
+        "train-00376",
+        "train-00042",
+        "train-00192"
+      ],
+      "training_indices": [
+        479,
+        255,
+        41,
+        467,
+        382,
+        376,
+        42,
+        192
+      ],
+      "update_seed": 3936080386
+    },
+    {
+      "generation_seed": 4288111320,
+      "round": 18,
+      "task_ids": [
+        "train-00080",
+        "train-00282",
+        "train-00162",
+        "train-00422",
+        "train-00302",
+        "train-00500",
+        "train-00167",
+        "train-00098"
+      ],
+      "training_indices": [
+        80,
+        282,
+        162,
+        422,
+        302,
+        500,
+        167,
+        98
+      ],
+      "update_seed": 3006855321
+    },
+    {
+      "generation_seed": 2080371029,
+      "round": 19,
+      "task_ids": [
+        "train-00029",
+        "train-00057",
+        "train-00110",
+        "train-00452",
+        "train-00168",
+        "train-00059",
+        "train-00216",
+        "train-00040"
+      ],
+      "training_indices": [
+        29,
+        57,
+        110,
+        452,
+        168,
+        59,
+        216,
+        40
+      ],
+      "update_seed": 1290523657
+    },
+    {
+      "generation_seed": 1505965379,
+      "round": 20,
+      "task_ids": [
+        "train-00268",
+        "train-00502",
+        "train-00496",
+        "train-00474",
+        "train-00206",
+        "train-00383",
+        "train-00181",
+        "train-00188"
+      ],
+      "training_indices": [
+        268,
+        502,
+        496,
+        474,
+        206,
+        383,
+        181,
+        188
+      ],
+      "update_seed": 316113964
+    },
+    {
+      "generation_seed": 453853926,
+      "round": 21,
+      "task_ids": [
+        "train-00120",
+        "train-00342",
+        "train-00344",
+        "train-00390",
+        "train-00079",
+        "train-00260",
+        "train-00453",
+        "train-00141"
+      ],
+      "training_indices": [
+        120,
+        342,
+        344,
+        390,
+        79,
+        260,
+        453,
+        141
+      ],
+      "update_seed": 1124334713
+    },
+    {
+      "generation_seed": 1817848660,
+      "round": 22,
+      "task_ids": [
+        "train-00226",
+        "train-00499",
+        "train-00368",
+        "train-00304",
+        "train-00094",
+        "train-00362",
+        "train-00493",
+        "train-00297"
+      ],
+      "training_indices": [
+        226,
+        499,
+        368,
+        304,
+        94,
+        362,
+        493,
+        297
+      ],
+      "update_seed": 1604792540
+    },
+    {
+      "generation_seed": 3649351373,
+      "round": 23,
+      "task_ids": [
+        "train-00270",
+        "train-00391",
+        "train-00358",
+        "train-00175",
+        "train-00495",
+        "train-00147",
+        "train-00223",
+        "train-00045"
+      ],
+      "training_indices": [
+        270,
+        391,
+        358,
+        175,
+        495,
+        147,
+        223,
+        45
+      ],
+      "update_seed": 1237856930
+    },
+    {
+      "generation_seed": 707552725,
+      "round": 24,
+      "task_ids": [
+        "train-00431",
+        "train-00406",
+        "train-00418",
+        "train-00428",
+        "train-00154",
+        "train-00019",
+        "train-00104",
+        "train-00035"
+      ],
+      "training_indices": [
+        431,
+        406,
+        418,
+        428,
+        154,
+        19,
+        104,
+        35
+      ],
+      "update_seed": 1540465944
+    },
+    {
+      "generation_seed": 38059061,
+      "round": 25,
+      "task_ids": [
+        "train-00050",
+        "train-00114",
+        "train-00066",
+        "train-00252",
+        "train-00037",
+        "train-00503",
+        "train-00478",
+        "train-00125"
+      ],
+      "training_indices": [
+        50,
+        114,
+        66,
+        252,
+        37,
+        503,
+        478,
+        125
+      ],
+      "update_seed": 3094370268
+    },
+    {
+      "generation_seed": 2725347658,
+      "round": 26,
+      "task_ids": [
+        "train-00115",
+        "train-00371",
+        "train-00130",
+        "train-00417",
+        "train-00412",
+        "train-00392",
+        "train-00295",
+        "train-00073"
+      ],
+      "training_indices": [
+        115,
+        371,
+        130,
+        417,
+        412,
+        392,
+        295,
+        73
+      ],
+      "update_seed": 1273020651
+    },
+    {
+      "generation_seed": 57617662,
+      "round": 27,
+      "task_ids": [
+        "train-00151",
+        "train-00370",
+        "train-00016",
+        "train-00364",
+        "train-00176",
+        "train-00309",
+        "train-00083",
+        "train-00123"
+      ],
+      "training_indices": [
+        151,
+        370,
+        16,
+        364,
+        176,
+        309,
+        83,
+        123
+      ],
+      "update_seed": 778306127
+    },
+    {
+      "generation_seed": 3635767188,
+      "round": 28,
+      "task_ids": [
+        "train-00426",
+        "train-00152",
+        "train-00144",
+        "train-00396",
+        "train-00504",
+        "train-00480",
+        "train-00349",
+        "train-00307"
+      ],
+      "training_indices": [
+        426,
+        152,
+        144,
+        396,
+        504,
+        480,
+        349,
+        307
+      ],
+      "update_seed": 2368822686
+    },
+    {
+      "generation_seed": 1267907741,
+      "round": 29,
+      "task_ids": [
+        "train-00240",
+        "train-00393",
+        "train-00169",
+        "train-00301",
+        "train-00065",
+        "train-00048",
+        "train-00448",
+        "train-00127"
+      ],
+      "training_indices": [
+        240,
+        393,
+        169,
+        301,
+        65,
+        48,
+        448,
+        127
+      ],
+      "update_seed": 3729657749
+    },
+    {
+      "generation_seed": 1986357353,
+      "round": 30,
+      "task_ids": [
+        "train-00208",
+        "train-00139",
+        "train-00423",
+        "train-00103",
+        "train-00023",
+        "train-00171",
+        "train-00201",
+        "train-00375"
+      ],
+      "training_indices": [
+        208,
+        139,
+        423,
+        103,
+        23,
+        171,
+        201,
+        375
+      ],
+      "update_seed": 3372271288
+    }
+  ],
+  "1379": [
+    {
+      "generation_seed": 2293653147,
+      "round": 1,
+      "task_ids": [
+        "train-00099",
+        "train-00390",
+        "train-00502",
+        "train-00282",
+        "train-00374",
+        "train-00096",
+        "train-00247",
+        "train-00015"
+      ],
+      "training_indices": [
+        99,
+        390,
+        502,
+        282,
+        374,
+        96,
+        247,
+        15
+      ],
+      "update_seed": 3591244629
+    },
+    {
+      "generation_seed": 1238380171,
+      "round": 2,
+      "task_ids": [
+        "train-00441",
+        "train-00078",
+        "train-00164",
+        "train-00141",
+        "train-00204",
+        "train-00347",
+        "train-00006",
+        "train-00165"
+      ],
+      "training_indices": [
+        441,
+        78,
+        164,
+        141,
+        204,
+        347,
+        6,
+        165
+      ],
+      "update_seed": 2333041060
+    },
+    {
+      "generation_seed": 559136520,
+      "round": 3,
+      "task_ids": [
+        "train-00424",
+        "train-00281",
+        "train-00468",
+        "train-00399",
+        "train-00311",
+        "train-00249",
+        "train-00494",
+        "train-00119"
+      ],
+      "training_indices": [
+        424,
+        281,
+        468,
+        399,
+        311,
+        249,
+        494,
+        119
+      ],
+      "update_seed": 475971645
+    },
+    {
+      "generation_seed": 4188531663,
+      "round": 4,
+      "task_ids": [
+        "train-00289",
+        "train-00179",
+        "train-00186",
+        "train-00413",
+        "train-00340",
+        "train-00430",
+        "train-00385",
+        "train-00382"
+      ],
+      "training_indices": [
+        289,
+        179,
+        186,
+        413,
+        340,
+        430,
+        385,
+        382
+      ],
+      "update_seed": 2485338159
+    },
+    {
+      "generation_seed": 3630500189,
+      "round": 5,
+      "task_ids": [
+        "train-00030",
+        "train-00307",
+        "train-00184",
+        "train-00214",
+        "train-00064",
+        "train-00391",
+        "train-00170",
+        "train-00138"
+      ],
+      "training_indices": [
+        30,
+        307,
+        184,
+        214,
+        64,
+        391,
+        170,
+        138
+      ],
+      "update_seed": 2522257177
+    },
+    {
+      "generation_seed": 1521774331,
+      "round": 6,
+      "task_ids": [
+        "train-00352",
+        "train-00196",
+        "train-00377",
+        "train-00305",
+        "train-00495",
+        "train-00244",
+        "train-00437",
+        "train-00470"
+      ],
+      "training_indices": [
+        352,
+        196,
+        377,
+        305,
+        495,
+        244,
+        437,
+        470
+      ],
+      "update_seed": 500203350
+    },
+    {
+      "generation_seed": 239230985,
+      "round": 7,
+      "task_ids": [
+        "train-00223",
+        "train-00351",
+        "train-00009",
+        "train-00003",
+        "train-00317",
+        "train-00476",
+        "train-00488",
+        "train-00145"
+      ],
+      "training_indices": [
+        223,
+        351,
+        9,
+        3,
+        317,
+        476,
+        488,
+        145
+      ],
+      "update_seed": 1839815339
+    },
+    {
+      "generation_seed": 863061339,
+      "round": 8,
+      "task_ids": [
+        "train-00415",
+        "train-00285",
+        "train-00478",
+        "train-00302",
+        "train-00395",
+        "train-00315",
+        "train-00446",
+        "train-00224"
+      ],
+      "training_indices": [
+        415,
+        285,
+        478,
+        302,
+        395,
+        315,
+        446,
+        224
+      ],
+      "update_seed": 1785144522
+    },
+    {
+      "generation_seed": 3017208028,
+      "round": 9,
+      "task_ids": [
+        "train-00254",
+        "train-00487",
+        "train-00013",
+        "train-00279",
+        "train-00049",
+        "train-00218",
+        "train-00192",
+        "train-00329"
+      ],
+      "training_indices": [
+        254,
+        487,
+        13,
+        279,
+        49,
+        218,
+        192,
+        329
+      ],
+      "update_seed": 742249219
+    },
+    {
+      "generation_seed": 4052886476,
+      "round": 10,
+      "task_ids": [
+        "train-00125",
+        "train-00396",
+        "train-00354",
+        "train-00047",
+        "train-00252",
+        "train-00172",
+        "train-00174",
+        "train-00484"
+      ],
+      "training_indices": [
+        125,
+        396,
+        354,
+        47,
+        252,
+        172,
+        174,
+        484
+      ],
+      "update_seed": 2716345464
+    },
+    {
+      "generation_seed": 734941870,
+      "round": 11,
+      "task_ids": [
+        "train-00381",
+        "train-00042",
+        "train-00461",
+        "train-00510",
+        "train-00256",
+        "train-00007",
+        "train-00108",
+        "train-00440"
+      ],
+      "training_indices": [
+        381,
+        42,
+        461,
+        510,
+        256,
+        7,
+        108,
+        440
+      ],
+      "update_seed": 1559802118
+    },
+    {
+      "generation_seed": 4055600964,
+      "round": 12,
+      "task_ids": [
+        "train-00200",
+        "train-00056",
+        "train-00198",
+        "train-00353",
+        "train-00054",
+        "train-00213",
+        "train-00303",
+        "train-00105"
+      ],
+      "training_indices": [
+        200,
+        56,
+        198,
+        353,
+        54,
+        213,
+        303,
+        105
+      ],
+      "update_seed": 2761322371
+    },
+    {
+      "generation_seed": 1951222904,
+      "round": 13,
+      "task_ids": [
+        "train-00241",
+        "train-00272",
+        "train-00207",
+        "train-00209",
+        "train-00240",
+        "train-00181",
+        "train-00169",
+        "train-00422"
+      ],
+      "training_indices": [
+        241,
+        272,
+        207,
+        209,
+        240,
+        181,
+        169,
+        422
+      ],
+      "update_seed": 3215903273
+    },
+    {
+      "generation_seed": 4017791691,
+      "round": 14,
+      "task_ids": [
+        "train-00151",
+        "train-00319",
+        "train-00023",
+        "train-00356",
+        "train-00091",
+        "train-00425",
+        "train-00163",
+        "train-00449"
+      ],
+      "training_indices": [
+        151,
+        319,
+        23,
+        356,
+        91,
+        425,
+        163,
+        449
+      ],
+      "update_seed": 475693319
+    },
+    {
+      "generation_seed": 3109347816,
+      "round": 15,
+      "task_ids": [
+        "train-00008",
+        "train-00364",
+        "train-00398",
+        "train-00067",
+        "train-00068",
+        "train-00238",
+        "train-00270",
+        "train-00129"
+      ],
+      "training_indices": [
+        8,
+        364,
+        398,
+        67,
+        68,
+        238,
+        270,
+        129
+      ],
+      "update_seed": 1827444131
+    },
+    {
+      "generation_seed": 1261594255,
+      "round": 16,
+      "task_ids": [
+        "train-00250",
+        "train-00388",
+        "train-00473",
+        "train-00024",
+        "train-00157",
+        "train-00365",
+        "train-00280",
+        "train-00041"
+      ],
+      "training_indices": [
+        250,
+        388,
+        473,
+        24,
+        157,
+        365,
+        280,
+        41
+      ],
+      "update_seed": 3382687639
+    },
+    {
+      "generation_seed": 2305564776,
+      "round": 17,
+      "task_ids": [
+        "train-00229",
+        "train-00158",
+        "train-00269",
+        "train-00261",
+        "train-00292",
+        "train-00043",
+        "train-00412",
+        "train-00237"
+      ],
+      "training_indices": [
+        229,
+        158,
+        269,
+        261,
+        292,
+        43,
+        412,
+        237
+      ],
+      "update_seed": 2069963974
+    },
+    {
+      "generation_seed": 651344209,
+      "round": 18,
+      "task_ids": [
+        "train-00431",
+        "train-00322",
+        "train-00316",
+        "train-00029",
+        "train-00367",
+        "train-00432",
+        "train-00120",
+        "train-00134"
+      ],
+      "training_indices": [
+        431,
+        322,
+        316,
+        29,
+        367,
+        432,
+        120,
+        134
+      ],
+      "update_seed": 3479608267
+    },
+    {
+      "generation_seed": 1707355384,
+      "round": 19,
+      "task_ids": [
+        "train-00503",
+        "train-00236",
+        "train-00206",
+        "train-00171",
+        "train-00469",
+        "train-00308",
+        "train-00400",
+        "train-00183"
+      ],
+      "training_indices": [
+        503,
+        236,
+        206,
+        171,
+        469,
+        308,
+        400,
+        183
+      ],
+      "update_seed": 1986341461
+    },
+    {
+      "generation_seed": 1183169333,
+      "round": 20,
+      "task_ids": [
+        "train-00199",
+        "train-00156",
+        "train-00191",
+        "train-00491",
+        "train-00265",
+        "train-00444",
+        "train-00485",
+        "train-00334"
+      ],
+      "training_indices": [
+        199,
+        156,
+        191,
+        491,
+        265,
+        444,
+        485,
+        334
+      ],
+      "update_seed": 4104254619
+    },
+    {
+      "generation_seed": 3743604005,
+      "round": 21,
+      "task_ids": [
+        "train-00466",
+        "train-00034",
+        "train-00052",
+        "train-00048",
+        "train-00373",
+        "train-00278",
+        "train-00274",
+        "train-00039"
+      ],
+      "training_indices": [
+        466,
+        34,
+        52,
+        48,
+        373,
+        278,
+        274,
+        39
+      ],
+      "update_seed": 3778279188
+    },
+    {
+      "generation_seed": 2620951895,
+      "round": 22,
+      "task_ids": [
+        "train-00384",
+        "train-00231",
+        "train-00454",
+        "train-00012",
+        "train-00226",
+        "train-00018",
+        "train-00366",
+        "train-00251"
+      ],
+      "training_indices": [
+        384,
+        231,
+        454,
+        12,
+        226,
+        18,
+        366,
+        251
+      ],
+      "update_seed": 1093767445
+    },
+    {
+      "generation_seed": 1921389035,
+      "round": 23,
+      "task_ids": [
+        "train-00472",
+        "train-00027",
+        "train-00103",
+        "train-00486",
+        "train-00479",
+        "train-00016",
+        "train-00296",
+        "train-00436"
+      ],
+      "training_indices": [
+        472,
+        27,
+        103,
+        486,
+        479,
+        16,
+        296,
+        436
+      ],
+      "update_seed": 2136736317
+    },
+    {
+      "generation_seed": 4238060541,
+      "round": 24,
+      "task_ids": [
+        "train-00505",
+        "train-00445",
+        "train-00345",
+        "train-00178",
+        "train-00001",
+        "train-00101",
+        "train-00168",
+        "train-00355"
+      ],
+      "training_indices": [
+        505,
+        445,
+        345,
+        178,
+        1,
+        101,
+        168,
+        355
+      ],
+      "update_seed": 4001739728
+    },
+    {
+      "generation_seed": 3730083942,
+      "round": 25,
+      "task_ids": [
+        "train-00144",
+        "train-00124",
+        "train-00102",
+        "train-00323",
+        "train-00032",
+        "train-00420",
+        "train-00434",
+        "train-00127"
+      ],
+      "training_indices": [
+        144,
+        124,
+        102,
+        323,
+        32,
+        420,
+        434,
+        127
+      ],
+      "update_seed": 11948436
+    },
+    {
+      "generation_seed": 4021487782,
+      "round": 26,
+      "task_ids": [
+        "train-00458",
+        "train-00205",
+        "train-00106",
+        "train-00139",
+        "train-00104",
+        "train-00161",
+        "train-00130",
+        "train-00242"
+      ],
+      "training_indices": [
+        458,
+        205,
+        106,
+        139,
+        104,
+        161,
+        130,
+        242
+      ],
+      "update_seed": 1951683505
+    },
+    {
+      "generation_seed": 1025382899,
+      "round": 27,
+      "task_ids": [
+        "train-00232",
+        "train-00371",
+        "train-00474",
+        "train-00443",
+        "train-00070",
+        "train-00057",
+        "train-00220",
+        "train-00462"
+      ],
+      "training_indices": [
+        232,
+        371,
+        474,
+        443,
+        70,
+        57,
+        220,
+        462
+      ],
+      "update_seed": 1093166337
+    },
+    {
+      "generation_seed": 905302738,
+      "round": 28,
+      "task_ids": [
+        "train-00095",
+        "train-00456",
+        "train-00325",
+        "train-00499",
+        "train-00360",
+        "train-00276",
+        "train-00086",
+        "train-00167"
+      ],
+      "training_indices": [
+        95,
+        456,
+        325,
+        499,
+        360,
+        276,
+        86,
+        167
+      ],
+      "update_seed": 1867396106
+    },
+    {
+      "generation_seed": 2169698565,
+      "round": 29,
+      "task_ids": [
+        "train-00324",
+        "train-00075",
+        "train-00065",
+        "train-00038",
+        "train-00014",
+        "train-00162",
+        "train-00155",
+        "train-00212"
+      ],
+      "training_indices": [
+        324,
+        75,
+        65,
+        38,
+        14,
+        162,
+        155,
+        212
+      ],
+      "update_seed": 3229599522
+    },
+    {
+      "generation_seed": 689697383,
+      "round": 30,
+      "task_ids": [
+        "train-00085",
+        "train-00482",
+        "train-00498",
+        "train-00416",
+        "train-00093",
+        "train-00021",
+        "train-00203",
+        "train-00284"
+      ],
+      "training_indices": [
+        85,
+        482,
+        498,
+        416,
+        93,
+        21,
+        203,
+        284
+      ],
+      "update_seed": 3150374136
+    }
+  ]
+}

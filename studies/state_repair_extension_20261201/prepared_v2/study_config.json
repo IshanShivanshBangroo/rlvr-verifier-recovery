@@ -1,0 +1,117 @@
+{
+  "arms": {
+    "clean_keep": {
+      "optimizer": "keep",
+      "source": "clean/final.pt",
+      "source_round": 65
+    },
+    "clean_reset": {
+      "optimizer": "reset",
+      "source": "clean/final.pt",
+      "source_round": 65
+    },
+    "faulty_keep": {
+      "optimizer": "keep",
+      "source": "never_fixed/final.pt",
+      "source_round": 65
+    },
+    "faulty_reset": {
+      "optimizer": "reset",
+      "source": "never_fixed/final.pt",
+      "source_round": 65
+    },
+    "rewind_reset": {
+      "optimizer": "reset",
+      "source": "pre_fault.pt",
+      "source_round": 5
+    }
+  },
+  "bootstrap_resamples": 19999,
+  "bootstrap_seed": 2026120201,
+  "branches": [
+    "faulty_keep",
+    "faulty_reset",
+    "clean_keep",
+    "clean_reset",
+    "rewind_reset"
+  ],
+  "design_status": "prospective_conditional_component_intervention",
+  "eval_generation_batch_size": 128,
+  "evaluation_rounds_addition": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "evaluation_rounds_subtraction": [
+    0,
+    30
+  ],
+  "heldout_per_task": 512,
+  "holdout_seed": 2026120203,
+  "learning_rate": 0.0001,
+  "master_schedule_seed": 2026120200,
+  "new_training_histories": false,
+  "no_result_dependent_stopping": true,
+  "original_training_config": {
+    "branches": [
+      "clean",
+      "never_fixed",
+      "continue",
+      "rollback",
+      "random"
+    ],
+    "checkpoint_every": 10,
+    "clean_steps": 5,
+    "compact_checkpoints": true,
+    "data": {
+      "dev_n": 32,
+      "screen_n": 128,
+      "seed": 871032,
+      "test_n": 2048,
+      "train_n": 512
+    },
+    "development_gate_path": "/content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/gate.json",
+    "device": "cuda",
+    "eval_every": 10,
+    "eval_generation_batch_size": 16,
+    "eval_limit": null,
+    "eval_max_new_tokens": 32,
+    "fault_steps": 30,
+    "generation_batch_size": 4,
+    "group_size": 8,
+    "learning_rate": 0.0001,
+    "lora_rank": 8,
+    "max_new_tokens": 32,
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "prompt_style": "fewshot",
+    "prompts_per_step": 8,
+    "protocol_path": "/content/rlvr-recovery-followup/results/prepared_t4_recovery/frozen/protocol.md",
+    "protocol_sha256": "f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee",
+    "recovery_steps": 30,
+    "resume_every": 5,
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "screen_samples": 8,
+    "screen_threshold": 7,
+    "seeds": [
+      1173,
+      1271,
+      1379
+    ],
+    "stage": "research",
+    "update_microbatch_size": 1
+  },
+  "primary": "faulty_reset_minus_faulty_keep_strict_addition_at_30",
+  "qualification": "after freeze; old development prompts only; one discarded full training round; no fresh holdout",
+  "reward_mode": "clean",
+  "rounds": 30,
+  "scheduler": "new constant multiplier 1.0 in every arm",
+  "scope": "Three existing selected source histories; question sampling uncertainty conditional on these histories.",
+  "seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "study": "state_repair_extension_20261201_v2",
+  "subtraction_bootstrap_seed": 2026120202
+}

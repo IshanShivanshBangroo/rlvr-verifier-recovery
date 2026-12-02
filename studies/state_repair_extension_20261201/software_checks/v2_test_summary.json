@@ -1,0 +1,12 @@
+{
+  "scope": "Synthetic software fixtures; no model execution",
+  "tests_passed": 9,
+  "test_seconds": 23.878,
+  "source_sha256": "4032a190929c55abe4f46037078dd6d1ddea5ec21d3c4fb5c43479841444fff8",
+  "scientific_inputs_same_as_v1": [
+    "holdout.json",
+    "future_schedule.json",
+    "excluded_operand_pairs.json",
+    "source_checkpoint_identity.json"
+  ]
+}

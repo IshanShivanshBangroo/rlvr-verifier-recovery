@@ -1,0 +1,122 @@
+{
+  "1173/clean_keep": {
+    "bytes": 6620153,
+    "optimizer": "keep",
+    "path": "seed_1173/checkpoints/clean/final.pt",
+    "sha256": "aa2580186a0d4763ad2afa96735cd7d92f2cd28bf3eff6a88c6af01c1cae9c77",
+    "source": "clean/final.pt",
+    "source_round": 65
+  },
+  "1173/clean_reset": {
+    "bytes": 6620153,
+    "optimizer": "reset",
+    "path": "seed_1173/checkpoints/clean/final.pt",
+    "sha256": "aa2580186a0d4763ad2afa96735cd7d92f2cd28bf3eff6a88c6af01c1cae9c77",
+    "source": "clean/final.pt",
+    "source_round": 65
+  },
+  "1173/faulty_keep": {
+    "bytes": 6620153,
+    "optimizer": "keep",
+    "path": "seed_1173/checkpoints/never_fixed/final.pt",
+    "sha256": "e02972547f5ce275a7f2610f2d5664c34fb5038f09c68968c1c482ba89d71a0d",
+    "source": "never_fixed/final.pt",
+    "source_round": 65
+  },
+  "1173/faulty_reset": {
+    "bytes": 6620153,
+    "optimizer": "reset",
+    "path": "seed_1173/checkpoints/never_fixed/final.pt",
+    "sha256": "e02972547f5ce275a7f2610f2d5664c34fb5038f09c68968c1c482ba89d71a0d",
+    "source": "never_fixed/final.pt",
+    "source_round": 65
+  },
+  "1173/rewind_reset": {
+    "bytes": 6620217,
+    "optimizer": "reset",
+    "path": "seed_1173/checkpoints/pre_fault.pt",
+    "sha256": "e9422d6ee786394f87801d769e57bae7a777c3c539420d6d0ead250569505642",
+    "source": "pre_fault.pt",
+    "source_round": 5
+  },
+  "1271/clean_keep": {
+    "bytes": 6620281,
+    "optimizer": "keep",
+    "path": "seed_1271/checkpoints/clean/final.pt",
+    "sha256": "5c6b0004702bad2364a12025b62f221d3a4dd25d5761639290ab0b78b195ea87",
+    "source": "clean/final.pt",
+    "source_round": 65
+  },
+  "1271/clean_reset": {
+    "bytes": 6620281,
+    "optimizer": "reset",
+    "path": "seed_1271/checkpoints/clean/final.pt",
+    "sha256": "5c6b0004702bad2364a12025b62f221d3a4dd25d5761639290ab0b78b195ea87",
+    "source": "clean/final.pt",
+    "source_round": 65
+  },
+  "1271/faulty_keep": {
+    "bytes": 6620281,
+    "optimizer": "keep",
+    "path": "seed_1271/checkpoints/never_fixed/final.pt",
+    "sha256": "f37fe885f16859d85e280a5e47df9d6a6122a03d882fe011a4270a0e33695c35",
+    "source": "never_fixed/final.pt",
+    "source_round": 65
+  },
+  "1271/faulty_reset": {
+    "bytes": 6620281,
+    "optimizer": "reset",
+    "path": "seed_1271/checkpoints/never_fixed/final.pt",
+    "sha256": "f37fe885f16859d85e280a5e47df9d6a6122a03d882fe011a4270a0e33695c35",
+    "source": "never_fixed/final.pt",
+    "source_round": 65
+  },
+  "1271/rewind_reset": {
+    "bytes": 6620281,
+    "optimizer": "reset",
+    "path": "seed_1271/checkpoints/pre_fault.pt",
+    "sha256": "f286e826a7824e2a1500daad0414ffef9c71e33704b2082b2c17b394100f6fdc",
+    "source": "pre_fault.pt",
+    "source_round": 5
+  },
+  "1379/clean_keep": {
+    "bytes": 6620281,
+    "optimizer": "keep",
+    "path": "seed_1379/checkpoints/clean/final.pt",
+    "sha256": "ffc9f587832dc16ec6fd7eae83ab6051cd6b7a34b746b08747b319cb026fcfe0",
+    "source": "clean/final.pt",
+    "source_round": 65
+  },
+  "1379/clean_reset": {
+    "bytes": 6620281,
+    "optimizer": "reset",
+    "path": "seed_1379/checkpoints/clean/final.pt",
+    "sha256": "ffc9f587832dc16ec6fd7eae83ab6051cd6b7a34b746b08747b319cb026fcfe0",
+    "source": "clean/final.pt",
+    "source_round": 65
+  },
+  "1379/faulty_keep": {
+    "bytes": 6620281,
+    "optimizer": "keep",
+    "path": "seed_1379/checkpoints/never_fixed/final.pt",
+    "sha256": "f3407bc4b3342a50f00d880b600ae621fc4095c42cbd887247f6e83d17f72888",
+    "source": "never_fixed/final.pt",
+    "source_round": 65
+  },
+  "1379/faulty_reset": {
+    "bytes": 6620281,
+    "optimizer": "reset",
+    "path": "seed_1379/checkpoints/never_fixed/final.pt",
+    "sha256": "f3407bc4b3342a50f00d880b600ae621fc4095c42cbd887247f6e83d17f72888",
+    "source": "never_fixed/final.pt",
+    "source_round": 65
+  },
+  "1379/rewind_reset": {
+    "bytes": 6620281,
+    "optimizer": "reset",
+    "path": "seed_1379/checkpoints/pre_fault.pt",
+    "sha256": "21fb01ba24f4f513985dbc3aafcee68ecbc6ba6b6631a47f3eb32487ed777070",
+    "source": "pre_fault.pt",
+    "source_round": 5
+  }
+}

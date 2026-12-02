@@ -1,0 +1,86 @@
+{
+  "amendment": "Evaluation batch128; all scientific inputs and training settings unchanged",
+  "config_sha256": "832aecc04c7070049703d4ab256750347d388684afa0dcf73e7d6121a1fabe6b",
+  "core_source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "created_utc": "2026-12-02T02:35:43.422557+00:00",
+  "excluded_operand_pairs": 10799,
+  "exclusions_sha256": "144c88cc2834ea1b4a3e040f28f4d2dc837142cba746c935c878a7a36d1246bb",
+  "fresh_holdout_calls_before_freeze": 0,
+  "holdout_sha256": "782c0bb7da3d0a74bfb6f6add49be3001526c396d4ff6220972382aed8fa2bc5",
+  "identity_sha256": "a5c20a94cb331b0e643ee2d7dfbcfb786b84991ab30069f191706696a6026af6",
+  "prior_holdout_sha256": "6315d8c8cf997a3086b39c2d8a8e34096766588a100b313250e06bba0fd7107a",
+  "prior_late_freeze_sha256": "a0eb806f8d3cc9dd4a098d8a7eeadea0b0f022f59d517cb7a08d94b63b3c0f79",
+  "prior_qualification_discarded_optimizer_updates": 1,
+  "prior_qualification_old_development_greedy_responses": 32,
+  "prior_qualification_old_development_sampled_responses": 64,
+  "prior_qualification_provenance": "Reported by the supervising Colab execution; receipt preserved with v1; amendment motivated only by runtime and memory",
+  "schedule_sha256": "5f74d4987449c139376ce4d2838c7eebe85f1cc68665fa21317e7edc8f8c4bea",
+  "source_files": {
+    "config.json": {
+      "bytes": 1207,
+      "sha256": "5fa35e2c8c95049bf9240d727728135c491f1f617ff26deb99c4d3f0963b5638"
+    },
+    "manifest.json": {
+      "bytes": 8212,
+      "sha256": "c05b89ae61a08c62cc3e40faf14980b9a225c0c42ebee42db64f26517e4a55b1"
+    },
+    "seed_1173/checkpoints/clean/final.pt": {
+      "bytes": 6620153,
+      "sha256": "aa2580186a0d4763ad2afa96735cd7d92f2cd28bf3eff6a88c6af01c1cae9c77"
+    },
+    "seed_1173/checkpoints/never_fixed/final.pt": {
+      "bytes": 6620153,
+      "sha256": "e02972547f5ce275a7f2610f2d5664c34fb5038f09c68968c1c482ba89d71a0d"
+    },
+    "seed_1173/checkpoints/pre_fault.pt": {
+      "bytes": 6620217,
+      "sha256": "e9422d6ee786394f87801d769e57bae7a777c3c539420d6d0ead250569505642"
+    },
+    "seed_1271/checkpoints/clean/final.pt": {
+      "bytes": 6620281,
+      "sha256": "5c6b0004702bad2364a12025b62f221d3a4dd25d5761639290ab0b78b195ea87"
+    },
+    "seed_1271/checkpoints/never_fixed/final.pt": {
+      "bytes": 6620281,
+      "sha256": "f37fe885f16859d85e280a5e47df9d6a6122a03d882fe011a4270a0e33695c35"
+    },
+    "seed_1271/checkpoints/pre_fault.pt": {
+      "bytes": 6620281,
+      "sha256": "f286e826a7824e2a1500daad0414ffef9c71e33704b2082b2c17b394100f6fdc"
+    },
+    "seed_1379/checkpoints/clean/final.pt": {
+      "bytes": 6620281,
+      "sha256": "ffc9f587832dc16ec6fd7eae83ab6051cd6b7a34b746b08747b319cb026fcfe0"
+    },
+    "seed_1379/checkpoints/never_fixed/final.pt": {
+      "bytes": 6620281,
+      "sha256": "f3407bc4b3342a50f00d880b600ae621fc4095c42cbd887247f6e83d17f72888"
+    },
+    "seed_1379/checkpoints/pre_fault.pt": {
+      "bytes": 6620281,
+      "sha256": "21fb01ba24f4f513985dbc3aafcee68ecbc6ba6b6631a47f3eb32487ed777070"
+    },
+    "splits.json": {
+      "bytes": 1116263,
+      "sha256": "f7fa024e7a6d5a8bf977fef1be5cdccd0545dd8f371ab71a7460653bb120174a"
+    }
+  },
+  "source_hashes": {
+    "README.md": "8d9774a2c02e2442a884f06519521a462b2c9cc94dce825558bbdcbae34a51e8",
+    "analyze_component_repair.py": "9a3cd0afd04be7554be2c93cb00a639b18f011c6755337f4f492746366f99f01",
+    "audit_component_repair.py": "e88832414653e7ca2dadd209fcbb897e0db8261b7262424278de46c20ff04e5e",
+    "launch_colab.py": "4589b858576084c2e54de84591714108347e6e45cbb8f652a8ede177174b0a98",
+    "prepare_component_repair.py": "9137d8874d6a82a20c7efd955bc9ef97ede2d065564573c40c9ebfcf947c5588",
+    "protocol.md": "042b97a5720b3295fd4bc95b84050832e76e98f4eebc82018269a899b0f907a5",
+    "run_component_repair.py": "7a9ea3c3d2d2834363b351cc2cb1c8d1eba2f6e456b5f19b34678d2b4cf53349",
+    "test_component_audit.py": "4032a190929c55abe4f46037078dd6d1ddea5ec21d3c4fb5c43479841444fff8"
+  },
+  "supersedes_freeze_sha256": "3d64971fd89088a9a6edc738797d6db45ce26d4619199afa45a9d002196d6402"
+}
