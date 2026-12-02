@@ -18,6 +18,7 @@ Start with these records when continuing work.
 - [Completed late-study execution record](ACTIVE_LATE_REPAIR_20261201.md)
 - [Late-study tables, figures and notebook](../studies/late_repair_20261201/completed/README.md)
 - [Publication assessment and separate extension plan](../studies/late_repair_20261201/completed/reproduction/PUBLICATION_ASSESSMENT.md)
+- [Final numerical and research-gap review](FINAL_RIGOR_REVIEW_20261201.md)
 - [Late delivery record](../studies/late_repair_20261201/completed_delivery/DELIVERY_STATUS.md)
 - [Raw-evidence archive guide](EVIDENCE_ARCHIVES.md)
 
