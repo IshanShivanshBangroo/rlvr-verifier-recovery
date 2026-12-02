@@ -1,0 +1,29 @@
+{
+  "amended_utc": "2026-12-02T06:56:05.769712+00:00",
+  "change": "Replace private absolute input locator keys with unambiguous archive/study identifiers and correct prose spacing. Content hash values, scientific questions, histories, schedules, rewards and predictor settings are unchanged. Rebind the affected metadata and documentation files.",
+  "fresh_model_calls": 0,
+  "original_metadata_records": [
+    {
+      "original_bytes": 4223,
+      "original_sha256": "5c41452e27908d16a9f561dccdc14748f120689511b47673c4bc9ae75e76fd57",
+      "record": "FREEZE.json"
+    },
+    {
+      "original_bytes": 2683,
+      "original_sha256": "fb3ed53d867875d48a0353951eb5e1280bd521cba34762d4034e59f3ac8372c8",
+      "record": "history/INITIAL_FREEZE.json"
+    },
+    {
+      "original_bytes": 3657,
+      "original_sha256": "65904fff3ebf7e2b14c74a6cddf38bb130d51d10b7216b0d538e51d73d8982ff",
+      "record": "history/PACKAGING_FREEZE.json"
+    },
+    {
+      "original_bytes": 3966,
+      "original_sha256": "668c7fc3df77ae679106358dff13b656bfdb31cc7f638354df65413a6564f95b",
+      "record": "history/PRE_BUNDLE_DOCS_FREEZE.json"
+    }
+  ],
+  "originals_preserved_separately": true,
+  "prior_freeze_sha256": "5c41452e27908d16a9f561dccdc14748f120689511b47673c4bc9ae75e76fd57"
+}

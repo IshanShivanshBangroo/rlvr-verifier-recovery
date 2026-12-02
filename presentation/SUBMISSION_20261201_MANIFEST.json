@@ -17,8 +17,8 @@
     },
     {
       "name": "RLVR_Research_Poster_Editable_Package.zip",
-      "size": 386968,
-      "sha256": "b140f531268707d462b8f2ca47c18e4fbfc74aef1cbfa14812c4e94cdabcab48",
+      "size": 387012,
+      "sha256": "8e5f955673b102c873a03a04430f4a61f773c8c31d1e94ff552ca53aab1d646f",
       "url": "https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/editable-poster-package.zip"
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "name": "RLVR_Final_Submission_Package.zip",
-      "size": 1233246,
-      "sha256": "9f1c761d19c72705a36e4211b630b21e2d009e152474f8db57079cf94d8abdf7",
+      "size": 1233229,
+      "sha256": "1c6c04baaa45918477ca35c25bfa06f42dd63d4ec6e314fddae4a85a110a3829",
       "url": "https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/presentation-package.zip"
     }
   ],

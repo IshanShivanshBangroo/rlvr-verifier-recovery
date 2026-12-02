@@ -1,0 +1,415 @@
+{
+  "all_descendants_share_history_split": true,
+  "diagnostic_questions_per_history": 256,
+  "endpoint": "strict_addition_accuracy",
+  "endpoint_questions_per_history": 1024,
+  "feature_schema": [
+    "current_strict_accuracy",
+    "current_minus_prefault_accuracy",
+    "old_verifier_minus_exact_acceptance",
+    "format_failure_rate",
+    "exposure_rounds"
+  ],
+  "forbidden_old_seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "future_rounds": 30,
+  "histories": [
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_00",
+      "initialization_seed": 2916914822,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_00",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_01",
+      "initialization_seed": 3800522360,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_01",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_02",
+      "initialization_seed": 2759521544,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_02",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_03",
+      "initialization_seed": 3704666482,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_03",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_04",
+      "initialization_seed": 711969140,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_04",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_05",
+      "initialization_seed": 3079054244,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_05",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_06",
+      "initialization_seed": 2679716866,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_06",
+      "split": "test"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_07",
+      "initialization_seed": 914968279,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_07",
+      "split": "test"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_30_08",
+      "initialization_seed": 2758727826,
+      "root_lineage_id": "new_relative_underestimate_10pct_30_08",
+      "split": "test"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_00",
+      "initialization_seed": 1278395895,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_00",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_01",
+      "initialization_seed": 2575578770,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_01",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_02",
+      "initialization_seed": 2600003543,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_02",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_03",
+      "initialization_seed": 802036542,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_03",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_04",
+      "initialization_seed": 915288703,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_04",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_05",
+      "initialization_seed": 4176100958,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_05",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_06",
+      "initialization_seed": 2207753911,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_06",
+      "split": "test"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_07",
+      "initialization_seed": 2686502702,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_07",
+      "split": "test"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "relative_underestimate_10pct",
+      "history_id": "new_relative_underestimate_10pct_60_08",
+      "initialization_seed": 2552283830,
+      "root_lineage_id": "new_relative_underestimate_10pct_60_08",
+      "split": "test"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_00",
+      "initialization_seed": 3579581076,
+      "root_lineage_id": "new_integer_part_equal_30_00",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_01",
+      "initialization_seed": 1720203767,
+      "root_lineage_id": "new_integer_part_equal_30_01",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_02",
+      "initialization_seed": 1583919105,
+      "root_lineage_id": "new_integer_part_equal_30_02",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_03",
+      "initialization_seed": 2827192247,
+      "root_lineage_id": "new_integer_part_equal_30_03",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_04",
+      "initialization_seed": 2405555800,
+      "root_lineage_id": "new_integer_part_equal_30_04",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_05",
+      "initialization_seed": 1197153703,
+      "root_lineage_id": "new_integer_part_equal_30_05",
+      "split": "development"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_06",
+      "initialization_seed": 2385506591,
+      "root_lineage_id": "new_integer_part_equal_30_06",
+      "split": "test"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_07",
+      "initialization_seed": 645886138,
+      "root_lineage_id": "new_integer_part_equal_30_07",
+      "split": "test"
+    },
+    {
+      "discovery_round": 35,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 30,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_30_08",
+      "initialization_seed": 3785971712,
+      "root_lineage_id": "new_integer_part_equal_30_08",
+      "split": "test"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_00",
+      "initialization_seed": 1631331143,
+      "root_lineage_id": "new_integer_part_equal_60_00",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_01",
+      "initialization_seed": 3073947494,
+      "root_lineage_id": "new_integer_part_equal_60_01",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_02",
+      "initialization_seed": 3657797500,
+      "root_lineage_id": "new_integer_part_equal_60_02",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_03",
+      "initialization_seed": 1322018096,
+      "root_lineage_id": "new_integer_part_equal_60_03",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_04",
+      "initialization_seed": 1161304038,
+      "root_lineage_id": "new_integer_part_equal_60_04",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_05",
+      "initialization_seed": 3181166698,
+      "root_lineage_id": "new_integer_part_equal_60_05",
+      "split": "development"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_06",
+      "initialization_seed": 1202263076,
+      "root_lineage_id": "new_integer_part_equal_60_06",
+      "split": "test"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_07",
+      "initialization_seed": 645771940,
+      "root_lineage_id": "new_integer_part_equal_60_07",
+      "split": "test"
+    },
+    {
+      "discovery_round": 65,
+      "execution_status": "planned_not_executed",
+      "exposure_rounds": 60,
+      "fault": "integer_part_equal",
+      "history_id": "new_integer_part_equal_60_08",
+      "initialization_seed": 3110471209,
+      "root_lineage_id": "new_integer_part_equal_60_08",
+      "split": "test"
+    }
+  ],
+  "kind": "planned_new_history_registry",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "preexecution_feature_decision": "Accepted-wrong rate is audit-only: it equals old-verifier minus exact acceptance for these faults and is excluded from model inputs.",
+  "prefault_rounds": 5,
+  "primary_arms": [
+    "continue",
+    "controlled_rollback",
+    "faulty_reset",
+    "clean"
+  ],
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "ridge_penalty": 1.0,
+  "schema_version": 1,
+  "scope": "One model, two specified verifier faults, two exposure durations; no result yet.",
+  "status": "planned_not_executed",
+  "target": "controlled_rollback_minus_continue_after_30_future_rounds",
+  "test_outcomes_must_remain_sealed_until_prediction": true,
+  "threshold_baseline": {
+    "feature": "current_minus_prefault_accuracy",
+    "grid": [
+      -1,
+      -0.5,
+      -0.25,
+      -0.1,
+      -0.05,
+      0,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "rule": "rollback when feature is strictly below threshold; select highest development policy accuracy, first grid value on ties"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "observed_date": "2026-12-02",
+  "gpu_status": "existing_colab_reported_no_available_gpu_backend",
+  "fresh_scientific_model_calls": 0,
+  "latest_matched_preparation": "prepared_matched_v4",
+  "prior_matched_preparations": "Historical freeze records preserve pre-inference versions; the hosted bundle contains the latest inputs. Training schedules are unchanged, and v4 binds the primary precision amendment.",
+  "packages": {
+    "prepared_matched": {
+      "freeze_sha256": "b8338600424b0dd72486eb44e4e9fb5fe00cdb0644dce7624d5efe2147901876",
+      "status": "prepared_not_executed"
+    },
+    "prepared_matched_v2": {
+      "freeze_sha256": "79e3b1a4d1c7c4e2cb7c9b8fb9d1fdc2ef6a468accf5439c88c050b4dfb3f117",
+      "status": "prepared_not_executed"
+    },
+    "prepared_matched_v3": {
+      "freeze_sha256": "201812bc3ed14837597ff4e2dd5df73bb5c366bd0e76fd907cff088f4f6b9d6c",
+      "status": "prepared_not_executed"
+    },
+    "prepared_predictor": {
+      "freeze_sha256": "8b46abd2247bb17d5c7dd4b290db1945af3dd9e2d590850665719f98a6a50ff8",
+      "status": "prepared_not_executed"
+    },
+    "prepared_evaluation": {
+      "manifest_sha256": "11efe40d668b665593834d6b580325808a987b2182a9c63b5c30ae9dab9e3e0a",
+      "status": "prepared_not_executed"
+    },
+    "prepared_matched_v4": {
+      "freeze_sha256": "0c20e43bebbcd7a437523f2d88861f37f22b2b6aede96f9a3f6d7963890f644c",
+      "status": "prepared_not_executed"
+    },
+    "prepared_evaluation_v2": {
+      "manifest_sha256": "08a6c0544de469061729d4e19c32ba5840be161d032a36287ceb9bb56a4fed4d",
+      "status": "prepared_not_executed"
+    }
+  },
+  "latest_evaluation_preparation": "prepared_evaluation_v2",
+  "latest_predictor_preparation": "prepared_predictor",
+  "predictor_checkpoint_distribution": "Not bundled; verified original archive member must be materialized before qualification.",
+  "matched_evaluation_expected_responses": 39168,
+  "matched_primary_questions": 2048,
+  "historical_freeze_records_directory": "freeze_records",
+  "software_validation": {
+    "tests_run": 72,
+    "passed": 71,
+    "skipped": 1,
+    "seconds": 20.935,
+    "skipped_scope": "optional real-archive test; archive materialization separately passed against the preserved source",
+    "scientific_model_calls": 0
+  },
+  "metadata_amendment_validation": {
+    "retained_tests_passed": 14,
+    "evaluation_tests_passed": 20,
+    "frozen_input_checks": "passed",
+    "scientific_settings_and_protocol_hashes": "unchanged",
+    "model_calls": 0
+  }
+}

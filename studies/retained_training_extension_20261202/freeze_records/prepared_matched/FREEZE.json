@@ -1,0 +1,57 @@
+{
+  "config_sha256": "8a213f28e1609a172a109b97ddeefd84f6684971d53e8841a3adb547262c3658",
+  "core_source_hashes": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "created_utc": "2026-12-02T05:29:39.211292+00:00",
+  "fresh_study_model_calls_before_freeze": 0,
+  "known_prior_outcomes": true,
+  "schedule_sha256": "d6f35357f8dc407fea6231f7cf3ec687e5480b5183429060c07597fa87f8a20d",
+  "source_hashes": {
+    "protocol.md": "365da66cd39b1861bc1bdf94a1538e8e7c39e121aa82fde18bd4fd6d554f699b",
+    "run_retained.py": "daad847e0aebff4644c81bf2f578e86557bbcbf4c1caeaa8e3b56567d9f2b065"
+  },
+  "sources": {
+    "late/FREEZE.json": {
+      "bytes": 7222,
+      "sha256": "a0eb806f8d3cc9dd4a098d8a7eeadea0b0f022f59d517cb7a08d94b63b3c0f79"
+    },
+    "late/manifest.json": {
+      "bytes": 1427,
+      "sha256": "606f088e692f056d6a841535dbde517ae61de11be09a0805e13acf48fad19446"
+    },
+    "late/seed_1173/rollback/final.pt": {
+      "bytes": 6620153,
+      "sha256": "3f1aa41cd27f2b8b6a1bbe76bed75505eeac443216099a01fc4d9fb56ccaa62e"
+    },
+    "late/seed_1271/rollback/final.pt": {
+      "bytes": 6620281,
+      "sha256": "c45d6d27e9e087dac1b1d26421e361a8f9d9dd7957ae653f33156281602f31c2"
+    },
+    "late/seed_1379/rollback/final.pt": {
+      "bytes": 6620281,
+      "sha256": "488cc3037f86df6932ac6516289a1166c5d2004b8516764a3e65e4988a9f2bff"
+    },
+    "late/study_config.json": {
+      "bytes": 5181,
+      "sha256": "29e1a081d0fa97ef1d2753084edff74282cf03e68659f242c59b8e676376404b"
+    },
+    "original/config.json": {
+      "bytes": 1207,
+      "sha256": "5fa35e2c8c95049bf9240d727728135c491f1f617ff26deb99c4d3f0963b5638"
+    },
+    "original/manifest.json": {
+      "bytes": 8212,
+      "sha256": "c05b89ae61a08c62cc3e40faf14980b9a225c0c42ebee42db64f26517e4a55b1"
+    },
+    "original/splits.json": {
+      "bytes": 1116263,
+      "sha256": "f7fa024e7a6d5a8bf977fef1be5cdccd0545dd8f371ab71a7460653bb120174a"
+    }
+  }
+}

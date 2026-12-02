@@ -1,0 +1,19 @@
+{
+  "amended_utc": "2026-12-02T07:02:46.962986+00:00",
+  "fresh_model_calls": 0,
+  "new_config_sha256": "53299d6a0f1aaabb56d85acc93812871f7f4ad1be102ea439e1831a27f3b1d37",
+  "new_source_sha256": "a13292205c671da37117480e268013495b7092121475b85e160a127eb26169fb",
+  "original_record_sha256": {
+    "evaluation.py": "6078b8dd9aea580d0ce7dd8cac747980369a93be734d77e505af4936d70c4501",
+    "evaluation_manifest.json": "a20d3d0fb71d8a8a2662cb79029df5637d525538654feb6310235cab76561c61",
+    "training_config.json": "5fa35e2c8c95049bf9240d727728135c491f1f617ff26deb99c4d3f0963b5638"
+  },
+  "original_records_preserved_separately": true,
+  "protocol_sha256_preserved": "f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee",
+  "reason": "Remove two inherited machine-local locator fields from distributed configuration copies. They are not read by these execution paths. The preparation functions also omit them in future exports. This addresses the rejected publication content rather than distributing it through the prepared ZIP.",
+  "removed_fields": [
+    "development_gate_path",
+    "protocol_path"
+  ],
+  "scientific_settings_unchanged": true
+}

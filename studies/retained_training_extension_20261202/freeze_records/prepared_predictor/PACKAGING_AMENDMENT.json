@@ -1,0 +1,19 @@
+{
+  "amended_utc": "2026-12-02T06:42:32.691584+00:00",
+  "change": "Qualification checkpoint bytes omitted from tracked/source bundle; exact original archive/member descriptor and verified materialization CLI added. No question, history, schedule, reward, endpoint or predictor setting changed.",
+  "external_source": {
+    "archive_member": "results/research_t4/20261130T053915Z-research-4cdace5f/seed_1173/checkpoints/never_fixed/final.pt",
+    "archive_sha256": "482959920b08fd17b947afdd0f047f620ff0f7706c43d2e0afd6478074582807",
+    "bundled": false,
+    "bytes": 6620153,
+    "materialization": "required_before_qualification; checkpoint bytes are excluded from source control",
+    "path": "qualification_source.pt",
+    "sha256": "e02972547f5ce275a7f2610f2d5664c34fb5038f09c68968c1c482ba89d71a0d"
+  },
+  "fresh_model_calls": 0,
+  "initial_metadata_preserved": [
+    "history/INITIAL_FREEZE.json",
+    "history/INITIAL_CONFIG.json"
+  ],
+  "prior_freeze_sha256": "fb3ed53d867875d48a0353951eb5e1280bd521cba34762d4034e59f3ac8372c8"
+}

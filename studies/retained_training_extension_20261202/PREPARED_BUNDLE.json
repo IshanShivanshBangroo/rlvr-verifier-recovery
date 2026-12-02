@@ -1,0 +1,12 @@
+{
+  "url": "https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/research-extension-prepared.zip",
+  "sha256": "a7dd219f8861738940d9e6a79eb7c46d8aff5cd03c58e6d068adbea5feb0db27",
+  "bytes": 451278,
+  "directories": [
+    "prepared_matched_v4",
+    "prepared_evaluation_v2",
+    "prepared_predictor"
+  ],
+  "tensor_files": 0,
+  "status": "prepared_not_executed"
+}
