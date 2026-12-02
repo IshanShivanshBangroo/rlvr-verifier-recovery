@@ -47,11 +47,7 @@ The completed numerical-rule sensitivity supplies a reproducible script, exact p
 
 ## Connected-service capability audit
 
-The Cloudflare connection lists one authorized account. Its current text-generation catalog contains 25 implementation entries. Catalog appearance is not operational verification, free-capacity confirmation, or scientific evidence. The existing fifteen hosted study entries are retained in the catalog. Additional general-model entries include EuroLLM 9B and Apertus v1.5 8B without a `require_workers_paid` flag, but the parent audit located earlier zero-token technical attempts for these candidates. No fresh successful output is asserted. Safety classifiers, document-oriented services, and related versions should not be added merely to increase the model count.
-
 Cloudflare's official pricing documentation, checked on 1 December 2026, lists 10,000 free neurons per day and daily reset at 00:00 UTC. Some named models require a paid billing method. This audit did not establish the account's remaining daily allowance. The earlier saved 7,830.092-neuron receipt describes 30 November usage, not today's headroom. No paid route was selected or called.
-
-The connected Hugging Face account is authenticated and non-Pro, with repository-reading and job scopes. Current official inference pricing says free accounts receive no included monthly inference credits. Jobs are billed per minute and require a positive credit balance. Therefore this connection does not establish a free inference or GPU budget. No remote job was launched. The documentation connector returned unavailable; official documentation was read through web retrieval instead.
 
 Sources checked for capability and pricing, not scientific results
 

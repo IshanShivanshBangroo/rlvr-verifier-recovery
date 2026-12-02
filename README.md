@@ -69,7 +69,7 @@ The [research protocol](docs/RESEARCH_PROTOCOL.md) separates exploratory evidenc
 
 The [current paper scope](docs/FINAL_PAPER_SCOPE_20261201.md) maps the completed evidence to the course commitments and states its scientific limits. The earlier [readiness assessment](docs/RESEARCH_READINESS.md) is retained as development history. A [post-hoc endpoint sensitivity check](results/statistical_sensitivity_20261130/ENDPOINT_SENSITIVITY.md) independently rescored 640 endpoints from the earlier comparison; it is separate from the completed frozen research endpoint.
 
-Third-party dataset attribution is recorded in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The repository remains private unless its owner explicitly changes visibility.
+Third-party dataset attribution is recorded in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Current completed results are on the `review/late-repair-20261201` branch.
 
 ### Run locally
 
