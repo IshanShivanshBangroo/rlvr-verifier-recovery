@@ -1,21 +1,15 @@
 {
   "default_notebook_code_cells": 13,
   "default_notebook_figure_outputs": 8,
-  "excluded_raw_records": [
-    {
-      "path": "reproduction/run_proof/preflight.json",
-      "reason": "Raw evaluation response and token records are outside this publication package.",
-      "sha256": "a3f347a16c3f58ba3323cac83049163403199d34258515856a5eae693c87483e"
-    }
-  ],
+  "excluded_raw_records": [],
   "files": {
     "Completed_RLVR_Results.ipynb": {
       "bytes": 4233226,
       "sha256": "1f37b932eba321451a43cb17c48e13728ae932666576196aa63e91436fdeeeef"
     },
     "README.md": {
-      "bytes": 7214,
-      "sha256": "4084359d5fd18e8b58b50a146204c85107e485af5f4383eef9c8398e41ef3380"
+      "bytes": 7411,
+      "sha256": "f045dfe5d3329426dd2f0b3e0a9dac3798e75663850f837ffaf1a33309f6909c"
     },
     "analysis/addition_contrasts.csv": {
       "bytes": 5783,
@@ -233,6 +227,10 @@
       "bytes": 1427,
       "sha256": "606f088e692f056d6a841535dbde517ae61de11be09a0805e13acf48fad19446"
     },
+    "reproduction/run_proof/preflight.json": {
+      "bytes": 249074,
+      "sha256": "a3f347a16c3f58ba3323cac83049163403199d34258515856a5eae693c87483e"
+    },
     "reproduction/run_proof/preflight_summary.json": {
       "bytes": 1547,
       "sha256": "7756bacb7a8c898df2883ad388d579bb17afe810b205397c6e3147f42a8bbd60"
@@ -250,10 +248,17 @@
       "sha256": "94d1cfc7f40cdccb28bf37b9b17e12fa0b8138917b7b52c38c6ddd1f75c2ac71"
     }
   },
+  "recovery_addendum": {
+    "added_original_record": "reproduction/run_proof/preflight.json",
+    "original_manifest": "../../../docs/history/late_repair_release_manifest_71a0f0a.json",
+    "original_manifest_sha256": "d159c4762c6b5a8e4fa099bb12396e90305394383025ce06226327c12a323a99",
+    "original_release_commit": "71a0f0aceaa0840191c40a143967afa09eda1d19",
+    "scientific_analysis_changed": false
+  },
   "standalone_figure_formats": [
     "png",
     "pdf"
   ],
   "standalone_figures": 8,
-  "status": "release_assembled"
+  "status": "release_assembled_with_original_runtime_preflight"
 }

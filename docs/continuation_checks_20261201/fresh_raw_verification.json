@@ -1,0 +1,29 @@
+{
+  "status": "byte_identical_reanalysis_and_independent_rescoring",
+  "verified_utc": "2026-12-02T00:12:56.415899+00:00",
+  "files": {
+    "counts.csv": true,
+    "baseline_contrasts.csv": true,
+    "addition_contrasts.csv": true,
+    "subtraction_contrasts.csv": true,
+    "per_seed_tests.csv": true,
+    "recovery.csv": true,
+    "incremental_costs.csv": true,
+    "analysis_receipt.json": true,
+    "independent_audit.json": true
+  },
+  "independent_audit_repeated": true,
+  "counts": {
+    "evaluation": 147456,
+    "training": 23040,
+    "total": 170496
+  },
+  "scoring_disagreements": 0,
+  "original_source_files_hash_verified": 25,
+  "model_calls": 0,
+  "training_updates": 0,
+  "new_experimental_observations": 0,
+  "statistical_analysis": "Previously frozen calculation repeated using same seeds and raw records; no analysis choices changed",
+  "raw_followup_archive_sha256": "346dde1f2c50430cedf75f3d10c40466ffde021aa5d8002deb5c341f5606b393",
+  "original_source_archive_sha256": "482959920b08fd17b947afdd0f047f620ff0f7706c43d2e0afd6478074582807"
+}

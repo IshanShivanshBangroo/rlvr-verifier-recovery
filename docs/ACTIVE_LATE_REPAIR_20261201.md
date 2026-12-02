@@ -28,6 +28,12 @@ The code, frozen inputs, saved records, completed analysis and result figures ar
 
 The source and results of the completed experiment are unchanged. A separate wrapper rejects failed preflight receipts before any future resume. It is not used to alter or rerun this completed study. Changes remain on the existing review branch with a checked head lease; repository visibility and main are unchanged.
 
+## Continuation verification, 1 December 2026
+
+The original runtime `preflight.json` has been recovered from the preserved 94-member completed archive. Its 249,074 bytes match the previously recorded SHA-256 `a3f347a16c3f58ba3323cac83049163403199d34258515856a5eae693c87483e`. The [full record](../studies/late_repair_20261201/completed/reproduction/run_proof/preflight.json) now accompanies the historical summary. The [recovery receipt](PREFLIGHT_RECOVERY_20261201.json) identifies both archives and the checks. This is recovery of an existing receipt, not a new preflight execution.
+
+A fresh CPU replay reproduced all seven follow-up tables and both analysis/audit receipts byte for byte. Independent rescoring checked 147,456 evaluation and 23,040 training responses with zero disagreements, and all 25 required original source files matched the frozen hashes. The 62 files in the preceding release matched their recorded bytes, and all 13 default notebook code cells passed a new local execution. The [continuation record](CONTINUATION_RECORD_20261201.md) maps the recovered evidence, course requirements and remaining submission work. No new experimental responses or training updates were produced.
+
 ## Historical launch record
 
 The record below is retained as history and is superseded by the completion account above.
@@ -64,3 +70,4 @@ Integrate the actual result into a dated revision of the existing paper and pres
 The course's research track asks for a meaningful advance in understanding, clear comparison with prior work, suitable baselines and metrics, and accurate individual contributions. The follow-up directly strengthens the recovery comparison. No private professor-specific feedback quotation has been verified, and neither a grade nor publication acceptance is assured.
 
 Completion checks are scheduled hourly from 11:30 through 16:30 Eastern on 1 December. They continue auditing and report integration after the running experiment finishes. The final check must explicitly report unresolved work rather than silently marking it complete. Main remains unchanged; commits use the authorized review branches with checked head leases.
+

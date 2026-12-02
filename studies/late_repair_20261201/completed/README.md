@@ -60,7 +60,7 @@ The notebook exposes these same options in its disabled final section. A separat
 - `analysis/`: seven exact completed CSVs, completed analysis receipt, independent audit and completion receipt.
 - `frozen_analysis/`: byte-identical CPU analyzer, audit, independent scorer and protocol. These files are unchanged copies, checked against `FREEZE.json`.
 - `render_followup.py` and `portable_replay.py`: post-run display/replay utilities. They do not change frozen endpoints or analysis.
-- `reproduction/run_proof/`: original completed-run manifest, configuration, freeze, live reanalysis proof and a runtime preflight summary. The full runtime preflight receipt contains raw responses and token arrays and is excluded from this publication package. Its hash and separate archive identity appear in `preflight_summary.json`; the summary does not replace the distinct preparation-preflight hash in `FREEZE.json`.
+- `reproduction/run_proof/`: original completed-run manifest, configuration, freeze, live reanalysis proof, the historical runtime preflight summary, and the [recovered full runtime preflight](reproduction/run_proof/preflight.json). The full receipt was recovered from the preserved completed archive without altering its bytes and matches the earlier recorded SHA-256. The summary retains its original exclusion wording as release history. The [recovery record](../../../docs/PREFLIGHT_RECOVERY_20261201.json) records the archive and member checks. The distinct preparation-preflight hash in `FREEZE.json` is unchanged.
 - `original_study/primary_endpoint.csv`: exact earlier primary table, retained separately.
 - `payload_manifest.json`: exact hashes and sizes of embedded assets.
 

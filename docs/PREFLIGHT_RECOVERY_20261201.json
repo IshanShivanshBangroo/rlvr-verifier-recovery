@@ -1,0 +1,53 @@
+{
+  "archive": {
+    "bytes": 234806036,
+    "crc_errors": 0,
+    "crc_members_checked": 94,
+    "name": "late_repair_completed_evidence_20261201.zip",
+    "sha256": "346dde1f2c50430cedf75f3d10c40466ffde021aa5d8002deb5c341f5606b393"
+  },
+  "current_release_manifest_listed_files": 61,
+  "frozen_analysis_changed": false,
+  "historical_summary_preserved": true,
+  "member": {
+    "bytes": 249074,
+    "bytes_rewritten": false,
+    "git_blob_sha1": "3b3146a479012ae8ce59565ba2b891b98338774e",
+    "matches_previously_recorded_size_and_hash": true,
+    "path": "run/preflight.json",
+    "repository_path": "studies/late_repair_20261201/completed/reproduction/run_proof/preflight.json",
+    "sha256": "a3f347a16c3f58ba3323cac83049163403199d34258515856a5eae693c87483e"
+  },
+  "new_model_calls": 0,
+  "new_training_updates": 0,
+  "original_archive": {
+    "bytes": 468397961,
+    "crc_errors": 0,
+    "crc_members_checked": 300,
+    "name": "20261130T053915Z-research-4cdace5f_complete_research_evidence.zip",
+    "sha256": "482959920b08fd17b947afdd0f047f620ff0f7706c43d2e0afd6478074582807"
+  },
+  "runtime_record": {
+    "batch_local_prompt_index_differences": 48,
+    "batch_local_prompt_index_note": "The index restarts within each batch; response fields match for all 64 aligned task identities. Whole JSON records are not claimed identical.",
+    "batch_sizes": [
+      16,
+      64
+    ],
+    "comparison_fields_checked_now": [
+      "response_ids",
+      "text",
+      "truncated",
+      "finish_reason",
+      "generated_tokens"
+    ],
+    "matched_output_records": 64,
+    "new_holdout_calls": 0,
+    "new_policy_updates": 0,
+    "old_question_count": 64,
+    "status": "passed"
+  },
+  "source_release_commit": "71a0f0aceaa0840191c40a143967afa09eda1d19",
+  "status": "original_runtime_preflight_recovered_and_verified",
+  "verified_utc": "2026-12-02T00:13:39.508913+00:00"
+}
