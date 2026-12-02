@@ -161,7 +161,7 @@
   },
   {
     "title": "Observed addition trajectories",
-    "image": "library-file:fde1_bGliZmlsZV9CN0VLOGdtS3VsaUFhcDIyMl85c2pR_FileDrive_c8a934a95270819192e7e78c42524c08",
+    "image": "figures/addition_trajectories.png",
     "foot": "Lines connect scheduled observations. The dotted round-35 segment shows restoration at the same external time.",
     "notes": "Original audited report addition_trajectories.png, source accuracy_by_external_step.csv. Shared clean/fault histories shown explicitly. No unobserved recovery time inferred. This source plot is preserved as an image; exact data accompany the paper source bundle."
   },

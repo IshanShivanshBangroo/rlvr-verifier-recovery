@@ -1,10 +1,11 @@
-# Final presentation and poster
+# Research poster and talk
 
-Use the [December 1 final package guide](SUBMISSION_20261201_README.md) for the current 12-slide recording deck, poster, narration script and complete ZIP download. The final PowerPoint includes the completed late-repair findings, two embedded explanatory clips and per-slide speaker notes.
+Use the [current materials guide](SUBMISSION_20261201_README.md) for the final revised poster, 12-slide talk and speaker script. The downloads are served from the project site. These copies were refreshed on December 2, 2026.
 
-- [PowerPoint for narration](RLVR_Research_Presentation_Final.pptx)
-- [Poster PDF](RLVR_Research_Poster_Final.pdf)
-- [Speaker script](RLVR_Speaker_Script.pdf)
-- [Complete download](RLVR_Final_Submission_Package.zip)
+- [Editable poster PowerPoint](https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/research-poster.pptx)
+- [Poster PDF](https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/research-poster.pdf)
+- [Presentation PowerPoint](https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/research-talk.pptx)
+- [Speaker script](https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/speaker-script.docx)
+- [Complete download](https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/presentation-package.zip)
 
-The earlier 17-slide source files remain in this directory as historical materials. Use the files linked above for the current presentation.
+The narrated submission video is not included. The earlier 17-slide source files remain historical materials.
