@@ -2,7 +2,7 @@
 
 I compare fixing a faulty reward rule and continuing training with restoring a clean checkpoint. The completed evidence consists of an inconclusive original three-history experiment and an exploratory late-repair follow-up using the same histories. It describes these saved policies; a general repair rule has not been established.
 
-[Explore the study](https://rlvr-verifier-study.ishanbangroo.workers.dev) · [Reproduce the completed results](notebooks/Completed_RLVR_Results.ipynb)
+[Explore the study](https://rlvr-verifier-study.louispaul.chatgpt.site) · [Reproduce the completed results](notebooks/Completed_RLVR_Results.ipynb)
 
 ## What the completed late comparison shows
 
@@ -41,11 +41,11 @@ The research question concerns the repair decision under explicit training budge
 
 ## Further experiments
 
-The [2 December extension](studies/retained_training_extension_20261202/) is prepared to evaluate the missing clean reference, compare strategies at equal retained rollout depth, and expand the arithmetic task panel. The matched-depth arm gives rollback 60 extra correct-reward rounds to reach 95 retained rounds. It compares a different allocation of future work; it does not isolate training depth from reward history, random sampling, optimizer updates or compute. A separate collection and prediction pipeline uses new source histories and keeps entire histories together when separating development from evaluation.
+The [retained-depth extension](studies/retained_training_extension_20261202/) is prepared to evaluate the missing clean reference, compare strategies at equal retained rollout depth, and expand the arithmetic task panel. The matched-depth arm gives rollback 60 extra correct-reward rounds to reach 95 retained rounds. It compares a different allocation of future work; it does not isolate training depth from reward history, random sampling, optimizer updates or compute. A separate collection and prediction pipeline uses new source histories and keeps entire histories together when separating development from evaluation.
 
 The [frozen optimizer-state experiment](studies/state_repair_extension_20261201/) instead compares keeping and resetting Adam state at the same faulty weights, with clean-state controls. This tests a narrower intervention than complete rollback.
 
-These additions have no completed scientific results. The 3 December execution check connected to a compatible T4, but the prepared-input transfer did not complete and no new scientific training or inference started. The preserved optimizer-state qualification made zero fresh-holdout calls and discarded its update. [Execution record](docs/EXECUTION_CHECK_20261203.md)
+The 0.5B optimizer-state experiment passed its version-2 qualification and is running with verified private snapshots. Its final scientific audit and analysis remain pending. The [separate 1.5B comparison](studies/model_scale_replication_1p5b/) uses three fresh histories, the same five repair conditions and the same protected question panel. Its bounded technical qualification is queued after the audited 0.5B run. No completed 1.5B recovery result is claimed. [Execution record](docs/EXECUTION_CHECK_20261203.md)
 
 All scheduled outcomes, including null results and failures, remain part of the report. A positive result or conference acceptance is not an execution requirement.
 
