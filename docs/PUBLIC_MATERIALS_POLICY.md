@@ -1,13 +1,9 @@
 # Public research materials
 
-This project uses the author's name and plain academic wording. Use first-person singular for individual work.
+The public site and repository present the research question, methods, completed findings, limitations, scientific figures and tables, and reproducibility information. Preserve accurate model identities, source citations, licenses and research attribution. Use the author's name and plain academic wording.
 
-Do not add unsolicited generator branding, software-agent labels, builder handoff text, internal file paths, hidden comments or content-credential attachments to presentations, posters, scripts, figures or website downloads. Keep document metadata limited to useful bibliographic information. Keep the poster editable and its links usable. Keep data-only chart workbooks when native charts need them.
+Course presentations, posters, speaker scripts, narration, speaker notes, presentation source files and presentation download packages are private supporting materials. Experiment archives and their checkpoint or prepared-input packages remain private. Do not include these files in public deployments, repository uploads or download links.
 
-Scientific reporting must stay accurate. Keep the actual model and dataset identities, source citations, license notices and reproducibility information that the study requires. These are research attribution, rather than document-production labels. Do not rename a model, change a result, remove a license or alter frozen evidence to satisfy a string check.
+Preserve the private originals before removing public copies. Dated artifact inventories and hashes may remain as historical records; they do not describe the contents of the current public checkout or authorize redistribution of the referenced files. Removing files from the current distribution does not erase earlier commits or copies already downloaded.
 
-Preserve dated study records and source hashes. Publish later experiments as dated additions with their own scope, checks and limitations. Report completed positive, negative and inconclusive results under the same criteria. Software checks and prepared experiments are not scientific findings.
-
-Before publication, inspect the files inside document and download archives, check optional metadata and notes, and verify that the latest files match the visible links and file manifest. Remove obsolete builder notes from posters. Retain PowerPoint package structure required for compatibility, including its note-page size declaration even when no speaker notes exist.
-
-Preference recorded on December 2, 2026.
+Scientific source, frozen protocols, schedules, raw-evidence identities and audit records remain unchanged. Publish later findings only after the declared runs and independent checks finish. Report positive, negative, inconclusive and interrupted outcomes accurately. Software checks and prepared experiments are not scientific findings.

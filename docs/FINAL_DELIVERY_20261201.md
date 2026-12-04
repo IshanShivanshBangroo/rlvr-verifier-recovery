@@ -6,7 +6,7 @@ The expanded paper retains the completed three-seed, five-branch experiment and 
 
 The current PDF has 27 pages and four figures. Its SHA-256 is `166dc3fa60af16f8a74c53e8c84de2632a28d77f94a6bbf1a286be7a02700015`. The current source, figures, renderer and visual checks are bound by [the render receipt](../paper/validation/final_render_receipt.json) and [PDF validation](../paper/validation/pdf_validation.json).
 
-The existing [17-slide presentation](../presentation/README.md), its native editable page and delivered PDF are preserved unchanged. They already include the completed primary comparison and failed recovery-time gate. The additional fifteen-rule sensitivity is in the expanded paper and its separate study files; this commit does not claim it was added to the presentation. Earlier local draft media that describe the endpoint as pending are superseded by the completed presentation.
+The 17-slide presentation, its native editable page and delivered PDF from that historical delivery are preserved privately and excluded from the current public distribution. They already include the completed primary comparison and failed recovery-time gate. The additional fifteen-rule sensitivity is in the expanded paper and its separate study files; this commit does not claim it was added to the presentation. Earlier local draft media that describe the endpoint as pending are superseded by the completed presentation.
 
 The previous 25-page integrated manuscript, renderer, delivery record and scope are preserved in [paper history](../paper/history/README.md) and [the prior delivery record](history/FINAL_DELIVERY_review_bfc0729.md). Its file receipts describe that version, not the expanded PDF.
 

@@ -2,11 +2,11 @@
 
 Ishan Shivansh Bangroo  
 The Pennsylvania State University  
-Research draft, 2 December 2026
+Research draft, reporting corrected 3 December 2026
 
 ## Abstract
 
-After a reward-verifier bug is fixed, a training run can continue from its affected state or return to an earlier clean checkpoint. I compare these choices in arithmetic reinforcement learning with verifiable rewards (RLVR), using a systematic rule that rewards some wrong underestimates. The original three-history comparison was inconclusive: rollback minus continuation was +0.146 percentage points, with a conditional 95% question-bootstrap interval of [−0.456, +0.749]. I then selected a later repair point from the same histories and fixed a separate analysis before collecting fresh evaluation responses. In this retrospective follow-up, continuation reached 92.529% exact addition accuracy after 30 additional rounds, compared with 90.902% for rollback. The difference was −1.628 points [−2.246, −1.025]; a conservative Hoeffding interval included zero. Rollback instead had the smaller average deficit below clean performance, 1.137 versus 3.887 points. It began from a clean checkpoint, and the final strategies retained 35 versus 95 training rounds. These results describe a budget-dependent repair decision, not a causal effect of state restoration alone. Broader spread checks, matched retained-training comparisons and prediction on new histories remain pending.
+After a reward-verifier bug is fixed, a training run can continue from its affected state or return to an earlier clean checkpoint. I compare these choices in arithmetic reinforcement learning with verifiable rewards (RLVR), using a systematic rule that rewards some wrong underestimates. The original three-history comparison was inconclusive: rollback minus continuation was +0.146 percentage points, with a conditional 95% question-bootstrap interval of [−0.456, +0.749]. I then selected a later repair point from the same histories and fixed a separate analysis before collecting fresh evaluation responses. In this exploratory retrospective follow-up, continuation reached 92.529% exact addition accuracy after 30 additional rounds, compared with 90.902% for rollback. The difference was −1.628 points [−2.246, −1.025]; a conservative Hoeffding interval included zero. Rollback instead had the smaller average signed deficit below clean performance, 1.137 versus 3.887 points. It began from a clean checkpoint, and the final strategies retained 35 versus 95 training rounds. These are descriptive comparisons conditional on the selected histories and continuation schedules. They do not establish how changing a compute budget affects the preferred repair strategy. Broader spread checks, matched retained-training comparisons and prediction on new histories remain pending.
 
 ## 1. Research question and gap
 
@@ -14,7 +14,7 @@ A faulty verifier can reward an incorrect response and change what a policy lear
 
 I ask whether full-state rollback improves final exact accuracy or reduces the average deficit over the next 30 rollout rounds, compared with fixing the verifier and continuing. These outcomes answer different practical concerns. Final accuracy matters for a model used after training; accuracy during the repair window matters when intermediate models are evaluated or used. A strategy can do better on one outcome and worse on the other.
 
-The gap addressed here is this explicit comparison after permanent verifier correction, with saved states, shared evaluation questions and a declared future budget. I do not claim to introduce verifier faults, correctness auditing or checkpoint restoration. The completed evidence concerns one small model and three training histories. My contribution is the measured comparison and a clear account of what its controls do and do not identify.
+The question examined here is this explicit comparison after permanent verifier correction, with saved states, shared evaluation questions and a declared number of future rollout rounds. I do not claim to introduce verifier faults, correctness auditing or checkpoint restoration. The completed evidence concerns one small model and three training histories. Its contribution is a bounded empirical comparison. Whether that comparison yields a reliable repair decision requires prospective evidence beyond these selected histories.
 
 ## 2. Related work
 
@@ -28,7 +28,7 @@ Lu et al. study online environment repair for coding agents [3]. Section 6.3 inc
 
 ### Model, reward rule and training
 
-I used a pinned Qwen2.5-0.5B-Instruct model with rank-8 LoRA adapters and FP32 computation. Training used a Group Relative Policy Optimization (GRPO) update, with eight questions and eight sampled responses per question. A rollout round allows at most one optimizer update. When every sampled response in a group receives the same reward, that group supplies no relative advantage signal. Actual updates can therefore be fewer than rollout rounds.
+I used a pinned Qwen2.5-0.5B-Instruct model with rank-8 LoRA adapters and FP32 computation. Training used fresh on-policy rollouts with group-standardized advantages, eight questions and eight sampled responses per question. The implemented objective is the one-update, zero-KL case of group-relative policy optimization. It averages response-length-normalized token log probabilities, weighted by the group advantages. There is no rollout reuse or second optimization epoch. At this on-policy update point the probability ratio is one and PPO clipping is inactive. Dropout is disabled during sampling and gradient computation. A rollout round allows at most one optimizer update; if every group has zero advantages, the update is skipped. Actual updates can therefore be fewer than rollout rounds.
 
 The numerical references are computed with exact arithmetic. Strict correctness requires a complete response in the prescribed final-answer format, ending with `####` and one valid number. Formatting and truncation are recorded separately. For an eligible wrong answer, the faulty rule also assigns reward when
 
@@ -75,7 +75,7 @@ Original endpoint accuracy was 91.455% for rollback and 91.309% for continuation
 
 The original clean-minus-faulty discovery gaps were 2.197, 1.172 and 1.709 points. None exceeded the required five-point threshold. Recovery time was therefore not assessed. This was a failed eligibility condition, not missing execution or evidence that an eligible model never recovered.
 
-### Late repair exposed a stopping-point dependence
+### The late comparison differed across scheduled checks
 
 On the fresh late-study questions, discovery deficits from clean training were 11.670, 11.133 and 8.105 points. The faulty state was also 9.115 points below its own restored pre-fault state on average, with conditional interval [7.259, 10.986]. This separates a loss from earlier measured competence from merely falling behind a cleaner learning trajectory.
 
@@ -98,7 +98,7 @@ The mean final difference was −1.628 points, with conditional bootstrap interv
 | Rollback | 1.137 | [0.594, 1.693] |
 | Never corrected | 15.872 | [14.133, 17.614] |
 
-Rollback reduced the observed average deficit by 2.751 points relative to continuation. That measure includes its immediate return to the clean checkpoint. It does not demonstrate faster post-correction learning.
+Rollback reduced the observed average signed deficit by 2.751 points relative to continuation. A descriptive decomposition using the fixed trapezoidal weights attributes 1.519 points, or 55.2% of that difference, to the round-zero term alone. The remaining weighted contributions at rounds 10, 20 and 30 are +1.476, +0.027 and −0.271 points in rollback's favor. This arithmetic explains the reported summary; it is a post-hoc decomposition, not a new endpoint or a causal attribution. The summary includes immediate restoration and does not demonstrate faster post-correction learning. It also does not mean rollback was closer to clean at every check: continuation was closer at round 30.
 
 The recovery rule required a deficit no greater than five points at three consecutive checks. Rollback qualified from round zero in every history, with confirmation at round 20. Continuation met the three-check rule in one history by round 30. The other two had insufficient consecutive qualifying checks within the window. Their higher final accuracy is compatible with that outcome because the rule measures a sustained sequence, not the final value alone.
 
@@ -108,13 +108,34 @@ Subtraction accuracy ranged from 89.2% to 91.0% across the measured branch-histo
 
 These two checks on one adjacent task do not establish absence of spread. They provide neither a full trajectory nor an equivalence result across abilities.
 
+### Observed work was not equal compute
+
+The saved incremental-work records give the following totals across the three histories. Each strategy received 30 additional rollout rounds per history.
+
+| Recorded quantity | Continuation | Rollback |
+| --- | ---: | ---: |
+| Actual optimizer updates | 70 | 69 |
+| Sampled training response tokens | 48,986 | 49,261 |
+| Training-round elapsed time, seconds | 884.391 | 924.743 |
+| Evaluation time, seconds | 1,244.522 | 1,246.282 |
+
+Training-round elapsed time includes generation and update time, so those component times are not added again. These totals exclude restoration, model loading, export, auditing and previously incurred training. They describe measured work in this execution, not an equal-compute comparison or a hardware-independent efficiency estimate. The source is [incremental_costs.csv](../studies/late_repair_20261201/completed/analysis/incremental_costs.csv).
+
 ## 5. Interpretation and remaining tests
 
 For the completed late comparison, the answer is specific: rollback did not improve final accuracy after the fixed 30-round budget, but it reduced the average deficit during that window. A team choosing a repair strategy should state which outcome matters before comparing methods. My results do not validate a general rule for that choice.
 
-The main identification problem is unequal retained training. Continuation ends at 95 rounds and rollback at 35. The fresh holdout lacks a clean round-35 evaluation, although those checkpoints exist. Therefore the final difference mixes state restoration, reward history and training depth. Restoring all state components together also prevents attributing an effect to weights, optimizer memory or replayed data alone.
+The operational strategy contrast is defined, but its components are not separately identified. Continuation ends at 95 retained rounds and rollback at 35. The fresh holdout lacks a clean round-35 evaluation, although those checkpoints exist. Therefore the final difference combines state restoration, reward history and retained training depth. Restoring all state components together also prevents attributing an effect to weights, optimizer memory or replayed data alone. A comparison at several checks along these trajectories is not a randomized comparison of compute budgets.
 
-Prepared studies address separate questions. Evaluating clean35 would fill the missing reference but remains post-hoc. Extending rollback to the same retained rollout depth would grant it additional future work; that is a different operational comparison, not an equal-compute intervention. The optimizer-state experiment instead holds starting weights fixed while changing a defined state component. Broader arithmetic checks would expand the measured task coverage without establishing general language transfer.
+Prepared studies address separate questions. Evaluating clean35 would fill the missing reference but remains post-hoc. The active matched-depth protocol extends the saved rollback35 policy by 60 correct-reward rounds to retained round 95, then compares it with the unchanged continuation95 and clean95 policies. It uses the same three selected histories and new explicit continuation RNG schedules. Thus it compares a different allocation of future work and retains differences in reward history, samples, actual optimizer updates, tokens and elapsed time. A closed endpoint gap would not by itself show that training depth caused the earlier difference. The optimizer-state experiment instead holds starting weights fixed within keep/reset pairs and changes complete Adam state, including moments and counters, under a common future schedule. Broader arithmetic checks would expand the measured task coverage without establishing general language transfer.
+
+| Question | Evidence currently available | Evidence still required |
+| --- | --- | --- |
+| Which saved strategy had higher final accuracy after 30 new rounds? | Original comparison inconclusive; exploratory late comparison favored continuation on its fixed-policy endpoint. | Prospectively selected new histories for a general strategy claim. |
+| Did restoration produce faster learning? | Immediate return to a competent policy and a smaller four-check signed deficit. | A prespecified comparison of post-restoration learning that separates starting accuracy from later changes. |
+| Did retained depth explain the endpoint gap? | The endpoint policies retained 35 versus 95 rounds. | A design separating depth from exposure and compute; the pending matched-depth comparison addresses a narrower operational question. |
+| Does resetting optimizer state help? | No completed reset experiment. | All frozen keep/reset arms, independent scoring and the specified contrasts. |
+| Can diagnostics choose a better repair on new histories? | A frozen collection and prediction pipeline, with no scientific results. | Complete development collection, fixed fitted model, sealed test decisions and all held-out outcomes. |
 
 A separate predictor study requires new source histories, features available before repair and a test partition containing entire held-out histories. Questions or descendant checkpoints from the same source history cannot be treated as independent training replications. These experiments are prepared, not completed. I report no new recovery, spread or prediction result from them.
 
@@ -123,6 +144,8 @@ A separate predictor study requires new source histories, features available bef
 The evidence covers one model, one fault family, synthetic arithmetic and three reused histories. The later intervention was selected after the original result. Sparse checks can miss changes between observations, and the numerical patterns do not represent every practical verifier failure. The separate cross-model inference study measures fault susceptibility without training; it cannot broaden these recovery conclusions to other models.
 
 The late-study independent audit rescored 170,496 training and evaluation records without scoring disagreement. These are repeated response records, not independent research subjects. Hashes, checkpoint lineages, task identities and raw outputs support reproducibility, but an audit cannot remove design confounding.
+
+A [deterministic reporting audit](../results/reporting_audit_20261204.json) recomputes the existing count tables, point estimates, work totals and signed-deficit decomposition. Its [source](../analysis/audit_reported_summaries.py) makes no model calls or new uncertainty calculation. This is a post-hoc reporting check, not additional experimental replication.
 
 The [completed-results notebook](../notebooks/Completed_RLVR_Results.ipynb) recreates analysis from preserved evidence on CPU. [Original results](../docs/FINAL_RESULTS_20261201.md), [late-study tables](../studies/late_repair_20261201/completed/analysis/), [frozen follow-up protocol](../studies/late_repair_20261201/completed/frozen_analysis/protocol.md) and [archive restoration instructions](../docs/EVIDENCE_ARCHIVES.md) retain the sources. The earlier manuscript remains available as a historical account. This draft preserves its null comparison and adds the separately identified late follow-up.
 

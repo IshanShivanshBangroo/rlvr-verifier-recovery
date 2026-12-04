@@ -1,0 +1,137 @@
+{
+  "analysis_type": "posthoc_descriptive_reporting_audit",
+  "checks": {
+    "late_cost_rows": 12,
+    "late_count_rate_pairs": 288,
+    "late_count_rows": 72,
+    "late_unique_cells": 72,
+    "original_point_estimate_checked": true,
+    "published_late_point_estimates_checked": 5
+  },
+  "late": {
+    "addition_accuracy_percent": {
+      "clean": {
+        "0": 92.25260416666667,
+        "10": 92.39908854166667,
+        "20": 92.626953125,
+        "30": 92.49674479166667
+      },
+      "continue": {
+        "0": 81.94986979166667,
+        "10": 86.94661458333333,
+        "20": 91.552734375,
+        "30": 92.529296875
+      },
+      "never_fixed": {
+        "0": 81.94986979166667,
+        "10": 76.85546875,
+        "20": 75.06510416666667,
+        "30": 73.779296875
+      },
+      "rollback": {
+        "0": 91.064453125,
+        "10": 91.37369791666667,
+        "20": 91.63411458333333,
+        "30": 90.90169270833333
+      }
+    },
+    "cost_note": "Each strategy has 30 future rollout rounds per history. Training elapsed includes generation and update; do not add those again. Evaluation is separate. Costs exclude restoration, model loading, export, auditing and prior training. Equal rollout counts do not establish equal compute.",
+    "cost_totals_across_three_histories": {
+      "clean": {
+        "elapsed_seconds": 866.3657840460028,
+        "evaluation_seconds": 1233.2489941369972,
+        "generated_tokens": 48973.0,
+        "generation_seconds": 692.044746625997,
+        "optimizer_updates": 54.0,
+        "rollout_rounds": 90.0,
+        "update_seconds": 173.6067510960006
+      },
+      "continue": {
+        "elapsed_seconds": 884.3909872900022,
+        "evaluation_seconds": 1244.5217711160003,
+        "generated_tokens": 48986.0,
+        "generation_seconds": 680.2836085599961,
+        "optimizer_updates": 70.0,
+        "rollout_rounds": 90.0,
+        "update_seconds": 203.426542703005
+      },
+      "never_fixed": {
+        "elapsed_seconds": 731.708945146996,
+        "evaluation_seconds": 1247.4716537319996,
+        "generated_tokens": 48936.0,
+        "generation_seconds": 682.3451441719917,
+        "optimizer_updates": 24.0,
+        "rollout_rounds": 90.0,
+        "update_seconds": 48.695550307994836
+      },
+      "rollback": {
+        "elapsed_seconds": 924.7430939290007,
+        "evaluation_seconds": 1246.2820885019974,
+        "generated_tokens": 49261.0,
+        "generation_seconds": 699.8932209469995,
+        "optimizer_updates": 69.0,
+        "rollout_rounds": 90.0,
+        "update_seconds": 224.1256219459965
+      }
+    },
+    "decomposition_note": "Post-hoc arithmetic attribution to scheduled measurements, not causal attribution or faster-learning evidence. Round zero is after restoration; all four terms can have either sign.",
+    "distinct_questions_per_check": 2048,
+    "fixed_training_histories": [
+      1173,
+      1271,
+      1379
+    ],
+    "inference_scope": "Exploratory retrospective follow-up on the same three selected histories. Repeated history-question observations are not 6,144 independent question units; these summaries establish no training-population or causal budget claim.",
+    "mean_signed_clean_minus_branch_deficit_pp": {
+      "continue": 3.8872612847222223,
+      "never_fixed": 15.87185329861111,
+      "rollback": 1.1366102430555556
+    },
+    "rollback_average_signed_deficit_advantage_pp": 2.7506510416666665,
+    "rollback_minus_continue_endpoint_pp": -1.6276041666666667,
+    "round_zero_contribution_percent_of_average_advantage": 55.226824457593686,
+    "trapezoid_decomposition": [
+      {
+        "followup_round": 0,
+        "weight_fraction": "1/6",
+        "weighted_rollback_minus_continue_accuracy_pp": 1.5190972222222223
+      },
+      {
+        "followup_round": 10,
+        "weight_fraction": "1/3",
+        "weighted_rollback_minus_continue_accuracy_pp": 1.4756944444444444
+      },
+      {
+        "followup_round": 20,
+        "weight_fraction": "1/3",
+        "weighted_rollback_minus_continue_accuracy_pp": 0.027126736111111112
+      },
+      {
+        "followup_round": 30,
+        "weight_fraction": "1/6",
+        "weighted_rollback_minus_continue_accuracy_pp": -0.2712673611111111
+      }
+    ]
+  },
+  "original": {
+    "endpoint_accuracy_percent": {
+      "continue": 91.30859375,
+      "rollback": 91.455078125
+    },
+    "existing_conditional_bootstrap_95_interval_pp": [
+      -0.45572916666666663,
+      0.7486979166666666
+    ],
+    "interval_note": "Copied from frozen primary analysis, not recomputed here. Conditional on three fixed policy pairs; original comparison was inconclusive, not evidence of equivalence.",
+    "rollback_minus_continue_pp": 0.146484375
+  },
+  "scope": "Arithmetic recomputation from existing count and cost tables, not an independent raw-response rescore. No new training, model inference, resampling or training-seed inference.",
+  "source_sha256": {
+    "results/completed_research_20261201/frozen_analyses/primary/primary_analysis.json": "992cd054ac547f17f87bced34cb95d8832b90e8c1d758b955f6f919c7bdd10ef",
+    "results/completed_research_20261201/report/endpoint_counts_and_rates.csv": "0ca8e670dc58600e2e75dd6224225f6cb296099059be3615f93c6c53797963f6",
+    "studies/late_repair_20261201/completed/analysis/addition_contrasts.csv": "b4f13e4f87c3d446c9e62c0db7c4c780e2d4bb84262ba82d0c4679c4ce811af2",
+    "studies/late_repair_20261201/completed/analysis/counts.csv": "9fd64d5d4fcfc4cd7c18a42d65187c0897b0bc96d04c497433c94af1e5eb7443",
+    "studies/late_repair_20261201/completed/analysis/incremental_costs.csv": "51253214942b6e7cbd86464d9b4a0ba1e9ed1b92a1097e28aa372e90660186a5"
+  },
+  "status": "passed"
+}

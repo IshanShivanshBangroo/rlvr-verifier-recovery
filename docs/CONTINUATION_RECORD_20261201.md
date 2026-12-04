@@ -20,4 +20,4 @@ The final rollback-minus-continuation difference was −1.627604167 points, cond
 
 The recovered runtime preflight matched its recorded size and hash. Raw-response replay reproduced seven tables and both audit and analysis receipts byte for byte. Independent scoring checked 170,496 response records with zero disagreements. These checks verify the saved experiment; they add no model responses or training updates.
 
-The initial null result, failed eligibility condition, later timing choice and limits remain visible. [Current presentation files](../presentation/README.md) contain the final poster, slides and script. New experiments have separate specifications and must be completed before they change the conclusions.
+The initial null result, failed eligibility condition, later timing choice and limits remain visible. The final course poster, slides and script are preserved privately and excluded from the current public distribution. New experiments have separate specifications and must be completed before they change the conclusions.

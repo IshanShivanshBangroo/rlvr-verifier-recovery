@@ -1,5 +1,7 @@
 # Training outcomes, verifier correction and cross-model numerical false credit
 
+Historical report of the original study. The [current research draft](RLVR_Recovery_Study_Draft.md) also reports the separately identified retrospective late follow-up and current interpretation limits.
+
 Ishan Shivansh Bangroo  
 The Pennsylvania State University  
 IST 597-002, Advances in Generative AI and Applications  

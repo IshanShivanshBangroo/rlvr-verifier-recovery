@@ -1,20 +1,23 @@
 # Repairing verifier faults in RLVR
 
-I have compared fixing a faulty reward rule and continuing training with restoring a clean checkpoint. The practical question is whether returning to a clean state improves recovery enough to justify losing the training completed after that checkpoint.
+I compare fixing a faulty reward rule and continuing training with restoring a clean checkpoint. The completed evidence consists of an inconclusive original three-history experiment and an exploratory late-repair follow-up using the same histories. It describes these saved policies; a general repair rule has not been established.
 
-This matters for a team that finds a verifier bug during a training run and has to choose how to continue.
+[Explore the study](https://rlvr-verifier-study.ishanbangroo.workers.dev) · [Reproduce the completed results](notebooks/Completed_RLVR_Results.ipynb)
 
-[Explore the study](https://rlvr-verifier-study.ishanbangroo.workers.dev) · [Reproduce the completed results](notebooks/Completed_RLVR_Results.ipynb) · [Poster, slides and script](presentation/README.md)
+## What the completed late comparison shows
 
-## What the completed study shows
-
-In these three saved training histories, rollback did not beat fixing and continuing at the final 30-round endpoint. It stayed closer to the clean reference over the observed recovery period, partly because it began from a clean checkpoint.
+In the retrospective follow-up, continuation had higher measured accuracy at the final 30-round endpoint. Rollback had a smaller average signed deficit below the clean reference across the four scheduled checks. This average includes its immediate return to a clean checkpoint. At the final check, continuation was closer to the clean reference.
 
 | Outcome | Fix and continue | Full-state rollback |
 | --- | --- | --- |
 | Final exact addition accuracy | 92.529% | 90.902% |
 | Average signed deficit below clean | 3.887 percentage points | 1.137 percentage points |
 | Retained rollout rounds at the endpoint | 95 | 35 |
+| Actual optimizer updates across three histories | 70 | 69 |
+| Sampled training response tokens across three histories | 48,986 | 49,261 |
+| Measured training-round time across three histories | 884.391 seconds | 924.743 seconds |
+
+The work totals cover the 30 additional rounds per history and exclude evaluation, restoration and previously incurred training. They are observed costs, not equal-compute controls. [Recorded incremental work](studies/late_repair_20261201/completed/analysis/incremental_costs.csv)
 
 At round 20, the two strategies were nearly tied, at 91.553% and 91.634%. The final gap appeared in the last ten rounds. Rollback passed the five-point recovery threshold immediately after restoration, so that threshold result does not demonstrate faster learning.
 
@@ -28,21 +31,21 @@ The numerical verifier fault accepts wrong answers up to 10% below the correct r
 
 ## What remains unresolved
 
-- The final strategies retain different amounts of training. Matching the future budget does not remove that difference.
+- The final strategies retain different amounts of training. Matching the number of future rollout rounds does not remove that difference or equalize compute.
 - The saved clean round-35 checkpoints exist, but their missing evaluation on the late-study holdout has not yet been completed.
 - Subtraction stayed around 89.2–91.0% at the two measured endpoints. That limited check does not establish that the fault had no effect on other tasks.
 - A strategy-selection predictor has not been tested on independent new histories.
 - Full-state rollback changes weights, optimizer state, random state and data position together. The observed difference does not identify one causal component.
 
-The research gap is the repair decision under explicit training budgets, together with its effects on other tasks and whether pre-repair measurements help predict the better choice. This project does not claim to introduce checkpoint restoration.
+The research question concerns the repair decision under explicit training budgets, its effects on other tasks and whether pre-repair measurements help predict the better choice. This project does not claim to introduce checkpoint restoration.
 
 ## Further experiments
 
-The [2 December extension](studies/retained_training_extension_20261202/) separates three additions. It is prepared to evaluate the missing clean reference, compares strategies at equal retained rollout depth, and expands the arithmetic task panel. A separate collection and prediction pipeline uses new source histories and keeps entire histories together when separating development from evaluation.
+The [2 December extension](studies/retained_training_extension_20261202/) is prepared to evaluate the missing clean reference, compare strategies at equal retained rollout depth, and expand the arithmetic task panel. The matched-depth arm gives rollback 60 extra correct-reward rounds to reach 95 retained rounds. It compares a different allocation of future work; it does not isolate training depth from reward history, random sampling, optimizer updates or compute. A separate collection and prediction pipeline uses new source histories and keeps entire histories together when separating development from evaluation.
 
 The [frozen optimizer-state experiment](studies/state_repair_extension_20261201/) instead compares keeping and resetting Adam state at the same faulty weights, with clean-state controls. This tests a narrower intervention than complete rollback.
 
-These additions are preparation, not completed research findings. On 2 December, the live Colab check found no active sessions and GPU allocation failed. The preserved extension folder contained only the earlier compatibility check, which made zero fresh-holdout calls. [Current execution record](docs/PROJECT_STATUS_20261202.md)
+These additions have no completed scientific results. The 3 December execution check connected to a compatible T4, but the prepared-input transfer did not complete and no new scientific training or inference started. The preserved optimizer-state qualification made zero fresh-holdout calls and discarded its update. [Execution record](docs/EXECUTION_CHECK_20261203.md)
 
 All scheduled outcomes, including null results and failures, remain part of the report. A positive result or conference acceptance is not an execution requirement.
 
@@ -59,6 +62,8 @@ A separate inference study compared sixteen model implementations on eighty shar
 ## Reproduction and sources
 
 The [current research draft](paper/RLVR_Recovery_Study_Draft.md) brings the original and late comparisons together. It reports the null result, the later tradeoff and the limits on interpretation. Prepared experiments are listed separately from completed evidence.
+
+The [reporting audit](results/reporting_audit_20261204.json), reproduced by [this arithmetic check](analysis/audit_reported_summaries.py), recalculates the existing counts, means, signed-deficit summary and work totals. It is not a new experiment or a raw-response rescore.
 
 The completed-results notebook verifies saved analysis bytes and recreates figures on CPU. Its optional raw-evidence mode repeats the frozen scoring and analysis without model calls. The late-study independent audit checked 170,496 responses with zero scoring disagreements. Software checks verify implementation behavior and are not additional experimental results.
 

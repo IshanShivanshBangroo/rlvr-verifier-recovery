@@ -1,6 +1,6 @@
 # Completed T4 recovery study
 
-Run `20261130T053915Z-research-4cdace5f` is completed and audited. All fifteen branches for seeds 1173, 1271 and 1379 are retained. **Do not resume training.** The current integrated report is [the main manuscript](../paper/RLVR_Verifier_Study.md); the final presentation and artifacts are indexed in [final delivery](FINAL_DELIVERY_20261201.md).
+Run `20261130T053915Z-research-4cdace5f` is completed and audited. All fifteen branches for seeds 1173, 1271 and 1379 are retained. **Do not resume training.** The current integrated report is [the main manuscript](../paper/RLVR_Verifier_Study.md); the dated reporting record is [final delivery](FINAL_DELIVERY_20261201.md). Course presentation materials are preserved privately.
 
 The directly retrieved original `research_completion.json` reports `completed_and_audited`, training exit zero, completed manifest, and both frozen analyses with exit zero. The finalization receipt reports `completed`, unchanged inputs, verified Drive readback and all five stages with exit zero. See [completed evidence](COMPLETED_T4_RESEARCH_20261201.md) and [the detailed local review receipt](../results/completed_t4_research/detailed_review_receipt.json). All three `random_assignment_replay.status` values are explicitly `passed`, thirty batches each, in the original matching Python runtime. A version-mismatch skip is not counted as a pass.
 
@@ -24,4 +24,4 @@ The separate sixteen-implementation inference study has 1,280 main responses and
 
 ## Expanded final reporting package
 
-The [current final-results record](FINAL_RESULTS_20261201.md) and [expanded paper delivery](FINAL_DELIVERY_20261201.md) add the complete analysis package and separately labeled fifteen-rule saved-output sensitivity. The earlier independent raw-evidence audit and completed presentation remain preserved. No new training or model generation is needed for this reporting update.
+The [current final-results record](FINAL_RESULTS_20261201.md) and [expanded paper delivery](FINAL_DELIVERY_20261201.md) add the complete analysis package and separately labeled fifteen-rule saved-output sensitivity. The earlier independent raw-evidence audit remains preserved. The completed presentation is retained privately. No new training or model generation is needed for this reporting update.

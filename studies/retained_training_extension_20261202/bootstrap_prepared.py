@@ -1,9 +1,10 @@
-"""Download and verify the separately hosted prepared inputs without model calls."""
+"""Verify and extract a privately supplied prepared-input archive without network or model calls."""
 from __future__ import annotations
-import argparse,hashlib,json,os,re,stat,tempfile,urllib.request,zipfile
+import argparse,hashlib,json,os,re,stat,tempfile,zipfile
 from pathlib import Path,PurePosixPath
 
-DEFAULT_URL='https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/research-extension-prepared.zip'
+# Kept only to validate the unchanged historical descriptor, never to fetch it.
+HISTORICAL_URL='https://rlvr-verifier-study.ishanbangroo.workers.dev/assets/research-extension-prepared.zip'
 MAX_UNCOMPRESSED=200*1024*1024
 
 def sha(path):
@@ -14,7 +15,7 @@ def sha(path):
 
 def validate_descriptor(value):
     if not isinstance(value,dict) or re.fullmatch('[0-9a-f]{64}',str(value.get('sha256',''))) is None:raise ValueError('The prepared-bundle descriptor needs its final SHA-256')
-    if value.get('url')!=DEFAULT_URL:raise ValueError('Unexpected prepared-bundle URL')
+    if value.get('url')!=HISTORICAL_URL:raise ValueError('Unexpected historical prepared-bundle identity')
     if type(value.get('bytes')) is not int or value['bytes']<=0:raise ValueError('Expected bundle size is required')
     roots=value.get('directories')
     if not isinstance(roots,list) or not roots or len(set(roots))!=len(roots) or any(not isinstance(x,str) or re.fullmatch('[a-zA-Z0-9_-]+',x) is None for x in roots):raise ValueError('Invalid prepared directory list')
@@ -54,24 +55,12 @@ def extract_verified(archive,descriptor,destination):
                 if os.path.exists(name):os.unlink(name)
     return {'status':'prepared_inputs_verified','bundle_sha256':d['sha256'],'files':len(validated),'directories':d['directories'],'model_calls':0}
 
-def fetch(descriptor_path,destination):
-    d=validate_descriptor(json.loads(Path(descriptor_path).read_text()))
-    with tempfile.TemporaryDirectory(prefix='prepared_bundle_') as temp:
-        archive=Path(temp)/'prepared.zip'
-        with urllib.request.urlopen(d['url'],timeout=60) as response, archive.open('wb') as f:
-            size=0
-            while True:
-                b=response.read(1024*1024)
-                if not b:break
-                size+=len(b)
-                if size>d['bytes']:raise ValueError('Download exceeds the recorded prepared-bundle size')
-                f.write(b)
-        return extract_verified(archive,d,destination)
-
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--descriptor',type=Path,default=Path(__file__).with_name('PREPARED_BUNDLE.json'))
-    p.add_argument('--destination',type=Path,default=Path(__file__).parent);p.add_argument('--archive',type=Path)
+    p.add_argument('--destination',type=Path,default=Path(__file__).parent)
+    p.add_argument('--archive',type=Path,required=True,help='Private local path to research-extension-prepared.zip; no public download is attempted')
     a=p.parse_args()
-    result=extract_verified(a.archive,json.loads(a.descriptor.read_text()),a.destination) if a.archive else fetch(a.descriptor,a.destination)
+    if not a.archive.is_file():p.error('Private archive not found. Supply --archive /path/to/research-extension-prepared.zip; no download or scientific execution was started.')
+    result=extract_verified(a.archive,json.loads(a.descriptor.read_text()),a.destination)
     print(json.dumps(result,indent=2))
 if __name__=='__main__':main()
