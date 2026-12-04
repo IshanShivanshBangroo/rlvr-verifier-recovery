@@ -63,6 +63,8 @@ A separate inference study compared sixteen model implementations on eighty shar
 
 The [current research draft](paper/RLVR_Recovery_Study_Draft.md) brings the original and late comparisons together. It reports the null result, the later tradeoff and the limits on interpretation. Prepared experiments are listed separately from completed evidence.
 
+The [contribution assessment](docs/RESEARCH_CONTRIBUTION_ASSESSMENT.md) compares the evidence with prior work and specifies the controls needed for a stronger state-repair claim. Its proposed pilot is separate from the unchanged frozen studies and has no results.
+
 The [reporting audit](results/reporting_audit_20261204.json), reproduced by [this arithmetic check](analysis/audit_reported_summaries.py), recalculates the existing counts, means, signed-deficit summary and work totals. It is not a new experiment or a raw-response rescore.
 
 The completed-results notebook verifies saved analysis bytes and recreates figures on CPU. Its optional raw-evidence mode repeats the frozen scoring and analysis without model calls. The late-study independent audit checked 170,496 responses with zero scoring disagreements. Software checks verify implementation behavior and are not additional experimental results.

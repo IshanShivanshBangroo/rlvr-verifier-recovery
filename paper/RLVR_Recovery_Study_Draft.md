@@ -24,6 +24,10 @@ Moya, Thornley and Lin study limits of verifier-only information and audit-based
 
 Lu et al. study online environment repair for coding agents [3]. Section 6.3 includes repair starting from a corrupted checkpoint, with residual exploitation on held-out environments. That condition continues from the corrupted model state; it does not restore an earlier clean model checkpoint. Post-corruption rescue and persistence are therefore established concerns. The present comparison separates continuation from complete historical-state restoration under a fixed additional-round budget.
 
+Optimizer repair also has relevant precedents. Asadi, Fakoor and Sabach reset optimizer state when the objective changes in deep value learning [4]. Ellis et al. instead reset Adam's timestep while retaining its moments [5]. They find that full reset can harm on-policy learning and that timestep reset can act like a learning-rate schedule. A benefit from resetting Adam after verifier correction would therefore need timestep-only and learning-rate controls before being attributed to harmful moment estimates.
+
+SimHack predicts reward-hacking onset from learned training dynamics and uses its predictions to screen curricula on unseen recipes and model scales [6]. Prediction-guided intervention is consequently an established research direction. The narrower prospective question here is whether pre-repair measurements can choose a useful state intervention after permanent correction. The completed comparison does not answer that question.
+
 ## 3. Methods
 
 ### Model, reward rule and training
@@ -139,6 +143,10 @@ Prepared studies address separate questions. Evaluating clean35 would fill the m
 
 A separate predictor study requires new source histories, features available before repair and a test partition containing entire held-out histories. Questions or descendant checkpoints from the same source history cannot be treated as independent training replications. These experiments are prepared, not completed. I report no new recovery, spread or prediction result from them.
 
+The existing predictor collection includes affected-weight reset but no clean-weight reset arm. It therefore cannot estimate whether the reset effect differs between clean and affected histories. Its frozen five-feature predictor chooses only continuation or controlled rollback, so it does not test a three-action repair rule. The separate optimizer-state study does include clean keep/reset controls, but neither study identifies moment effects separately from Adam's counter and effective step-size changes. Their frozen protocols and primary endpoints remain unchanged.
+
+A stronger state-repair hypothesis needs a separately frozen pilot comparing continuation, full Adam reset, timestep-only reset and a learning-rate restart control at the same affected weights, with clean-history controls and common future schedules. Direct update and gradient measurements would test the proposed explanation. Only after such effects replicate would a new selector study be justified, with all constant repair actions, a development-tuned severity rule and a short-trial baseline whose cost is included. The [contribution assessment](../docs/RESEARCH_CONTRIBUTION_ASSESSMENT.md) specifies this proposal and its limits. It is not a completed result or a replacement primary analysis.
+
 ## 6. Limits and reproducibility
 
 The evidence covers one model, one fault family, synthetic arithmetic and three reused histories. The later intervention was selected after the original result. Sparse checks can miss changes between observations, and the numerical patterns do not represent every practical verifier failure. The separate cross-model inference study measures fault susceptibility without training; it cannot broaden these recovery conclusions to other models.
@@ -156,3 +164,9 @@ The [completed-results notebook](../notebooks/Completed_RLVR_Results.ipynb) recr
 [2] Moya, C., Thornley, E., and Lin, G. *Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control*. 2026. Sections 4–6. https://arxiv.org/pdf/2609.35677
 
 [3] Lu, S., Mao, R., Chen, Z., Ying, C., Chen, B., Hu, D., and Yu, T. *Online Environment Repair for Coding Agents*. 2026. Section 6.3. https://arxiv.org/html/2611.32037v1
+
+[4] Asadi, K., Fakoor, R., and Sabach, S. *Resetting the Optimizer in Deep RL: An Empirical Study*. NeurIPS 2023. https://papers.nips.cc/paper/2023/file/e4bf5c3245fd92a4554a16af9803b757-Paper-Conference.pdf
+
+[5] Ellis, B., Jackson, M. T., Lupu, A., Goldie, A. D., Fellows, M., Whiteson, S., and Foerster, J. N. *Adam on Local Time: Addressing Nonstationarity in RL with Relative Adam Timesteps*. NeurIPS 2024. Sections 4–5. https://proceedings.neurips.cc/paper_files/paper/2024/file/f2733d3b0dde1d74995f35a9cf442d38-Paper-Conference.pdf
+
+[6] Deng, J., Bie, A., and Ponomareva, N. *SimHack: Predicting the onset of detectable reward hacking before RL training*. 2026. Version 1, sections 4–5. https://arxiv.org/html/2610.28707v1
