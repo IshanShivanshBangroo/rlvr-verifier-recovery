@@ -1,5 +1,7 @@
 """CPU-only integrity fixtures. No model calls or experimental results."""
 import copy, importlib.util, json, sys, tempfile, unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 from pathlib import Path
 
 HERE=Path(__file__).resolve().parent
@@ -8,6 +10,7 @@ sys.path.insert(0,str(HERE))
 import prepare_component_repair as prep
 import run_component_repair as runner
 import analyze_component_repair as analysis
+import launch_colab as launcher
 
 class PreparationIntegrity(unittest.TestCase):
     def setUp(self):
@@ -100,5 +103,43 @@ class PreparationIntegrity(unittest.TestCase):
         self.assertEqual(primary['question'].mean(),1)
         self.assertEqual(interaction['question'].mean(),0)
         self.assertEqual(len(rows),12)
+
+class QualificationRecovery(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.root=Path(self.temp.name)
+        self.prepared=self.root/'prepared';self.prepared.mkdir()
+        (self.prepared/'FREEZE.json').write_text('{"CPU_fixture":true}')
+        self.backup=self.root/'private';self.original=self.root/'original_qualification';self.original.mkdir()
+        cp=self.original/'discarded_qualification_state.pt';cp.write_bytes(b'CPU fixture, not a checkpoint')
+        self.q={'status':'passed','freeze_sha256':prep.sha(self.prepared/'FREEZE.json'),
+            'rough_total_seconds':1,'planning_seconds_with_50pct_margin':1.5,
+            'discarded_checkpoint':{'sha256':prep.sha(cp),'size_bytes':cp.stat().st_size}}
+        prep.write_json(self.original/'qualification.json',self.q)
+        launcher.copied_qualification(self.original,self.backup/'qualification')
+        self.work=self.root/'work'
+        self.args=SimpleNamespace(prepared=self.prepared,source_run=self.root/'source',work_root=self.work,
+            backup_root=self.backup,mode='qualify',max_hours=6)
+    def tearDown(self):self.temp.cleanup()
+    def test_private_qualification_only_recovery_does_not_call_model(self):
+        self.assertFalse((self.backup/'snapshots/LATEST.json').exists())
+        with patch.object(launcher,'check_frozen',return_value={}),patch.object(launcher.subprocess,'run') as model_call:
+            launcher.launch(self.args)
+        model_call.assert_not_called()
+        self.assertEqual(prep.read_json(self.work/'qualification/qualification.json'),self.q)
+        self.assertEqual(prep.read_json(self.work/'launcher_status.json')['status'],'qualified')
+        self.assertEqual(prep.sha(self.work/'qualification/discarded_qualification_state.pt'),self.q['discarded_checkpoint']['sha256'])
+    def test_corrupted_private_qualification_blocks_without_model_call(self):
+        (self.backup/'qualification/discarded_qualification_state.pt').write_bytes(b'corrupt')
+        with patch.object(launcher,'check_frozen',return_value={}),patch.object(launcher.subprocess,'run') as model_call:
+            with self.assertRaisesRegex(ValueError,'inventory/hash mismatch'):launcher.launch(self.args)
+        model_call.assert_not_called();self.assertFalse((self.work/'qualification').exists())
+    def test_failed_or_wrong_freeze_qualification_blocks_without_model_call(self):
+        for status,freeze in [('failed',self.q['freeze_sha256']),('passed','0'*64)]:
+            source=self.backup/'qualification';q={**self.q,'status':status,'freeze_sha256':freeze}
+            prep.write_json(source/'qualification.json',q)
+            prep.write_json(source/'QUALIFICATION_BACKUP.json',{'status':'verified_qualification_backup','files':launcher.qualification_inventory(source)})
+            with patch.object(launcher,'check_frozen',return_value={}),patch.object(launcher.subprocess,'run') as model_call:
+                with self.assertRaisesRegex(ValueError,'another freeze'):launcher.launch(self.args)
+            model_call.assert_not_called();self.assertFalse((self.work/'qualification').exists())
 
 if __name__=='__main__':unittest.main()

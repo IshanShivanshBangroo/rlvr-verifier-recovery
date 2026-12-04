@@ -37,14 +37,51 @@ def restore(prepared,target,backup_root):
     finally:
         if temp.exists():shutil.rmtree(temp)
 
+def qualification_inventory(directory):
+    result={}
+    for p in sorted(Path(directory).iterdir()):
+        if p.name=='QUALIFICATION_BACKUP.json':continue
+        if p.is_symlink() or not p.is_file():raise ValueError('Unexpected qualification backup member')
+        result[p.name]={'sha256':sha(p),'bytes':p.stat().st_size}
+    return result
+
 def copied_qualification(directory,target):
-    target.mkdir(parents=True,exist_ok=True)
-    for p in directory.iterdir():
-        if not p.is_file():continue
-        dest=target/p.name
-        if dest.exists() and sha(dest)!=sha(p):raise ValueError('Persistent qualification differs; preserve both attempts separately')
+    directory,target=Path(directory),Path(target);target.mkdir(parents=True,exist_ok=True)
+    inventory=qualification_inventory(directory)
+    for name,info in inventory.items():
+        p=directory/name;dest=target/name
+        if dest.exists() and sha(dest)!=info['sha256']:raise ValueError('Persistent qualification differs; preserve both attempts separately')
         if not dest.exists():shutil.copyfile(p,dest)
-        if sha(dest)!=sha(p):raise ValueError('Qualification backup readback mismatch')
+        if sha(dest)!=info['sha256'] or dest.stat().st_size!=info['bytes']:raise ValueError('Qualification backup readback mismatch')
+    if qualification_inventory(target)!=inventory:raise ValueError('Qualification backup inventory differs')
+    receipt={'status':'verified_qualification_backup','files':inventory}
+    marker=target/'QUALIFICATION_BACKUP.json'
+    if marker.exists() and read_json(marker)!=receipt:raise ValueError('Existing qualification backup receipt differs')
+    if not marker.exists():atomic_json(marker,receipt)
+    if read_json(marker)!=receipt:raise ValueError('Qualification backup receipt readback failed')
+
+def restore_qualification(prepared,source,target):
+    prepared,source,target=Path(prepared),Path(source),Path(target)
+    if target.exists():raise ValueError('Qualification restore requires missing local output')
+    marker=read_json(source/'QUALIFICATION_BACKUP.json')
+    if marker.get('status')!='verified_qualification_backup' or qualification_inventory(source)!=marker.get('files'):
+        raise ValueError('Persistent qualification inventory/hash mismatch')
+    q=read_json(source/'qualification.json')
+    if q.get('status')!='passed' or q.get('freeze_sha256')!=sha(prepared/'FREEZE.json'):
+        raise ValueError('Persistent qualification is failed, incomplete or belongs to another freeze')
+    checkpoint=source/'discarded_qualification_state.pt';expected=q.get('discarded_checkpoint',{})
+    if (not checkpoint.is_file() or sha(checkpoint)!=expected.get('sha256') or checkpoint.stat().st_size!=expected.get('size_bytes')):
+        raise ValueError('Persistent qualification checkpoint differs')
+    target.parent.mkdir(parents=True,exist_ok=True)
+    temporary=Path(tempfile.mkdtemp(prefix='.qualification-restore-',dir=target.parent))
+    try:
+        for name in marker['files']:
+            shutil.copyfile(source/safe_rel(name),temporary/safe_rel(name))
+        if qualification_inventory(temporary)!=marker['files']:raise ValueError('Restored qualification hash/readback mismatch')
+        os.replace(temporary,target)
+    finally:
+        if temporary.exists():shutil.rmtree(temporary)
+    return q
 
 def launch(args):
     prepared=args.prepared.resolve();source=args.source_run.resolve();work=args.work_root.resolve();persistent=args.backup_root.resolve()
@@ -60,10 +97,11 @@ def launch(args):
         if args.mode=='restore':
             restore(prepared,run,persistent)
             if not qualification.exists() and (persistent/'qualification').is_dir():
-                shutil.copytree(persistent/'qualification',qualification)
-                copied_qualification(qualification,persistent/'qualification')
+                restore_qualification(prepared,persistent/'qualification',qualification)
             atomic_json(status,{'status':'restored','mode':'restore'});return
         if args.mode=='qualify':
+            if not qualification.exists() and (persistent/'qualification').exists():
+                restore_qualification(prepared,persistent/'qualification',qualification)
             if (qualification/'qualification.json').exists():
                 q=read_json(qualification/'qualification.json')
                 if q.get('status')!='passed' or q.get('freeze_sha256')!=sha(prepared/'FREEZE.json'):
@@ -105,6 +143,8 @@ def launch(args):
         atomic_json(status,{'status':'completed_audited_analyzed','mode':'run','audit':str(audit),'snapshot':snapshot})
     except BaseException as exc:
         atomic_json(status,{'status':'failed','mode':args.mode,'error':repr(exc)});raise
+    finally:
+        lock.close()
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('mode',choices=['qualify','run','restore'])
