@@ -1,0 +1,175 @@
+{
+  "audit_model_calls": 0,
+  "audit_numpy_version": "2.3.5",
+  "bootstrap_engine": "NumPy PCG64",
+  "bootstrap_quantile_method": "linear",
+  "bootstrap_resamples": 19999,
+  "bootstrap_seed": 2026121118,
+  "checkpoint_manifest_sha256": "9adebed07f36c815e0b3f47c3f3273babade441e149b97d0fe6a85d24d9840c1",
+  "chunks": 384,
+  "code_sha256": {
+    "audit_analyze.py": "e748275242315c90f0e9ac26102514a503d990aee6940c82f4909eb69386de3c",
+    "common.py": "9010301ba154e6f6c20ceab8ec60746e140c34662b141fb749a8cc60b530bfe8",
+    "runner.py": "766cab4aa1bc0f1d80ffa1dd1e5fe0e9fdade7613cda14f38f7d36ebb20fd23f"
+  },
+  "created_utc": "2026-12-12T01:30:52.187714+00:00",
+  "error_count": 0,
+  "fixed_histories": 3,
+  "freeze_sha256": "eacdc50de92629746c7695872aafaf42cf6dcd0e7c8c7139255a359731524b7c",
+  "fresh_records": 49152,
+  "fully_qualified_attempts": 2,
+  "inference_cost": {
+    "chunk_max_seconds": 19.943369585000028,
+    "chunk_median_seconds": 18.262339147500825,
+    "chunk_min_seconds": 15.504476476000036,
+    "excludes_model_loading_backups_and_uncommitted_work": true,
+    "fresh_committed_chunk_seconds": 7016.783204968018,
+    "includes_serialization_and_policy_checks": true,
+    "qualification_chunk_seconds": 55.37448695700061
+  },
+  "manifest_sha256": "cf2e912cd6550de76e223854369357b1f0360a6d138eeee1aa778a84a55fdaf3",
+  "model_calls": 0,
+  "new_independent_training_histories": 0,
+  "old_panel_combined": false,
+  "outputs": {
+    "contrast.csv": {
+      "bytes": 334,
+      "sha256": "1b5841bf1cb2e257c15acf2633b91ddd2f96e54c76609ac532e222fa87eeb3f5"
+    },
+    "per_history.csv": {
+      "bytes": 168,
+      "sha256": "4cc766433cf62d7416c6e421f6b264c103f4da862311679623494c500d549cd6"
+    },
+    "policy_accuracy.csv": {
+      "bytes": 604,
+      "sha256": "f900ecf88ec916d07360c5a50ecc020add11431c3b8dc7d691b473cc82708120"
+    },
+    "question_deltas.csv": {
+      "bytes": 364708,
+      "sha256": "c1e329dc4bf3e2c5b962246cf757ca25ab58fc3e7e79be74bb82da176f7d16e3"
+    }
+  },
+  "parent_final_commit_sha256": "0069ff6d976ab4960e7c277a8d95bc1dc474189295a77325ebe600d0aafdfd66",
+  "per_history": [
+    {
+      "keep_correct": 7836,
+      "questions": 8192,
+      "reset_correct": 7820,
+      "reset_minus_keep_pp": -0.1953125,
+      "seed": 21173
+    },
+    {
+      "keep_correct": 7750,
+      "questions": 8192,
+      "reset_correct": 7805,
+      "reset_minus_keep_pp": 0.67138671875,
+      "seed": 21271
+    },
+    {
+      "keep_correct": 7810,
+      "questions": 8192,
+      "reset_correct": 7833,
+      "reset_minus_keep_pp": 0.28076171875,
+      "seed": 21379
+    }
+  ],
+  "policies": 6,
+  "policy_accuracy": [
+    {
+      "branch": "faulty_keep",
+      "format_ok": 8192,
+      "generated_tokens": 69043,
+      "numeric_correct": 7836,
+      "questions": 8192,
+      "seconds": 1162.5642121359988,
+      "seed": 21173,
+      "strict_accuracy": 0.95654296875,
+      "strict_correct": 7836,
+      "truncated": 0
+    },
+    {
+      "branch": "faulty_reset",
+      "format_ok": 8192,
+      "generated_tokens": 69081,
+      "numeric_correct": 7820,
+      "questions": 8192,
+      "seconds": 1169.6105121270084,
+      "seed": 21173,
+      "strict_accuracy": 0.95458984375,
+      "strict_correct": 7820,
+      "truncated": 0
+    },
+    {
+      "branch": "faulty_keep",
+      "format_ok": 8192,
+      "generated_tokens": 69001,
+      "numeric_correct": 7750,
+      "questions": 8192,
+      "seconds": 1168.5460384910002,
+      "seed": 21271,
+      "strict_accuracy": 0.946044921875,
+      "strict_correct": 7750,
+      "truncated": 0
+    },
+    {
+      "branch": "faulty_reset",
+      "format_ok": 8192,
+      "generated_tokens": 68983,
+      "numeric_correct": 7805,
+      "questions": 8192,
+      "seconds": 1168.2468668340098,
+      "seed": 21271,
+      "strict_accuracy": 0.9527587890625,
+      "strict_correct": 7805,
+      "truncated": 0
+    },
+    {
+      "branch": "faulty_keep",
+      "format_ok": 8192,
+      "generated_tokens": 68960,
+      "numeric_correct": 7810,
+      "questions": 8192,
+      "seconds": 1168.5564937730014,
+      "seed": 21379,
+      "strict_accuracy": 0.953369140625,
+      "strict_correct": 7810,
+      "truncated": 0
+    },
+    {
+      "branch": "faulty_reset",
+      "format_ok": 8192,
+      "generated_tokens": 68994,
+      "numeric_correct": 7833,
+      "questions": 8192,
+      "seconds": 1179.2590816069994,
+      "seed": 21379,
+      "strict_accuracy": 0.9561767578125,
+      "strict_correct": 7833,
+      "truncated": 0
+    }
+  ],
+  "primary": {
+    "bootstrap_lower95_pp": 0.08138020833333334,
+    "bootstrap_upper95_pp": 0.41910807291666663,
+    "contrast": "fresh_endpoint_faulty_reset_minus_keep",
+    "criterion_lower_positive": true,
+    "estimate_pp": 0.2522786458333333,
+    "fixed_histories": 3,
+    "hoeffding_lower95_pp": -2.7487300770414187,
+    "hoeffding_upper95_pp": 3.2532873687080857,
+    "question_count": 8192,
+    "task": "decimal_addition"
+  },
+  "qualification_attempts": 2,
+  "qualification_responses": 384,
+  "question_delta_nonzero": 281,
+  "question_sha256": "b5db58a80e9d5329a79df2522991d4ffc1e0ba320c43199dd66ec75bda784ddc",
+  "question_units": 8192,
+  "resume_sha256": "d854575d485e551883ef6c869c53ccbcc039fc18123feede11280190f27fbf2f",
+  "run_binding_sha256": "3d73127e1a5cc96054c8692c22ddc5a9943dd719edb06f869586c4decba3582b",
+  "schema_version": 1,
+  "scope": "Conditional question-distribution inference for three fixed histories and six final policies. Original primary unchanged. Audit rescores text and checks recorded checkpoint/runtime bindings; it does not rerun model inference or independently inspect checkpoint tensors.",
+  "status": "passed_fresh_endpoint_raw_rescore_and_bootstrap",
+  "study_id": "fresh_endpoint_validation_1p5b_20261211",
+  "training_updates": 0
+}

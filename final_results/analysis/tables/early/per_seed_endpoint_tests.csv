@@ -1,0 +1,7 @@
+paired_questions,left_correct,right_correct,both_correct,left_only_correct,right_only_correct,both_wrong,discordant_pairs,left_minus_right,left_minus_right_pp,exact_two_sided_mcnemar_p,zero_discordance_one_sided_95_upper,seed,task,left,right,external_step,role,holm_adjusted_p
+2048,1868,1874,1832,36,42,138,78,-0.0029296875,-0.29296875,0.5715867180030723,,1173,decimal_addition,rollback,continue,65,secondary_holm_family_of_three,1.0
+2048,1873,1865,1840,33,25,150,58,0.00390625,0.390625,0.358143301806138,,1271,decimal_addition,rollback,continue,65,secondary_holm_family_of_three,1.0
+2048,1878,1871,1851,27,20,150,47,0.00341796875,0.341796875,0.38169339766321275,,1379,decimal_addition,rollback,continue,65,secondary_holm_family_of_three,1.0
+2048,1842,1849,1830,12,19,187,31,-0.00341796875,-0.341796875,0.28104151505976915,,1173,decimal_subtraction,rollback,continue,65,exploratory_unadjusted,
+2048,1842,1847,1828,14,19,187,33,-0.00244140625,-0.244140625,0.48685024166479707,,1271,decimal_subtraction,rollback,continue,65,exploratory_unadjusted,
+2048,1838,1866,1827,11,39,171,50,-0.013671875,-1.3671875,9.021490107130603e-05,,1379,decimal_subtraction,rollback,continue,65,exploratory_unadjusted,

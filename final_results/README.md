@@ -2,7 +2,7 @@
 
 Ishan Shivansh Bangroo, IST 597-002, The Pennsylvania State University.
 
-The completed experiments examine how retained weights and Adam state affect recovery after a systematic verifier error. The 0.5B and 1.5B optimizer studies each completed 450 repair rounds. The additional 1.5B counter control completed 180 rounds. The endpoint evaluation collected all 49,152 responses from six policies on 8,192 new addition questions.
+All experiments reported in the final report are complete. The completed experiments examine how retained weights and Adam state affect recovery after a systematic verifier error. The 0.5B and 1.5B optimizer studies each completed 450 repair rounds. The additional 1.5B counter control completed 180 rounds. The endpoint evaluation collected all 49,152 responses from six policies on 8,192 new addition questions.
 
 ## Findings
 
@@ -18,13 +18,20 @@ The intervals resample questions and condition on three training histories at ea
 
 ## Reproduce the numerical results and figures
 
-Open [the completed-results notebook](../notebooks/Final_Results.ipynb) in Colab and use a CPU runtime. When prompted, upload the private `IST597_002_Conference_Analysis.zip`. The notebook verifies its exact SHA-256 before extraction and runs the verification package from that upload. The ZIP is not hosted in this repository.
+Open [the completed-results notebook](../notebooks/Final_Results.ipynb) in Colab and run its cells in a CPU runtime. It automatically downloads the public analysis package. No private upload or GPU is required.
 
-The public [aggregate tables](summaries/) report the completed estimates. The [analysis source](analysis_source/) provides the underlying statistical and plotting code. Recomputing the estimates from saved individual responses requires the private package, including its question vectors and integrity manifest.
+For a local checkout, run these commands from the repository root.
 
-With that package, the checks rescore 368,640 evaluation responses, reproduce 100 original contrasts with both bootstrap bounds, check the fresh endpoint estimate, examine the 1,080 optimizer repair rounds and rebuild seven vector figures. The fresh endpoint uses 19,999 bootstrap resamples and is evaluated separately from the original question panel.
+```bash
+python -m pip install -r final_results/analysis/requirements.txt
+python -B final_results/analysis/run_checks.py --plots rebuilt_figures
+```
 
-These commands verify saved evidence. They do not retrain models or rerun GPU inference. The [experiment source snapshots](experiment_source/README.md) make the original implementations inspectable. Source checkpoints and private execution archives are excluded.
+The public [analysis package](analysis/) includes saved arithmetic responses, paired question vectors and the source settings and integrity records needed for these checks. The [aggregate tables](summaries/) provide a shorter view of the completed estimates. Use a new output directory for every figure build.
+
+The checks rescore 368,640 evaluation responses, reproduce 100 original contrasts with both bootstrap bounds, check the fresh endpoint estimate, examine the 1,080 optimizer repair rounds and rebuild seven vector figures. The fresh endpoint uses 19,999 bootstrap resamples and is evaluated separately from the original question panel. [COMPLETION.md](COMPLETION.md) lists each completed component and its supporting files.
+
+The notebook verifies saved results and does not repeat GPU training or inference. The [experiment source snapshots](experiment_source/README.md) make the original implementations inspectable. Source checkpoints and operational recovery archives remain excluded. Limitations about sample size and generalization describe the completed evidence's scope.
 
 ## Figure files
 

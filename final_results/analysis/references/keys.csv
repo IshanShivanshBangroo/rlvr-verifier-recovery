@@ -1,0 +1,43 @@
+CSV row,BibTeX key,First author,Year,Locator
+1,cobbe2021verifiers,Karl Cobbe,2021,https://arxiv.org/abs/2110.14168v2
+2,khalifa2026countdown,Muhammad Khalifa,2026,10.18653/2026.emnlp-main.1902
+3,plesner2026imperfect,Andreas Plesner,2026,https://arxiv.org/abs/2604.07666v2
+4,rad2026rate,Ali Rad,2026,https://proceedings.mlr.press/v306/rad26b.html
+5,egashira2026delay,Kazuki Egashira,2026,https://arxiv.org/abs/2605.02909v3
+6,cai2025imperfect,Xin-Qiang Cai,2025,https://arxiv.org/abs/2510.00915v5
+7,moya2026verifier,Christian Moya,2026,https://arxiv.org/abs/2609.35677v2
+8,lu2026repair,Sheng Lu,2026,https://arxiv.org/abs/2611.32037v1
+9,zhou2026susceptibility,Yufa Zhou,2026,https://arxiv.org/abs/2612.10167v1
+10,nikishin2022primacy,Evgenii Nikishin,2022,https://proceedings.mlr.press/v162/nikishin22a.html
+11,dohare2024plasticity,Shibhansh Dohare,2024,10.1038/s41586-024-07711-7
+12,asadi2023resetting,Kavosh Asadi,2023,10.52202/075280-3164
+13,ellis2024adam,Benjamin Ellis,2024,10.52202/079017-4276
+14,liu2025prorl,Mingjie Liu,2025,10.52202/085713-0608
+15,liu2025scaling,Mingjie Liu,2025,https://arxiv.org/abs/2507.12507v1
+16,qwen2024technical,Qwen Team,2024,https://arxiv.org/abs/2412.15115v2
+17,hu2022lora,Edward J. Hu,2022,https://arxiv.org/abs/2106.09685v2
+18,shao2024deepseekmath,Zhihong Shao,2024,https://arxiv.org/abs/2402.03300v3
+19,kingma2015adam,Diederik P. Kingma,2015,https://arxiv.org/pdf/1412.6980v9
+20,loshchilov2019decoupled,Ilya Loshchilov,2019,https://arxiv.org/abs/1711.05101v3
+21,lyle2023plasticity,Clare Lyle,2023,https://proceedings.mlr.press/v202/lyle23b.html
+22,koehn2004statistical,Philipp Koehn,2004,https://aclanthology.org/W04-3250/
+23,miller2024errorbars,Evan Miller,2024,https://arxiv.org/abs/2411.00640v1
+24,efron1981intervals,Bradley Efron,1981,10.2307/3314608
+25,qin2026turnover,Chuanyu Qin,2026,https://arxiv.org/abs/2606.03087v2
+26,mukherjee2026adam,Sagnik Mukherjee,2026,https://proceedings.mlr.press/v306/mukherjee26c.html
+27,wang2026momentum,Kaifei Wang,2026,https://arxiv.org/abs/2610.20413v1
+28,golestaneh2026protection,Pegah Golestaneh,2026,https://arxiv.org/abs/2612.16785v1
+29,yan2025addition,Yang Yan,2025,10.18653/v1/2025.emnlp-main.681
+30,singh2024tokenization,Aaditya K. Singh,2024,https://arxiv.org/abs/2402.14903v1
+31,huang2026robustness,Yuzhen Huang,2026,10.18653/2026.emnlp-main.255
+32,lee2026mathqueue,Jonghyun Lee,2026,10.18653/2026.mathnlp-main.9
+33,gao2026moments,Mingyu Gao,2026,https://arxiv.org/abs/2612.11735v2
+34,dror2019dominance,Rotem Dror,2019,10.18653/v1/P19-1266
+35,agarwal2021precipice,Rishabh Agarwal,2021,https://proceedings.neurips.cc/paper_files/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html
+36,huan2026transfer,Maggie Ziyu Huan,2026,https://proceedings.mlr.press/v306/huan26a.html
+37,shao2026spurious,Rulin Shao,2026,https://proceedings.mlr.press/v306/shao26d.html
+38,balles2018dissecting,Lukas Balles,2018,https://proceedings.mlr.press/v80/balles18a.html
+39,hoeffding1963inequalities,Wassily Hoeffding,1963,10.1080/01621459.1963.10500830
+40,dror2018hitchhiker,Rotem Dror,2018,10.18653/v1/P18-1128
+41,fagerland2013mcnemar,Morten W. Fagerland,2013,10.1186/1471-2288-13-91
+42,holm1979procedure,Sture Holm,1979,https://www.jstor.org/stable/4615733

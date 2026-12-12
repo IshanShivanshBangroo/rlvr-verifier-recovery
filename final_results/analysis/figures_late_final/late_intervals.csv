@@ -1,0 +1,4 @@
+summary,estimate_pp,lower_pp,upper_pp,role,source_contrast,source_multiplier
+Immediate,9.114583333333332,7.259114583333334,10.986328124999998,secondary_baseline_diagnostic,pre_fault_minus_faulty_at_fresh_baseline,1
+Window average,2.7506510416666665,1.714409722222222,3.808593749999999,secondary,rollback_minus_continue_time_averaged_deficit,-1
+Round 30,-1.6276041666666665,-2.24609375,-1.025390625,primary,rollback_minus_continue_endpoint,1

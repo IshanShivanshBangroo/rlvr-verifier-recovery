@@ -1,0 +1,39 @@
+{
+  "actual_optimizer_updates": 230,
+  "archive_sha256": "cea88252552dcf49bfd1def06718bb65c4bf9f9e89bf683c381455d5324d3dc0",
+  "checked_utc": "2026-12-11T14:35:19.445793+00:00",
+  "counter_completed_by_this_script": false,
+  "counts": {
+    "accuracy_cells": 90,
+    "independently_recomputed_bootstrap_intervals": 20,
+    "per_history_contrasts": 60,
+    "pooled_contrasts": 20,
+    "question_units_per_task": 512,
+    "resamples_per_task": 19999,
+    "rescored_evaluation_responses": 46080,
+    "rescored_training_responses": 28800,
+    "training_round_metrics": 450
+  },
+  "figures_created": true,
+  "largest_numeric_difference_pp": 0.0,
+  "model_calls": 0,
+  "parent_final_commit_sha256": "0069ff6d976ab4960e7c277a8d95bc1dc474189295a77325ebe600d0aafdfd66",
+  "primary": {
+    "bootstrap_95_pp": [
+      -0.2604166666666666,
+      1.2369791666666665
+    ],
+    "estimate_pp": 0.5208333333333334,
+    "hoeffding_95_pp": [
+      -11.483201558165675,
+      12.524868224832343
+    ],
+    "role": "primary"
+  },
+  "raw_audit_sha256": "34df917ba9247b09db1bfe19d7d37b8799d7602a5b276d3723cbae600ef683a0",
+  "report_finalized": false,
+  "retained_completed_by_this_script": false,
+  "status": "completed_parent_independently_audited",
+  "table_audit_sha256": "e34d6ecc2a0ffe9b5760f9f4221862ab4cfe918d54f6387717a284fd938201e3",
+  "training_updates_performed": 0
+}

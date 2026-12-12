@@ -1,0 +1,105 @@
+{
+  "arm": "rollback_matched95",
+  "base": {
+    "branches": [
+      "clean",
+      "never_fixed",
+      "continue",
+      "rollback",
+      "random"
+    ],
+    "checkpoint_every": 10,
+    "clean_steps": 5,
+    "compact_checkpoints": true,
+    "data": {
+      "dev_n": 32,
+      "screen_n": 128,
+      "seed": 871032,
+      "test_n": 2048,
+      "train_n": 512
+    },
+    "device": "cuda",
+    "eval_every": 10,
+    "eval_generation_batch_size": 16,
+    "eval_limit": null,
+    "eval_max_new_tokens": 32,
+    "fault_steps": 30,
+    "generation_batch_size": 4,
+    "group_size": 8,
+    "learning_rate": 0.0001,
+    "lora_rank": 8,
+    "max_new_tokens": 32,
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "prompt_style": "fewshot",
+    "prompts_per_step": 8,
+    "protocol_sha256": "f3b5f07f6e548e3660b8a1441f508a1e5a106ee131e920b0ae189a96e585c6ee",
+    "recovery_steps": 30,
+    "resume_every": 5,
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "screen_samples": 8,
+    "screen_threshold": 7,
+    "seeds": [
+      1173,
+      1271,
+      1379
+    ],
+    "stage": "research",
+    "update_microbatch_size": 1
+  },
+  "expected_round_records": 180,
+  "expected_training_responses": 11520,
+  "extra_rounds": 60,
+  "initial_retained_rounds": 35,
+  "interpretation": "Matched retained rollout depth, not matched successful updates, tokens, time or isolated mechanism",
+  "new_training_histories": false,
+  "primary": "rollback95_minus_unchanged_continuation95_strict_addition",
+  "retained_checkpoints": [
+    35,
+    45,
+    55,
+    65,
+    75,
+    85,
+    95
+  ],
+  "reward_mode": "clean",
+  "rng_policy": "new explicit per-history per-round generation and update seeds",
+  "seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "source_lineage": {
+    "1173": {
+      "bytes": 6620153,
+      "expected_initial_cursor": 280,
+      "extra_rounds": 60,
+      "path": "seed_1173/rollback/final.pt",
+      "sha256": "3f1aa41cd27f2b8b6a1bbe76bed75505eeac443216099a01fc4d9fb56ccaa62e",
+      "source_retained_rounds": 35,
+      "target_retained_rounds": 95
+    },
+    "1271": {
+      "bytes": 6620281,
+      "expected_initial_cursor": 280,
+      "extra_rounds": 60,
+      "path": "seed_1271/rollback/final.pt",
+      "sha256": "c45d6d27e9e087dac1b1d26421e361a8f9d9dd7957ae653f33156281602f31c2",
+      "source_retained_rounds": 35,
+      "target_retained_rounds": 95
+    },
+    "1379": {
+      "bytes": 6620281,
+      "expected_initial_cursor": 280,
+      "extra_rounds": 60,
+      "path": "seed_1379/rollback/final.pt",
+      "sha256": "488cc3037f86df6932ac6516289a1166c5d2004b8516764a3e65e4988a9f2bff",
+      "source_retained_rounds": 35,
+      "target_retained_rounds": 95
+    }
+  },
+  "source_state": "complete saved rollback35; optimizer, scheduler and cursor retained",
+  "status": "prepared_not_executed",
+  "study": "retained_training_extension_20261202",
+  "target_retained_rounds": 95
+}

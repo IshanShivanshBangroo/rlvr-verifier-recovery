@@ -1,0 +1,92 @@
+{
+  "analysis": {
+    "bootstrap_engine": "NumPy PCG64",
+    "bootstrap_quantile_method": "linear",
+    "confidence_level": 0.95,
+    "criterion": "two-sided paired-percentile 95% lower bound strictly above zero",
+    "estimator": "100 * mean_question(mean_history(reset_strict - keep_strict))",
+    "history_generalization": false,
+    "interim_effect_analysis": false,
+    "old_panel_combined": false,
+    "question_count_extension": false,
+    "sampling_unit": "question with complete six-policy vector",
+    "scope": "Conditional question-distribution inference for three fixed 1.5B histories and their six final policies; no new histories or pooled original/follow-up result"
+  },
+  "arms": [
+    "faulty_keep",
+    "faulty_reset"
+  ],
+  "bootstrap_resamples": 19999,
+  "bootstrap_seed": 2026121118,
+  "chunk_size": 128,
+  "design_status": "prospectively_specified_followup_after_observed_parent_results",
+  "eval_generation_batch_size": 16,
+  "expected_runtime": {
+    "cuda": "13.0",
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu": "Tesla T4",
+    "gradient_checkpointing": true,
+    "gradient_checkpointing_use_reentrant": false,
+    "lora_rank": 8,
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "packages": {
+      "huggingface-hub": "0.36.0",
+      "numpy": "2.4.6",
+      "peft": "0.17.1",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1"
+    },
+    "parameters": 1544803840,
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "trainable_parameters": 1089536
+  },
+  "final_followup_round": 30,
+  "greedy": true,
+  "group_size": 1,
+  "max_new_tokens": 32,
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n_expected_chunks": 384,
+  "n_expected_fresh_responses": 49152,
+  "n_qualification_responses_per_attempt": 192,
+  "new_training_steps": 0,
+  "no_automatic_scientific_retries": true,
+  "operational_wall_hours_default": 3,
+  "parent_final_commit_sha256": "0069ff6d976ab4960e7c277a8d95bc1dc474189295a77325ebe600d0aafdfd66",
+  "qualification_fields": [
+    "input_ids",
+    "response_ids",
+    "text",
+    "truncated",
+    "generated_tokens",
+    "finish_reason",
+    "parser_version",
+    "format_ok",
+    "numeric_correct",
+    "strict_correct"
+  ],
+  "qualification_questions_per_policy": 32,
+  "qualification_type": "fixed_first_32_original_addition_final_policy_replay",
+  "question_count": 8192,
+  "question_generator": {
+    "canonical_pair": "sorted_unordered_all_pairs_for_multioperand_prior_inputs",
+    "engine": "Python random.Random",
+    "maximum_operand_cents": 9999,
+    "minimum_operand_cents": 100,
+    "strata": "none; same unstratified parent sampling family"
+  },
+  "question_seed": 2026121117,
+  "queue_after_required_controls": true,
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "schema_version": 1,
+  "seeds": [
+    21173,
+    21271,
+    21379
+  ],
+  "study_id": "fresh_endpoint_validation_1p5b_20261211",
+  "task": "decimal_addition",
+  "torch_num_threads": 4
+}

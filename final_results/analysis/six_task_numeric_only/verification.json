@@ -1,0 +1,36 @@
+{
+  "source_archive_sha256": "1f83a47156dbf43ca1d5f9f3d714df314bfd77b2da97fd2d0c1214cf3634b057",
+  "source_audit_sha256": "b685a8865bd15487e2dea5e5faf58077e039e13a047332aa5d1e1a4c0050f957",
+  "source_receipt_sha256": "a72d74bbde37c2a07770c7d92a658c186200ffda1c36e341771e29d0869889f0",
+  "source_suite_sha256": "174ec6a126448cbabe4a54b2d68db460abc85249f3709d23cde0b78312c4cb81",
+  "responses": 11520,
+  "policies": 5,
+  "seeds": [
+    1173,
+    1271,
+    1379
+  ],
+  "unique_questions": 768,
+  "question_count_per_task": 128,
+  "cell_count": 30,
+  "rows_checked_against_prior_diagnostics": 90,
+  "scoring_agreement_tasks": [
+    "decimal_addition",
+    "decimal_subtraction",
+    "decimal_multiplication",
+    "two_step_add_sub"
+  ],
+  "new_model_calls": 0,
+  "inferential_tests": 0,
+  "files": {
+    "by_history.csv": "bb079bc1ee7fd4b81b7d21fcdf0633b3916c75cb45ad8452fa488d4f30646619",
+    "diagnostic_flags.csv.gz": "7367ce0b0b4b9ed17894b25daab69a40535b4f57e34bc550a7f2285ef592c8b7",
+    "numeric_and_strict.csv": "5b7b97214ada5ddc15b196fa4241d6d60d5f1f9049df73f153db8c1aa2015712",
+    "panel.py": "57286dbd1d1d1fcaaaec8cf620f58519ad9702e8d52da8412d6d9b8910fc25bf",
+    "proof.png": "7aed8e59f878186bbd8e14739113d192102c23b9d0d3ce4fb7a552acd0b0ee1e",
+    "six_task_numeric_6p5in.pdf": "0a6dafc5faa7c7e0a3d33449848cb7ca74f7ac6b86ee061d7515fb98b445e48c",
+    "six_task_numeric_6p5in.png": "35bc4ad83f5a50b6c788661cde6174f7fef90dc89dfac1d0f9debdcbdc502573",
+    "six_task_numeric_6p5in.svg": "0c51c1a23cfbd961e82fb63a88a3d9471641a224876dcffb1353b762bae3a089",
+    "task_totals.csv": "3edb8bca5bc6a75f09fbbff042c4005f1c507feb5a67090b09c33ff2604e85f1"
+  }
+}

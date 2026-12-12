@@ -1,0 +1,95 @@
+{
+  "source_sha256": {
+    "counts.csv": "9fd64d5d4fcfc4cd7c18a42d65187c0897b0bc96d04c497433c94af1e5eb7443",
+    "addition_contrasts.csv": "b4f13e4f87c3d446c9e62c0db7c4c780e2d4bb84262ba82d0c4679c4ce811af2",
+    "audit_receipt.json": "7b03164c55c196eccbc1b2656e98b2c3874264580af123ee64c5be8302ddf97c"
+  },
+  "source_history_count": 3,
+  "paired_questions": 2048,
+  "audit_checked": true,
+  "verified_48_cells_against_raw_record_counts": true,
+  "descriptive_effects_pp": [
+    [
+      10.302734375,
+      4.296875,
+      -0.29296875,
+      -1.123046875,
+      2.864583333333333
+    ],
+    [
+      10.009765625,
+      5.17578125,
+      0.244140625,
+      -2.05078125,
+      3.133138020833333
+    ],
+    [
+      7.03125,
+      3.80859375,
+      0.29296875,
+      -1.708984375,
+      2.2542317708333335
+    ],
+    [
+      9.114583333333334,
+      4.427083333333333,
+      0.08138020833333333,
+      -1.6276041666666667,
+      2.7506510416666665
+    ]
+  ],
+  "round_contributions_pp": [
+    1.5190972222222223,
+    1.4756944444444442,
+    0.02712673611111111,
+    -0.2712673611111111
+  ],
+  "conditional_bootstrap": [
+    {
+      "summary": "Immediate",
+      "estimate_pp": 9.114583333333332,
+      "lower_pp": 7.259114583333334,
+      "upper_pp": 10.986328124999998,
+      "role": "secondary_baseline_diagnostic",
+      "source_contrast": "pre_fault_minus_faulty_at_fresh_baseline",
+      "source_multiplier": 1
+    },
+    {
+      "summary": "Window average",
+      "estimate_pp": 2.7506510416666665,
+      "lower_pp": 1.714409722222222,
+      "upper_pp": 3.808593749999999,
+      "role": "secondary",
+      "source_contrast": "rollback_minus_continue_time_averaged_deficit",
+      "source_multiplier": -1
+    },
+    {
+      "summary": "Round 30",
+      "estimate_pp": -1.6276041666666665,
+      "lower_pp": -2.24609375,
+      "upper_pp": -1.025390625,
+      "role": "primary",
+      "source_contrast": "rollback_minus_continue_endpoint",
+      "source_multiplier": 1
+    }
+  ],
+  "primary": "Round 30",
+  "window_weights": [
+    0.16666666666666666,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.16666666666666666
+  ],
+  "png_300dpi_size": [
+    1950,
+    1410
+  ],
+  "all_labels_within_bounds": true,
+  "output_sha256": {
+    "late_points.csv": "326a8027d7dc6de4c011c49536d0ba30cf4f5f49d8f56e5c4b3205770283a939",
+    "late_intervals.csv": "4de31639d47f422a9194df4ed92e5a27e6d4c7cf22c554186027d1c2a0c34447",
+    "late_repair_6p5in.pdf": "c0dddc20d0390cddbe58a41b220b3ed2ad6c5697cf0e9f46f6327512f704a066",
+    "late_repair_6p5in.png": "d815bf6df8c7f76c42baa2580d63b0943485eed7e36960ba80fbf8af5bc12e83",
+    "render_late.py": "48f40a80328060247d7bc2fe6a6d31f1ccfbdec168da7921592aa1fda787adbe"
+  }
+}

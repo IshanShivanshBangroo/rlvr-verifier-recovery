@@ -1,0 +1,7 @@
+seed,contrast,difference_pp,bootstrap_95_low_pp,bootstrap_95_high_pp,question_units,role,uncertainty_scope
+1173,clean_minus_faulty,11.669921875,10.009765625,13.37890625,2048,secondary_pointwise_baseline_diagnostic,Question sampling conditional on this seed's saved policies
+1173,pre_fault_minus_faulty,10.302734375,8.30078125,12.3046875,2048,secondary_pointwise_baseline_diagnostic,Question sampling conditional on this seed's saved policies
+1271,clean_minus_faulty,11.1328125,9.47265625,12.841796875,2048,secondary_pointwise_baseline_diagnostic,Question sampling conditional on this seed's saved policies
+1271,pre_fault_minus_faulty,10.009765625,8.056640625,12.01171875,2048,secondary_pointwise_baseline_diagnostic,Question sampling conditional on this seed's saved policies
+1379,clean_minus_faulty,8.10546875,6.591796875,9.66796875,2048,secondary_pointwise_baseline_diagnostic,Question sampling conditional on this seed's saved policies
+1379,pre_fault_minus_faulty,7.03125,5.17578125,8.837890625,2048,secondary_pointwise_baseline_diagnostic,Question sampling conditional on this seed's saved policies

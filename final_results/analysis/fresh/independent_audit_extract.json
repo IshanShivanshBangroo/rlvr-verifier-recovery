@@ -1,0 +1,112 @@
+{
+  "original_sha256": "7c059918608c35b744dcaf79bb65c8d3e92dc3ccc284bba35bd74da5acc97b42",
+  "record": {
+    "archive_bytes": 5043658,
+    "archive_sha256": "f48e343d796461fdfdbad1e7884dbf159fe5b026853bf57215c0fda4f38ef8e0",
+    "comparison_absolute_tolerance": 1e-12,
+    "created_utc": "2026-12-12T01:30:52.361427+00:00",
+    "csv_comparisons": {
+      "contrast.csv": {
+        "largest_numeric_difference": 0.0,
+        "nonzero_differences": [],
+        "numeric_values_compared": 7
+      },
+      "per_history.csv": {
+        "largest_numeric_difference": 0.0,
+        "nonzero_differences": [],
+        "numeric_values_compared": 15
+      },
+      "policy_accuracy.csv": {
+        "largest_numeric_difference": 0.0,
+        "nonzero_differences": [],
+        "numeric_values_compared": 54
+      },
+      "question_deltas.csv": {
+        "largest_numeric_difference": 0.0,
+        "nonzero_differences": [],
+        "numeric_values_compared": 8192
+      }
+    },
+    "fixed_histories": 3,
+    "freeze_sha256": "eacdc50de92629746c7695872aafaf42cf6dcd0e7c8c7139255a359731524b7c",
+    "fresh_records": 49152,
+    "independent_analysis_receipt_sha256": "b4778f76493a7001646ad4e28d7d594bd1a133460c2f0ff814cbfdc88418ecd8",
+    "independent_audit_runtime": {
+      "numpy": "2.3.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16"
+    },
+    "inference_cost": {
+      "chunk_max_seconds": 19.943369585000028,
+      "chunk_median_seconds": 18.262339147500825,
+      "chunk_min_seconds": 15.504476476000036,
+      "excludes_model_loading_backups_and_uncommitted_work": true,
+      "fresh_committed_chunk_seconds": 7016.783204968018,
+      "includes_serialization_and_policy_checks": true,
+      "qualification_chunk_seconds": 55.37448695700061
+    },
+    "inherited_exclusion_scope": "Missing underlying historical inference128/80 input files remain covered by the preserved consolidated exclusion provenance, not independently reconstructed here.",
+    "model_calls": 0,
+    "operational_plan_sha256": "b0a872807afea4c0ddea826e27c52e8d651f7799e0da06dfc220153ab98c0e3a",
+    "original_analysis_modified": false,
+    "original_analysis_receipt_sha256": "d9ce36e880d2c54d31be97b36be79169be38286d40f3aa7334547dd5e3afab10",
+    "original_audit_runtime": {
+      "created_utc": "2026-12-12T01:28:34.208015+00:00",
+      "numpy": "2.4.6"
+    },
+    "per_history": [
+      {
+        "keep_correct": 7836,
+        "questions": 8192,
+        "reset_correct": 7820,
+        "reset_minus_keep_pp": -0.1953125,
+        "seed": 21173
+      },
+      {
+        "keep_correct": 7750,
+        "questions": 8192,
+        "reset_correct": 7805,
+        "reset_minus_keep_pp": 0.67138671875,
+        "seed": 21271
+      },
+      {
+        "keep_correct": 7810,
+        "questions": 8192,
+        "reset_correct": 7833,
+        "reset_minus_keep_pp": 0.28076171875,
+        "seed": 21379
+      }
+    ],
+    "policies": 6,
+    "portable_auditor_sha256": "303e1c74bd5575ea6747185512ff6fc07371a485f617d9e197712b3685de9c68",
+    "primary": {
+      "bootstrap_lower95_pp": 0.08138020833333334,
+      "bootstrap_upper95_pp": 0.41910807291666663,
+      "contrast": "fresh_endpoint_faulty_reset_minus_keep",
+      "criterion_lower_positive": true,
+      "estimate_pp": 0.2522786458333333,
+      "fixed_histories": 3,
+      "hoeffding_lower95_pp": -2.7487300770414187,
+      "hoeffding_upper95_pp": 3.2532873687080857,
+      "question_count": 8192,
+      "task": "decimal_addition"
+    },
+    "protocol_sha256": "3d1a7551010a335b1c55451a1c50ba349c2b670c201f54538766c514f339207c",
+    "question_units": 8192,
+    "receipt_comparison": {
+      "largest_numeric_difference": 0.0,
+      "nonzero_differences": [],
+      "numeric_values_compared": 98
+    },
+    "reviewed_code_sha256": {
+      "audit_analyze.py": "e748275242315c90f0e9ac26102514a503d990aee6940c82f4909eb69386de3c",
+      "common.py": "9010301ba154e6f6c20ceab8ec60746e140c34662b141fb749a8cc60b530bfe8",
+      "runner.py": "766cab4aa1bc0f1d80ffa1dd1e5fe0e9fdade7613cda14f38f7d36ebb20fd23f"
+    },
+    "schema_version": 1,
+    "scope": "Independent text rescoring and fixed question-bootstrap recomputation for six fixed final policies. Null and adverse values are retained. Original primary unchanged. No model rerun, checkpoint tensor semantics, new-history inference or research-program-wide repeated-test claim.",
+    "status": "passed_completed_fresh_endpoint_independent_download_audit",
+    "tensor_deserializations": 0,
+    "upstream_verification_scope": "Parent final identity is pinned. Dynamic counter and retained receipt hashes are syntax-checked and preserved within the externally hashed export; their substantive verification relies on their separate archive audits. This download does not contain those full archives."
+  }
+}

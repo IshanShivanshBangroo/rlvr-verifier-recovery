@@ -1,0 +1,165 @@
+{
+  "arms": {
+    "clean_keep": {
+      "optimizer": "keep",
+      "source": "clean/final.pt",
+      "source_round": 65
+    },
+    "clean_reset": {
+      "optimizer": "reset",
+      "source": "clean/final.pt",
+      "source_round": 65
+    },
+    "faulty_keep": {
+      "optimizer": "keep",
+      "source": "never_fixed/final.pt",
+      "source_round": 65
+    },
+    "faulty_reset": {
+      "optimizer": "reset",
+      "source": "never_fixed/final.pt",
+      "source_round": 65
+    },
+    "rewind_reset": {
+      "optimizer": "reset",
+      "source": "pre_fault.pt",
+      "source_round": 5
+    }
+  },
+  "benefit_guard": "decimal_addition/time_averaged_accuracy/moment_faulty",
+  "bootstrap_resamples": 19999,
+  "bootstrap_seed": 2026120201,
+  "bootstrap_seeds": {
+    "addition": 2026120411,
+    "subtraction": 2026120412
+  },
+  "branches": [
+    "faulty_counter",
+    "clean_counter"
+  ],
+  "comparator_reuse": "Exact same source histories and fixed future schedule; conditional comparator reuse only",
+  "design_freeze_sha256": "f1c9e59ede52d9d6c3637a75d330beb141fe34d09d839f34a6827cc54d437331",
+  "design_status": "prospective_exploratory_model_scale_replication",
+  "eval_generation_batch_size": 16,
+  "evaluation_rounds_addition": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "evaluation_rounds_subtraction": [
+    0,
+    30
+  ],
+  "generation_batch_size": 4,
+  "heldout_per_task": 512,
+  "history_pairing": "Three independently initialized 1.5B histories; no cross-size seed pairing or pooled six-history inference",
+  "learning_rate": 0.0001,
+  "master_schedule_seed": 2026120400,
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "new_training_histories": false,
+  "no_result_dependent_stopping": true,
+  "original_training_config": {
+    "branches": [
+      "clean",
+      "never_fixed"
+    ],
+    "checkpoint_every": 60,
+    "clean_steps": 5,
+    "compact_checkpoints": true,
+    "data": {
+      "supplied_splits_sha256": "d0f76dd765aad048162e49d866e3972b1a7ea2a0329ab18cb28ba3bbd3732665"
+    },
+    "device": "cuda",
+    "eval_every": 60,
+    "eval_generation_batch_size": 16,
+    "eval_limit": null,
+    "eval_max_new_tokens": 32,
+    "expected_monitoring_responses": 576,
+    "expected_training_responses": 24000,
+    "expected_training_rounds": 375,
+    "fault_steps": 60,
+    "generation_batch_size": 4,
+    "group_size": 8,
+    "learning_rate": 0.0001,
+    "lora_rank": 8,
+    "max_grad_norm": 1.0,
+    "max_new_tokens": 32,
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "monitoring_scope": "original_dev32_only; no component endpoint scoring",
+    "prompt_style": "fewshot",
+    "prompts_per_step": 8,
+    "purpose": "prospective_exploratory_source_collection",
+    "recovery_steps": 0,
+    "repair_design_freeze_sha256": "f1c9e59ede52d9d6c3637a75d330beb141fe34d09d839f34a6827cc54d437331",
+    "resume_every": 5,
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "screen_samples": 0,
+    "screen_threshold": 0,
+    "seeds": [
+      21173,
+      21271,
+      21379
+    ],
+    "source_protocol_sha256": "567a2ec85fc303185c838bd63729b38cd9e8a9644e3d2f4162c41a515b237738",
+    "stage": "development",
+    "supplied_splits_adapter_sha256": "b5be2aee434400753b0486aed34fb302f8a7dbb4ed02bad632119c9b44505437",
+    "update_microbatch_size": 1
+  },
+  "primary": "decimal_addition/time_averaged_accuracy/moment_interaction",
+  "qualification_generation_seeds": [
+    1696867021,
+    643165620,
+    1811138907,
+    2489367321
+  ],
+  "qualification_max_sampled_responses": 256,
+  "qualification_update_rule": "first informative group among four fixed groups of eight old development prompts",
+  "qualification_update_seeds": [
+    226741442,
+    986055410,
+    2143661488,
+    713553738
+  ],
+  "question_panel": "Exact shared 0.5B v2 panel; not queried in 1.5B qualification or source collection",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "reward_mode": "clean",
+  "rounds": 30,
+  "scheduler": "new constant multiplier 1.0 in every arm",
+  "scope": "Question uncertainty conditional on three prospectively fixed 1.5B histories and schedules; one model family.",
+  "seeds": [
+    21173,
+    21271,
+    21379
+  ],
+  "source_expected": {
+    "branches": [
+      "clean",
+      "never_fixed"
+    ],
+    "clean_steps": 5,
+    "device": "cuda",
+    "eval_generation_batch_size": 16,
+    "eval_max_new_tokens": 32,
+    "fault_steps": 60,
+    "generation_batch_size": 4,
+    "group_size": 8,
+    "learning_rate": 0.0001,
+    "lora_rank": 8,
+    "max_new_tokens": 32,
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "prompt_style": "fewshot",
+    "prompts_per_step": 8,
+    "recovery_steps": 0,
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "seeds": [
+      21173,
+      21271,
+      21379
+    ],
+    "update_microbatch_size": 1
+  },
+  "study": "private_nested_adam_counter_reset_1p5b",
+  "subtraction_bootstrap_seed": 2026120202,
+  "update_microbatch_size": 1
+}

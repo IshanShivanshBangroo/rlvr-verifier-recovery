@@ -1,0 +1,66 @@
+{
+  "all_labels_visible_and_nonoverlapping": true,
+  "created_utc": "2026-12-12T01:30:54.332597+00:00",
+  "dpi": 300,
+  "fresh_archive_sha256": "f48e343d796461fdfdbad1e7884dbf159fe5b026853bf57215c0fda4f38ef8e0",
+  "fresh_audit_sha256": "7c059918608c35b744dcaf79bb65c8d3e92dc3ccc284bba35bd74da5acc97b42",
+  "fresh_primary": {
+    "bootstrap_lower95_pp": 0.08138020833333334,
+    "bootstrap_upper95_pp": 0.41910807291666663,
+    "contrast": "fresh_endpoint_faulty_reset_minus_keep",
+    "criterion_lower_positive": true,
+    "estimate_pp": 0.2522786458333333,
+    "fixed_histories": 3,
+    "hoeffding_lower95_pp": -2.7487300770414187,
+    "hoeffding_upper95_pp": 3.2532873687080857,
+    "question_count": 8192,
+    "task": "decimal_addition"
+  },
+  "independent_training_histories_added": 0,
+  "inference_cost": {
+    "chunk_max_seconds": 19.943369585000028,
+    "chunk_median_seconds": 18.262339147500825,
+    "chunk_min_seconds": 15.504476476000036,
+    "excludes_model_loading_backups_and_uncommitted_work": true,
+    "fresh_committed_chunk_seconds": 7016.783204968018,
+    "includes_serialization_and_policy_checks": true,
+    "qualification_chunk_seconds": 55.37448695700061
+  },
+  "layout_inches": [
+    6.5,
+    4.65
+  ],
+  "new_tests": 0,
+  "original_primary": {
+    "bootstrap_lower_pp": -0.2604166666666666,
+    "bootstrap_upper_pp": 1.2369791666666665,
+    "both_correct": 1457,
+    "effect_pp": 0.5208333333333334,
+    "history": "all_three",
+    "hoeffding_lower_pp": -11.483201558165675,
+    "hoeffding_upper_pp": 12.524868224832343,
+    "keep_correct": 1466,
+    "keep_only_correct": 9,
+    "neither_correct": 53,
+    "net_correct": 8,
+    "paired_predictions": 1536,
+    "panel": "Original primary",
+    "question_units": 512,
+    "reset_correct": 1474,
+    "reset_only_correct": 17
+  },
+  "outputs": {
+    "endpoint_panels.pdf": "f3a8ec09ecdd431c42b8ed826aa1b556722323b6f68f9aacd2e7de8168e797bc",
+    "endpoint_panels.png": "31b0eecd9a86be7148e59d7304ee7c7f114ac8faf9db61fa508d38ad48d0aff4",
+    "fresh_policy_accuracy.csv": "005dd8cde4736ddbca2c2ce2ca3c2b1c0bcf4f8eaab072fa1dc73317638c56e5",
+    "net_histories_per_question.csv": "19da1ed17917fe9e241137f7f98cc7358ab9a2cfe6057ea265b4f431fe2add25",
+    "paired_endpoint.csv": "136573a25feac0a7c1db751fe94ab22856d0d66b63b2574ebce3ddc0bacdc8e8",
+    "question_directions.csv": "95b3e432cd9728585e92e9735442b2470536fa2066a83544e71ec079cd238600",
+    "readability.png": "4d062c431bcfa6b2b0b42b00ccdcc8eb42505e33c8c35781b0e85a0c2618272a"
+  },
+  "panels_pooled": false,
+  "parent_input_sha256": "7bc98757a684ec8083b1b7c0833016e02d37387907e382d7a68363bdec108cc5",
+  "qualification_responses": 384,
+  "source_sha256": "590b963c06155d347da7e47608d3662b755905ededf7a179c51353e8feba7ee6",
+  "status": "rendered_verified_original_and_fresh_endpoints"
+}

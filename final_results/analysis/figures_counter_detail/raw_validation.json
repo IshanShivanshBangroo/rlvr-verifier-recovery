@@ -1,0 +1,47 @@
+{
+  "inputs_sha256": {
+    "AUDIT_COMPLETE.json": "5a80eeffc31504d18bc44ced64ebba029f291bef8dcf8531b79b6b0f6d9aa54b",
+    "accuracy.csv": "8bdaab5e10e6a912b327b63db09bfd4b0e5e2cdf4f699ef48ba74c3a8ebf647c",
+    "contrasts.csv": "998dfaa95f98b12935649e1400e4a5f18b36e8be825543b723880e75a8ebc78b",
+    "per_history_contrasts.csv": "23a3141974921cc8d9776c6da5f086222b22e11893b657199b19db91eadd10df",
+    "parent_accuracy.csv": "59b09c2b4869b64351b6d5f1fa694385f44665f5cc99e53dddacbca5bac1ce1c"
+  },
+  "additional_raw_check": true,
+  "raw_hashes_counter_then_parent_in_seed_order": [
+    "98c99cef16616323b45f61299bf63786b3ca2fd9af84fb1af68446c5b79cb0ef",
+    "824aa069fa20a2e3e3ec4b262c9af8e4c77a122b26935e0d849ed0ccc5d4141e",
+    "6b89d815682dce5115e8d52800ed7f45ae8f78a0def12a43b89e517a15d0f273",
+    "7c08fd98c80a51f251684e846a6aa108b7ec0c4a954eacd0aed476fc7aa1d7cf",
+    "2ae0320455b3a980e8da2867afe0d167a5d7d75b443266142e7e07d06dbfe5ed",
+    "c0fe9ea8c0aff517bedbe1610605762f11c3b533d6e528b0cf4fac136e66d6f6"
+  ],
+  "seeds": [
+    21173,
+    21271,
+    21379
+  ],
+  "paired_questions": 512,
+  "addition_cells": 72,
+  "shared_parent_cells_checked": 48,
+  "raw_addition_records_used_if_requested": 36864,
+  "verified_aggregate_addition_contrasts": 18,
+  "verified_per_history_addition_contrasts": 54,
+  "new_inferential_tests": 0,
+  "width_inches": 6.5,
+  "height_inches": 5.05,
+  "bounds_checked": true,
+  "image_pixels": [
+    1950,
+    1515
+  ],
+  "outputs": {
+    "counter_detail_6p5in.pdf": "9f3fc43356a0de5fe0ac6e82626c0885782058a4f78cc68adbffebe4c7ed98a7",
+    "counter_detail_6p5in.png": "63152ea64cf299b662356466ce9939a99e1dcb98f3433cd76a26eef24170c5c2",
+    "counter_detail_6p5in.svg": "a983537858ec9d33d65ffb130b47f1f159e65fe6c670a2a71a21ce211df59fd7",
+    "history_summary.csv": "3b6aeab257fee41152d81573a31c012f3adc2d6ee533b09bae6cafbf1e08cd53",
+    "plotted_intervals.csv": "7c05258fbcaebb2bf21dc9cf9dfcf174cb425b30ee66d915725ecc6c208b9f3b",
+    "readability.png": "09fd8ae86eed50d7d33a7fb36c947f0d47c7dec8e11036308c6b2aae5697cf43",
+    "render_counter_detail.py": "ddba74df8422973173a537d9540ba6de6e10df132f091b0d0d6c562f56bf473b",
+    "round_summary.csv": "466bfbcc86308e059a5da233249ae5bb4cc0b91f6906766197f147b3dcb51382"
+  }
+}

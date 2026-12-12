@@ -1,0 +1,277 @@
+{
+  "actual_matched_updates": 120,
+  "archive_sha256": "1f83a47156dbf43ca1d5f9f3d714df314bfd77b2da97fd2d0c1214cf3634b057",
+  "audit_method": "Portable rerun of the frozen independent scorer and fixed analyzer, not a new independent implementation.",
+  "checked_utc": "2026-12-11T22:57:50.165019+00:00",
+  "checkpoint_index_CAS_bindings_verified": 21,
+  "checkpoint_payloads_present": false,
+  "comparisons": {
+    "matched_analysis": {
+      "largest_numeric_difference": 0.0,
+      "numeric_values_compared": 68
+    },
+    "matched_raw": {
+      "largest_numeric_difference": 0.0,
+      "numeric_values_compared": 1028
+    },
+    "saved_analysis": {
+      "largest_numeric_difference": 0.0,
+      "numeric_values_compared": 90
+    },
+    "saved_raw": {
+      "largest_numeric_difference": 0.0,
+      "numeric_values_compared": 2936
+    },
+    "training": {
+      "largest_numeric_difference": 0.0,
+      "numeric_values_compared": 4
+    }
+  },
+  "contrasts_recomputed": 7,
+  "coverage": {
+    "matched_evaluation_responses": 39168,
+    "matched_training_responses": 11520,
+    "matched_training_rounds": 180,
+    "saved_responses": 68352
+  },
+  "limits": [
+    "Question intervals are conditional on three selected histories and fixed continuations.",
+    "Matched retained depth is not matched compute, updates, tokens or exposure.",
+    "The saved-checkpoint decomposition is post hoc; predictor is unenrolled.",
+    "Checkpoint byte hashes are bound by manifests and original verified export; payload bytes and tensor semantics were not rechecked here.",
+    "Complete upstream parent/counter CAS proofs remain in their separately verified exports."
+  ],
+  "matched_generated_tokens": 98038,
+  "model_calls": 0,
+  "numeric_absolute_tolerance": 1e-12,
+  "numpy": "2.3.5",
+  "per_history_estimates_recomputed": 21,
+  "python": "3.12.16",
+  "results": {
+    "matched": {
+      "accuracy_cells": 171,
+      "contrasts": {
+        "continue95_minus_clean95": {
+          "conditional_question_bootstrap_95_pp": [
+            -0.6673177083333334,
+            0.4720052083333333
+          ],
+          "estimate_pp": -0.09765625,
+          "hoeffding_95_pp": [
+            -6.099673695749504,
+            5.904361195749504
+          ],
+          "interval_scope": "Pointwise, conditional on selected histories and fixed continuations; not population uncertainty over histories or tasks",
+          "questions": 2048,
+          "training_histories": 3
+        },
+        "rollback95_minus_clean95": {
+          "conditional_question_bootstrap_95_pp": [
+            -0.5696614583333335,
+            0.08138020833333333
+          ],
+          "estimate_pp": -0.244140625,
+          "hoeffding_95_pp": [
+            -6.246158070749504,
+            5.757876820749504
+          ],
+          "interval_scope": "Pointwise, conditional on selected histories and fixed continuations; not population uncertainty over histories or tasks",
+          "questions": 2048,
+          "training_histories": 3
+        },
+        "rollback95_minus_continue95": {
+          "conditional_question_bootstrap_95_pp": [
+            -0.748697916666666,
+            0.45572916666666685
+          ],
+          "estimate_pp": -0.1464843749999999,
+          "hoeffding_95_pp": [
+            -6.148501820749504,
+            5.855533070749504
+          ],
+          "interval_scope": "Pointwise, conditional on selected histories and fixed continuations; not population uncertainty over histories or tasks",
+          "questions": 2048,
+          "training_histories": 3
+        }
+      },
+      "per_history": [
+        {
+          "contrast": "rollback95_minus_continue95",
+          "estimate_pp": -0.048828125,
+          "history_id": 1173
+        },
+        {
+          "contrast": "rollback95_minus_continue95",
+          "estimate_pp": 0.09765625,
+          "history_id": 1271
+        },
+        {
+          "contrast": "rollback95_minus_continue95",
+          "estimate_pp": -0.48828125,
+          "history_id": 1379
+        },
+        {
+          "contrast": "rollback95_minus_clean95",
+          "estimate_pp": -0.146484375,
+          "history_id": 1173
+        },
+        {
+          "contrast": "rollback95_minus_clean95",
+          "estimate_pp": -0.29296875,
+          "history_id": 1271
+        },
+        {
+          "contrast": "rollback95_minus_clean95",
+          "estimate_pp": -0.29296875,
+          "history_id": 1379
+        },
+        {
+          "contrast": "continue95_minus_clean95",
+          "estimate_pp": -0.09765625,
+          "history_id": 1173
+        },
+        {
+          "contrast": "continue95_minus_clean95",
+          "estimate_pp": -0.390625,
+          "history_id": 1271
+        },
+        {
+          "contrast": "continue95_minus_clean95",
+          "estimate_pp": 0.1953125,
+          "history_id": 1379
+        }
+      ],
+      "primary": "rollback95_minus_continue95"
+    },
+    "saved": {
+      "accuracy_cells": 489,
+      "contrasts": {
+        "clean35_minus_clean95": {
+          "conditional_question_bootstrap_95_pp": [
+            -2.262369791666667,
+            -0.960286458333333
+          ],
+          "estimate_pp": -1.5950520833333333,
+          "hoeffding_95_pp": [
+            -7.597069529082838,
+            4.406965362416171
+          ],
+          "interval_scope": "Pointwise, conditional on selected histories and fixed continuations; not population uncertainty over histories or tasks",
+          "questions": 2048,
+          "training_histories": 3
+        },
+        "clean95_minus_continue95": {
+          "conditional_question_bootstrap_95_pp": [
+            -0.6184895833333333,
+            0.5371093750000003
+          ],
+          "estimate_pp": -0.032552083333333356,
+          "hoeffding_95_pp": [
+            -6.034569529082838,
+            5.969465362416171
+          ],
+          "interval_scope": "Pointwise, conditional on selected histories and fixed continuations; not population uncertainty over histories or tasks",
+          "questions": 2048,
+          "training_histories": 3
+        },
+        "rollback35_minus_clean35": {
+          "conditional_question_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ],
+          "estimate_pp": 0.0,
+          "hoeffding_95_pp": [
+            -6.002017445749504,
+            6.002017445749504
+          ],
+          "interval_scope": "Pointwise, conditional on selected histories and fixed continuations; not population uncertainty over histories or tasks",
+          "questions": 2048,
+          "training_histories": 3
+        },
+        "rollback35_minus_continue95": {
+          "conditional_question_bootstrap_95_pp": [
+            -2.24609375,
+            -1.0253906250000004
+          ],
+          "estimate_pp": -1.6276041666666665,
+          "hoeffding_95_pp": [
+            -7.629621612416171,
+            4.374413279082838
+          ],
+          "interval_scope": "Pointwise, conditional on selected histories and fixed continuations; not population uncertainty over histories or tasks",
+          "questions": 2048,
+          "training_histories": 3
+        }
+      },
+      "per_history": [
+        {
+          "contrast": "rollback35_minus_continue95",
+          "estimate_pp": -1.123046875,
+          "history_id": 1173
+        },
+        {
+          "contrast": "rollback35_minus_continue95",
+          "estimate_pp": -2.05078125,
+          "history_id": 1271
+        },
+        {
+          "contrast": "rollback35_minus_continue95",
+          "estimate_pp": -1.708984375,
+          "history_id": 1379
+        },
+        {
+          "contrast": "rollback35_minus_clean35",
+          "estimate_pp": 0.0,
+          "history_id": 1173
+        },
+        {
+          "contrast": "rollback35_minus_clean35",
+          "estimate_pp": 0.0,
+          "history_id": 1271
+        },
+        {
+          "contrast": "rollback35_minus_clean35",
+          "estimate_pp": 0.0,
+          "history_id": 1379
+        },
+        {
+          "contrast": "clean35_minus_clean95",
+          "estimate_pp": -1.123046875,
+          "history_id": 1173
+        },
+        {
+          "contrast": "clean35_minus_clean95",
+          "estimate_pp": -2.294921875,
+          "history_id": 1271
+        },
+        {
+          "contrast": "clean35_minus_clean95",
+          "estimate_pp": -1.3671875,
+          "history_id": 1379
+        },
+        {
+          "contrast": "clean95_minus_continue95",
+          "estimate_pp": 0.0,
+          "history_id": 1173
+        },
+        {
+          "contrast": "clean95_minus_continue95",
+          "estimate_pp": 0.244140625,
+          "history_id": 1271
+        },
+        {
+          "contrast": "clean95_minus_continue95",
+          "estimate_pp": -0.341796875,
+          "history_id": 1379
+        }
+      ],
+      "primary": null
+    }
+  },
+  "retained_final_control_sha256": "8d20331d976cf42893493228129242768fa92fac894189f4322a15de7e354b5c",
+  "scientific_inputs_unchanged": true,
+  "script_sha256": "fd84a747dd7c6df51b6fba67c66878261a12cc13d63e0e93f57a70314e5126d8",
+  "status": "completed_retained_text_records_independently_rechecked",
+  "tensor_deserializations": 0,
+  "tensor_semantics_recomputed": false
+}

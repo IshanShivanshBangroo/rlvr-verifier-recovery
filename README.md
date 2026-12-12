@@ -1,8 +1,8 @@
 # Optimizer state and recovery after verifier errors
 
-This project examines recovery after systematic reward errors in reinforcement learning with verifiable rewards. The completed study compares optimizer interventions in Qwen2.5-Instruct at 0.5B and 1.5B, and checkpoint rollback at 0.5B.
+This project examines recovery after systematic reward errors in reinforcement learning with verifiable rewards. All experiments reported in the final report are complete. The study compares optimizer interventions in Qwen2.5-Instruct at 0.5B and 1.5B, and checkpoint rollback at 0.5B. The complete counts and evidence links are recorded in [COMPLETION.md](final_results/COMPLETION.md).
 
-[Completed results and figures](final_results/) · [Colab results notebook](https://colab.research.google.com/github/IshanShivanshBangroo/rlvr-verifier-recovery/blob/main/notebooks/Final_Results.ipynb) · [Analysis source](final_results/analysis_source/) · [Aggregate tables](final_results/summaries/)
+[Completed results and figures](final_results/) · [Colab results notebook](https://colab.research.google.com/github/IshanShivanshBangroo/rlvr-verifier-recovery/blob/main/notebooks/Final_Results.ipynb) · [Complete analysis and evidence](final_results/analysis/) · [Completion record](final_results/COMPLETION.md) · [Aggregate tables](final_results/summaries/)
 
 ## Completed findings
 
@@ -22,11 +22,18 @@ All intervals resample questions and condition on three histories per model size
 
 ## Reproduce the completed analysis
 
-Open the Colab notebook above and upload the private `IST597_002_Conference_Analysis.zip` when prompted. The notebook verifies its exact SHA-256 before extraction. It then installs the pinned analysis dependencies and runs the complete CPU verification package.
+Open the Colab notebook above and run its cells in a CPU runtime. It downloads this repository, installs the pinned dependencies and verifies the completed analysis. No file upload, model download or GPU is required.
 
-The public release contains source code, aggregate tables and figures. Individual saved responses, question vectors, checkpoints and the private analysis ZIP are excluded. The public Python files document the implementation; their complete inputs are supplied through the private package.
+For a local checkout, run these commands from the repository root.
 
-With that package, the checks rescore 368,640 saved evaluation responses, reproduce 100 paired contrasts and intervals, separately verify the fresh endpoint, and rebuild seven vector figures. The notebook does not retrain models or rerun GPU inference.
+```bash
+python -m pip install -r final_results/analysis/requirements.txt
+python -B final_results/analysis/run_checks.py --plots rebuilt_figures
+```
+
+The public [analysis package](final_results/analysis/) contains the saved arithmetic responses, paired question vectors, source settings and integrity records needed for these checks. It rescores 368,640 evaluation responses, reproduces 100 paired contrasts and intervals, separately verifies the fresh endpoint and rebuilds seven vector figures. Use a new output directory for each figure build.
+
+All experiments in the final report have finished. The limitations about three histories, task coverage and interpretation concern the evidence's scope. They do not indicate unfinished runs. The notebook verifies saved results and does not repeat GPU training or inference. Model checkpoints and operational recovery archives remain excluded.
 
 ## Earlier studies
 

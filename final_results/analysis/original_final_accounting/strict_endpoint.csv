@@ -1,0 +1,11 @@
+task,left,right,left_correct,right_correct,responses_per_arm,paired_questions,estimate_pp,archived_low_pp,archived_high_pp,role
+decimal_addition,rollback,continue,5619,5610,6144,2048,0.146484375,-0.45572916666666663,0.7486979166666666,primary
+decimal_addition,rollback,clean,5619,5590,6144,2048,0.4720052083333333,-0.2766927083333333,1.220703125,exploratory_supporting
+decimal_addition,continue,clean,5610,5590,6144,2048,0.3255208333333333,-0.16276041666666666,0.830078125,exploratory_supporting
+decimal_addition,never_fixed,clean,5013,5590,6144,2048,-9.391276041666666,-11.002604166666666,-7.779947916666667,exploratory_supporting
+decimal_addition,random,clean,5591,5590,6144,2048,0.01627604166666665,-0.40690104166666663,0.45572916666666663,exploratory_supporting
+decimal_subtraction,rollback,continue,5522,5562,6144,2048,-0.6510416666666667,-1.0904947916666667,-0.21158854166666669,exploratory_supporting
+decimal_subtraction,rollback,clean,5522,5517,6144,2048,0.0813802083333333,-0.40690104166666663,0.5696614583333333,exploratory_supporting
+decimal_subtraction,continue,clean,5562,5517,6144,2048,0.7324218749999999,0.22786458333333331,1.2695312499999998,exploratory_supporting
+decimal_subtraction,never_fixed,clean,5576,5517,6144,2048,0.9602864583333333,0.19531250000000008,1.7097981770833215,exploratory_supporting
+decimal_subtraction,random,clean,5548,5517,6144,2048,0.5045572916666666,0.11393229166666666,0.8951822916666666,exploratory_supporting

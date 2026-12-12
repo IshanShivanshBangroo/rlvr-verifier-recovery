@@ -1,0 +1,4 @@
+omitted_seed,retained_net_correct,retained_pairs,effect_pp,reported_pp
+21173,78,16384,0.47607421875,+0.476
+21271,7,16384,0.042724609375,+0.043
+21379,39,16384,0.238037109375,+0.238

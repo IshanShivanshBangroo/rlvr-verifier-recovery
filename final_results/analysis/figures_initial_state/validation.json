@@ -1,0 +1,33 @@
+{
+  "method": "Descriptive accounting with fixed observed histories and matched question IDs",
+  "source_sha256": {
+    "AUDIT_COMPLETE.json": "5a80eeffc31504d18bc44ced64ebba029f291bef8dcf8531b79b6b0f6d9aa54b",
+    "accuracy.csv": "8bdaab5e10e6a912b327b63db09bfd4b0e5e2cdf4f699ef48ba74c3a8ebf647c",
+    "contrasts.csv": "998dfaa95f98b12935649e1400e4a5f18b36e8be825543b723880e75a8ebc78b",
+    "per_history_contrasts.csv": "23a3141974921cc8d9776c6da5f086222b22e11893b657199b19db91eadd10df",
+    "paired_correct.csv": "e073ba05255bec764e99133325589e35235c02640665f2dbcc54911f5e985a71"
+  },
+  "checked_accuracy_cells": 72,
+  "checked_window_baseline_endpoint_totals": 36,
+  "history_question_pairs": 1536,
+  "unique_questions": 512,
+  "histories": [
+    21173,
+    21271,
+    21379
+  ],
+  "weights_sixths": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "weighted_denominator": 9216,
+  "inferential_tests": 0,
+  "raw_review": false,
+  "outputs_sha256": {
+    "pooled_summary.csv": "eaef3d5673f7dded3772297d4dc27a4788ee4c6296d51b2c0bcc668a74ed1de7",
+    "round_counts.csv": "dc7086c78c2289bd0178b355b1afea2e14aa1020df5330253bedf30ce32bf901",
+    "window_decomposition.csv": "ce66f776ea1e8e3d8f0595fae64d6e2f8bd0202376a78c71541b73b2f8d9303c"
+  }
+}

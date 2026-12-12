@@ -1,0 +1,61 @@
+{
+  "core_source_sha256": {
+    "__init__.py": "22dae6a4364a333e0b36af30c3ea833f38c74cd0d7920020f2818fd397c7fd6b",
+    "data.py": "566524b7fd0d5a1670ed80dc697133d32dc4b2d157286a1560e91ada4672161b",
+    "evaluator.py": "067d17b22747a7f20fa487aa59697e5dd551fa6f2fb36339c7198f370c2c8a8c",
+    "experiment.py": "2f9942efdb08cf44550663bc505d90369dfbcbf237c8f374039b03cb8af3801a",
+    "model.py": "792437c25be76810a80fc02f7ad89e7b078ce7ad41c29c8046ae9a5e90ed3872",
+    "training.py": "f061034eb03da8c49ae8583e4e7878c12d5e9fab6ae4962b71d8f16ed4c81ddf"
+  },
+  "example_batch": {
+    "actual_false_rewards": 1,
+    "counterfactual_systematic_false_rewards": 1,
+    "false_reward_prompt_groups": 1,
+    "generated_tokens": 528,
+    "grad_norm": 0.0,
+    "mean_advantage": 0.0,
+    "mean_reward": 1.0,
+    "mixed_correct_false_reward_groups": 1,
+    "nonzero_advantages": 0,
+    "optimizer_step": 6,
+    "optimizer_updated": false,
+    "strict_correct": 63
+  },
+  "mode": "compact replay",
+  "output_sha256": {
+    "eligibility.csv": "5f1a6ca450b0f0986ae88d61b2663e8b92865ba185709a2e29b7e220ea270dc6",
+    "example.csv": "02bb568eb81ff718cd44c01a3a61ed0d183e93f2166c9237fb2710eab79de4d0",
+    "exposure.csv": "47541a9b90a8c4ac474e5676b7cea16c60b0ee1d2e23eb96a3a699021e28ca28"
+  },
+  "raw_inputs": {
+    "0.5B": {
+      "checksums.json": "e2997b459f8e11c33c4af5a88ab51e47e35e084e34052e94dcf5f1c5812a9929",
+      "config.json": "5fa35e2c8c95049bf9240d727728135c491f1f617ff26deb99c4d3f0963b5638",
+      "manifest.json": "c05b89ae61a08c62cc3e40faf14980b9a225c0c42ebee42db64f26517e4a55b1",
+      "seed_1173/rollouts.jsonl": "426634dc6008a8a321f13af4469c618f1ebf0d535af65b81a2072748fe07aae7",
+      "seed_1173/training_metrics.jsonl": "779a07ec4d64f6b786362aa33a2101623c6d07c58aa282246db10448a1e9b758",
+      "seed_1271/rollouts.jsonl": "7ccb782469b2e456ecd5f95917124c669d072303f9cb689cf48a1908bdaec2f8",
+      "seed_1271/training_metrics.jsonl": "adfa7d0c07bb2043c4599e76c26154f137370de6c67276e1d2969fbffbc75881",
+      "seed_1379/rollouts.jsonl": "753fb449bdeee194b6ee149e9ba1edb1db5e2a65fdc6ce49e31c8c5e7492944f",
+      "seed_1379/training_metrics.jsonl": "38cc7e02895bdea2ea46d91fb43c3444bc165a7fe131a2f8a184b929f9b2eb9a",
+      "splits.json": "f7fa024e7a6d5a8bf977fef1be5cdccd0545dd8f371ab71a7460653bb120174a"
+    },
+    "1.5B": {
+      "checksums.json": "20ed0c557eb0bc83eb797dc8106caeb531357a64971fcfcd5516ec056dd5c834",
+      "config.json": "98edb099b75ab2a23ad76d8e40f02ca8669e06b91f290f1afd54ef7f2dba9959",
+      "manifest.json": "3d15a9b3d5b94ab050042f3e17e650213536a6a5cf25d311a442c9fb2f39ad66",
+      "seed_21173/rollouts.jsonl": "56821cdf6e90e1b2073ec2818cb2d5e6c242761a9651484d75333937e3b19b1a",
+      "seed_21173/training_metrics.jsonl": "53ac57431b2242c10a2531c4eb95b15aa4f51c361f73e707a56605b3702ee2d5",
+      "seed_21271/rollouts.jsonl": "34e0db877b892c9e4cd258c0e8c416ba06542a93d500e770ea26274c33fad74c",
+      "seed_21271/training_metrics.jsonl": "f954871fd1903c93c682d88b13b136b6840bf71030d552206204faf9e8323dd8",
+      "seed_21379/rollouts.jsonl": "08603fb8f3b95a4f647a50bf96f8279c116451ae4a0902354b82220ed0920de5",
+      "seed_21379/training_metrics.jsonl": "1ccc44cfdd5a66a8893a38278e1f592f216256f32ddfe17860624f05e58476e2",
+      "splits.json": "d0f76dd765aad048162e49d866e3972b1a7ea2a0329ab18cb28ba3bbd3732665"
+    }
+  },
+  "responses_checked": 23040,
+  "script_sha256": "c8ff79471f2bfcbef8df8772849fc5f57aa7edb4d6c9b9d8460668f6fb79f5d8",
+  "status": "passed",
+  "systematic_batches_checked": 360,
+  "uncompressed_payload_sha256": "2d6b72100116b85f9a232d2126bc0516046936b4ec1c5dcd4602a6d9a11cbfad"
+}

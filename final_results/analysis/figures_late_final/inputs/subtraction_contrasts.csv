@@ -1,0 +1,2 @@
+contrast,role,difference_pp,bootstrap_95_low_pp,bootstrap_95_high_pp,hoeffding_95_low_pp,hoeffding_95_high_pp,question_units,fixed_training_seeds,bootstrap_seed,bootstrap_resamples,uncertainty_scope,zero_width_bootstrap
+rollback_minus_continue_subtraction_endpoint,secondary,-0.6673177083333333,-1.0904947916666667,-0.24414062500000006,-6.669335154082838,5.334699737416171,2048,3,2026120102,19999,Question sampling conditional on three fixed trained source histories; not training-seed population uncertainty,False

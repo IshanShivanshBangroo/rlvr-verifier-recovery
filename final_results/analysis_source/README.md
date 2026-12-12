@@ -1,5 +1,7 @@
 # Analysis source
 
-These Python files provide the statistical calculations and figure rendering used for the completed report. They are unchanged copies of the verified analysis implementations. Their relative imports and input paths expect the full private analysis package, which also contains the saved responses, question-level vectors and integrity manifest.
+These are the Python implementations used for the statistical checks and figure rendering. The complete executable copies and all portable inputs are public in [../analysis/](../analysis/).
 
-This public folder contains source code only. It cannot run independently. The [Colab notebook](../../notebooks/Final_Results.ipynb) accepts the private analysis ZIP, checks its exact SHA-256 and runs the complete package. The [public summary tables](../summaries/) provide aggregate rates and contrasts without individual responses or question vectors.
+Run `python -B final_results/analysis/run_checks.py --plots rebuilt_figures` from the repository root, or open the [Colab notebook](../../notebooks/Final_Results.ipynb). The notebook downloads the public files automatically and requires no private upload or GPU.
+
+This folder retains the source-only view from the earlier release. The executable analysis folder contains the corresponding saved arithmetic responses, question vectors, settings and integrity manifest.

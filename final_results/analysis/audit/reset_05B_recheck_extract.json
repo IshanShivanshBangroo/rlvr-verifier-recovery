@@ -1,0 +1,437 @@
+{
+  "original_sha256": "4ae6f8d3558bcf9fbd30e1804737a6c36581628fa8bac7f2e9a76d3cfbb93740",
+  "record": {
+    "checked_utc": "2026-12-11T12:06:15.542167+00:00",
+    "counts": {
+      "accuracy_cells": 90,
+      "independently_recomputed_bootstrap_intervals": 20,
+      "per_history_contrasts": 60,
+      "pooled_contrasts": 20,
+      "question_units_per_task": 512,
+      "resamples_per_task": 19999,
+      "rescored_evaluation_responses": 46080,
+      "rescored_training_responses": 28800,
+      "training_round_metrics": 450
+    },
+    "freeze_sha256": "b7dd220649a6daaf459ba96618a28919ef10909bc087646881eb2ec1f7719513",
+    "frozen_runtime_numpy": "2.4.6",
+    "inputs_unchanged": true,
+    "intervals": [
+      {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "faulty_reset_minus_faulty_keep",
+        "estimate_pp": 0.0,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "reset_effect_interaction",
+        "estimate_pp": 0.0,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          8.333333333333332,
+          14.778645833333337
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "clean_reset_minus_faulty_reset",
+        "estimate_pp": 11.5234375,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          -15.755208333333332,
+          -8.072916666666666
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "faulty_reset_minus_rewind_reset",
+        "estimate_pp": -11.9140625,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          -0.19531249999999994,
+          2.278645833333333
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "faulty_reset_minus_faulty_keep",
+        "estimate_pp": 1.0416666666666665,
+        "role": "primary",
+        "summary": "endpoint",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          -0.520833333333333,
+          2.083333333333333
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "reset_effect_interaction",
+        "estimate_pp": 0.7812499999999999,
+        "role": "secondary_pointwise",
+        "summary": "endpoint",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          -0.9765625000000002,
+          1.5625
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "clean_reset_minus_faulty_reset",
+        "estimate_pp": 0.2604166666666667,
+        "role": "secondary_pointwise",
+        "summary": "endpoint",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          -0.6510416666666667,
+          1.6927083333333328
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "faulty_reset_minus_rewind_reset",
+        "estimate_pp": 0.5208333333333333,
+        "role": "secondary_pointwise",
+        "summary": "endpoint",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          1.2369791666666659,
+          3.124999999999999
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "faulty_reset_minus_faulty_keep",
+        "estimate_pp": 2.170138888888889,
+        "role": "secondary_pointwise",
+        "summary": "time_averaged_accuracy",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          0.5642361111111105,
+          3.016493055555555
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "reset_effect_interaction",
+        "estimate_pp": 1.7795138888888882,
+        "role": "secondary_pointwise",
+        "summary": "time_averaged_accuracy",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          1.736111111111111,
+          3.4396701388888853
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "clean_reset_minus_faulty_reset",
+        "estimate_pp": 2.593315972222222,
+        "role": "secondary_pointwise",
+        "summary": "time_averaged_accuracy",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          -3.6458333333333344,
+          -1.3020833333333326
+        ],
+        "bootstrap_seed": 2026120201,
+        "contrast": "faulty_reset_minus_rewind_reset",
+        "estimate_pp": -2.484809027777777,
+        "role": "secondary_pointwise",
+        "summary": "time_averaged_accuracy",
+        "task": "decimal_addition"
+      },
+      {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "faulty_reset_minus_faulty_keep",
+        "estimate_pp": 0.0,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_subtraction"
+      },
+      {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "reset_effect_interaction",
+        "estimate_pp": 0.0,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_subtraction"
+      },
+      {
+        "bootstrap_95_pp": [
+          -2.6041666666666665,
+          0.5859374999999998
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "clean_reset_minus_faulty_reset",
+        "estimate_pp": -0.9765625,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_subtraction"
+      },
+      {
+        "bootstrap_95_pp": [
+          -0.9114583333333336,
+          2.1484375
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "faulty_reset_minus_rewind_reset",
+        "estimate_pp": 0.5859374999999998,
+        "role": "secondary_pointwise",
+        "summary": "baseline",
+        "task": "decimal_subtraction"
+      },
+      {
+        "bootstrap_95_pp": [
+          -1.0416666666666665,
+          0.06510416666666669
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "faulty_reset_minus_faulty_keep",
+        "estimate_pp": -0.45572916666666663,
+        "role": "secondary_pointwise",
+        "summary": "endpoint",
+        "task": "decimal_subtraction"
+      },
+      {
+        "bootstrap_95_pp": [
+          -0.6510416666666666,
+          1.0416666666666665
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "reset_effect_interaction",
+        "estimate_pp": 0.19531249999999997,
+        "role": "secondary_pointwise",
+        "summary": "endpoint",
+        "task": "decimal_subtraction"
+      },
+      {
+        "bootstrap_95_pp": [
+          -1.8880208333333335,
+          -0.06510416666666664
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "clean_reset_minus_faulty_reset",
+        "estimate_pp": -0.9765625,
+        "role": "secondary_pointwise",
+        "summary": "endpoint",
+        "task": "decimal_subtraction"
+      },
+      {
+        "bootstrap_95_pp": [
+          -0.06510416666666669,
+          1.6927083333333333
+        ],
+        "bootstrap_seed": 2026120202,
+        "contrast": "faulty_reset_minus_rewind_reset",
+        "estimate_pp": 0.78125,
+        "role": "secondary_pointwise",
+        "summary": "endpoint",
+        "task": "decimal_subtraction"
+      }
+    ],
+    "largest_numeric_difference_pp": 0.0,
+    "limitations": [
+      "This independent check does not load tensor checkpoints or replace the original frozen full-state audit.",
+      "Bootstrap intervals condition on the three realized histories and fixed future schedules; they do not measure training-history population uncertainty.",
+      "The same shared question resamples are used for every contrast within a task. Secondary intervals are pointwise.",
+      "Reported elapsed time covers recorded training rounds only and is not total experiment wall time or an equal-compute comparison."
+    ],
+    "model_calls": 0,
+    "numerical_tolerance_pp": 1e-09,
+    "numpy_version": "2.3.5",
+    "python_version": "3.12.16",
+    "question_id_hashes": {
+      "decimal_addition": "b4b18549ed918b9f354b17805ac07203d5bf17a4f11a649a1fcd35e7fa6421b4",
+      "decimal_subtraction": "b844e7e85a9c3ced15bbb1b64f17253525b3122001d8e672cb81849bdf86e93d"
+    },
+    "script_sha256": "69b00100b392adcc2a48b9d70eff1c3ba9106d767aae20a3799d2719b25e4238",
+    "source_histories": [
+      1173,
+      1271,
+      1379
+    ],
+    "status": "passed_independent_raw_rescore_and_bootstrap_recomputation",
+    "training_updates_performed": 0,
+    "training_work_by_history_arm": [
+      {
+        "actual_optimizer_updates": 21,
+        "branch": "faulty_keep",
+        "elapsed_seconds": 274.81351028599966,
+        "generation_seconds": 217.44020279699976,
+        "rounds": 30,
+        "sampled_response_tokens": 16249,
+        "seed": 1173,
+        "update_seconds": 57.14047786399965
+      },
+      {
+        "actual_optimizer_updates": 22,
+        "branch": "faulty_reset",
+        "elapsed_seconds": 279.47079400900043,
+        "generation_seconds": 221.69057293100082,
+        "rounds": 30,
+        "sampled_response_tokens": 16275,
+        "seed": 1173,
+        "update_seconds": 57.51304502599987
+      },
+      {
+        "actual_optimizer_updates": 19,
+        "branch": "clean_keep",
+        "elapsed_seconds": 273.02674582599866,
+        "generation_seconds": 220.46964455899888,
+        "rounds": 30,
+        "sampled_response_tokens": 16251,
+        "seed": 1173,
+        "update_seconds": 52.3052022959987
+      },
+      {
+        "actual_optimizer_updates": 21,
+        "branch": "clean_reset",
+        "elapsed_seconds": 269.68704363899997,
+        "generation_seconds": 219.52776838999853,
+        "rounds": 30,
+        "sampled_response_tokens": 16274,
+        "seed": 1173,
+        "update_seconds": 49.86514324699874
+      },
+      {
+        "actual_optimizer_updates": 25,
+        "branch": "rewind_reset",
+        "elapsed_seconds": 323.06746884099994,
+        "generation_seconds": 229.80977656800042,
+        "rounds": 30,
+        "sampled_response_tokens": 16333,
+        "seed": 1173,
+        "update_seconds": 92.99358431000019
+      },
+      {
+        "actual_optimizer_updates": 25,
+        "branch": "faulty_keep",
+        "elapsed_seconds": 301.46487721200083,
+        "generation_seconds": 223.5115941600011,
+        "rounds": 30,
+        "sampled_response_tokens": 16307,
+        "seed": 1271,
+        "update_seconds": 77.62063933199897
+      },
+      {
+        "actual_optimizer_updates": 26,
+        "branch": "faulty_reset",
+        "elapsed_seconds": 305.47453754399885,
+        "generation_seconds": 223.2745693550014,
+        "rounds": 30,
+        "sampled_response_tokens": 16302,
+        "seed": 1271,
+        "update_seconds": 81.9742821040013
+      },
+      {
+        "actual_optimizer_updates": 18,
+        "branch": "clean_keep",
+        "elapsed_seconds": 283.2460247960016,
+        "generation_seconds": 221.42010333200142,
+        "rounds": 30,
+        "sampled_response_tokens": 16303,
+        "seed": 1271,
+        "update_seconds": 61.49619954400168
+      },
+      {
+        "actual_optimizer_updates": 18,
+        "branch": "clean_reset",
+        "elapsed_seconds": 282.25073983699895,
+        "generation_seconds": 221.61806670699934,
+        "rounds": 30,
+        "sampled_response_tokens": 16307,
+        "seed": 1271,
+        "update_seconds": 60.285554984000555
+      },
+      {
+        "actual_optimizer_updates": 25,
+        "branch": "rewind_reset",
+        "elapsed_seconds": 326.87266345400076,
+        "generation_seconds": 231.14810459299952,
+        "rounds": 30,
+        "sampled_response_tokens": 16353,
+        "seed": 1271,
+        "update_seconds": 95.33430385899919
+      },
+      {
+        "actual_optimizer_updates": 18,
+        "branch": "faulty_keep",
+        "elapsed_seconds": 279.27857823199884,
+        "generation_seconds": 228.1741143859981,
+        "rounds": 30,
+        "sampled_response_tokens": 16344,
+        "seed": 1379,
+        "update_seconds": 50.29041446100564
+      },
+      {
+        "actual_optimizer_updates": 18,
+        "branch": "faulty_reset",
+        "elapsed_seconds": 277.1602605720009,
+        "generation_seconds": 224.77528654400248,
+        "rounds": 30,
+        "sampled_response_tokens": 16344,
+        "seed": 1379,
+        "update_seconds": 51.97211458400034
+      },
+      {
+        "actual_optimizer_updates": 17,
+        "branch": "clean_keep",
+        "elapsed_seconds": 266.1577784120018,
+        "generation_seconds": 225.13137903400093,
+        "rounds": 30,
+        "sampled_response_tokens": 16363,
+        "seed": 1379,
+        "update_seconds": 40.751961426999515
+      },
+      {
+        "actual_optimizer_updates": 17,
+        "branch": "clean_reset",
+        "elapsed_seconds": 271.45884982600046,
+        "generation_seconds": 230.93873541900007,
+        "rounds": 30,
+        "sampled_response_tokens": 16351,
+        "seed": 1379,
+        "update_seconds": 40.281138638997845
+      },
+      {
+        "actual_optimizer_updates": 25,
+        "branch": "rewind_reset",
+        "elapsed_seconds": 306.96757245599997,
+        "generation_seconds": 236.0521435809992,
+        "rounds": 30,
+        "sampled_response_tokens": 16359,
+        "seed": 1379,
+        "update_seconds": 70.6421400899992
+      }
+    ]
+  }
+}

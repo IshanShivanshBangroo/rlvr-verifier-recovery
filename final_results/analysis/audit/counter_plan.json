@@ -1,0 +1,30 @@
+{
+  "bootstrap_seeds": [
+    2026120411,
+    2026120412
+  ],
+  "branches": [
+    "faulty_counter",
+    "clean_counter"
+  ],
+  "code_sha256": {
+    "analyzer.py": "107cac8ddfb41a3f8bb96cab6af255a83a04267c6aa8fa796beac8d4d85b367d",
+    "audit_counter_tensors.py": "1ae69756935bd8f17ed68b1f7ebcac18b65ec10d557f503136fe799b8ff6aa7d",
+    "auditor.py": "94ed4c0f24427bba4c97f8462a2a5acf71448478787a6cfeb2854b5881d24c04",
+    "common.py": "e4b2831171333b49b8c1ddfd0b97b6cb519f8a2d8c627e5e03b9d1655a4db481",
+    "counter_state.py": "e27754598012dd15f3c63b7ffc30a952873dc6adbfbb26424727827d96ab7582",
+    "launch.py": "a2c0727e51f0267983275b23bafff16f2ddf276acfe07c7a88fa537bcbaa6964",
+    "prepare.py": "07f3459dca0b522b65fd70fe140adaad5d0f3c2134491f9a764ef350b20ed2f9",
+    "runner.py": "05915ad269d4139eacbb6acb21ec8e1e2cb44fbba53f170d328c25c041aea974",
+    "snapshot.py": "c2b124b782ffe00ce21bd95c52bd50df7bd41c909236b3365b26b27bdb4a86b8"
+  },
+  "frozen_utc": "2026-12-04T09:39:09.698664+00:00",
+  "protocol_sha256": "e188191f470a778c61d2cb40c7892f9bffecebbc635cd344867672110648319e",
+  "qualification_master": 2026120402,
+  "seeds": [
+    21173,
+    21271,
+    21379
+  ],
+  "stage": "private_mechanism_extension_before_dependency_gate"
+}

@@ -1,0 +1,10 @@
+branch,phase,rollout_rounds,responses,eligible_wrong_responses,actual_false_rewards,mixed_correct_false_reward_groups,informative_groups_erased,spurious_contrast_groups_added,optimizer_updates,generated_tokens,recorded_round_seconds
+clean,fault_window,90,5760,568,0,0,0,0,69,49261,938.5665678650066
+clean,post_discovery,90,5760,487,0,0,0,0,70,49049,914.9073713749895
+continue,post_discovery,90,5760,609,0,0,0,0,64,48980,881.7634672490112
+never_fixed,post_discovery,90,5760,843,749,91,86,6,28,48979,767.9111387760031
+random,fault_window,90,5760,545,245,68,36,14,62,49174,889.5752680659994
+random,post_discovery,90,5760,549,0,0,0,0,68,48994,874.6893773339875
+rollback,post_discovery,90,5760,568,0,0,0,0,69,49261,945.750111544999
+shared_clean,clean_prefix,15,960,113,0,0,0,0,14,8172,177.3702728499993
+shared_fault,fault_window,90,5760,515,279,48,37,6,60,49109,888.3425987889946

@@ -1,0 +1,74 @@
+{
+  "original_sha256": "4b6439ee7198d09caa02e5c904082957a6bb531004ef2e4124d3dc69dd063bda",
+  "record": {
+    "arms_checked": 6,
+    "audit_script_sha256": "1ae69756935bd8f17ed68b1f7ebcac18b65ec10d557f503136fe799b8ff6aa7d",
+    "device": "cpu",
+    "error_count": 0,
+    "initializations": [
+      {
+        "branch": "faulty_counter",
+        "common_future_state_exact": true,
+        "counter_zero": true,
+        "initial_sha256": "4d79eee0d65e76b031045d3b79740d81c155f0cf27791630c15894e918510b78",
+        "moments_exact": true,
+        "policy_exact": true,
+        "seed": 21173,
+        "source_sha256": "f97844b697f00f55b80cbf81a640799465495d5380d39bfc96f59a30b6481290"
+      },
+      {
+        "branch": "clean_counter",
+        "common_future_state_exact": true,
+        "counter_zero": true,
+        "initial_sha256": "bd7f8c6a939ecb2033f964d0d92ab7d0e28044b72dd887841dd8d185443872e5",
+        "moments_exact": true,
+        "policy_exact": true,
+        "seed": 21173,
+        "source_sha256": "285a16d4949a11668994612696333767526b04c06c00e395dddb726eaef0f7e1"
+      },
+      {
+        "branch": "faulty_counter",
+        "common_future_state_exact": true,
+        "counter_zero": true,
+        "initial_sha256": "c1878a05bf0cdcac8daf20f7ab407272bc12922a5d10102f44ed7d1562af54df",
+        "moments_exact": true,
+        "policy_exact": true,
+        "seed": 21271,
+        "source_sha256": "b3a97cf50356ad86d01ddc471eaac219945cd77f34c1f2d8cb15e87ffd11dd0c"
+      },
+      {
+        "branch": "clean_counter",
+        "common_future_state_exact": true,
+        "counter_zero": true,
+        "initial_sha256": "fae8ad78f5ee9282dd11ab3a4b859031827d71a22552f7cd5066c768b722b2f4",
+        "moments_exact": true,
+        "policy_exact": true,
+        "seed": 21271,
+        "source_sha256": "712252c02ad6a8844bbb30d86c3a9e324d5e5af874a0bb101e6bea1711f73e9c"
+      },
+      {
+        "branch": "faulty_counter",
+        "common_future_state_exact": true,
+        "counter_zero": true,
+        "initial_sha256": "fd62448fea0acacfdfd9db25cba2553d4a4a42e2f2859138a84560adc91b5796",
+        "moments_exact": true,
+        "policy_exact": true,
+        "seed": 21379,
+        "source_sha256": "4c75f35c21b87e9bc1be98b9cfe79c1ec11435b31b52c957250091f30c2918c4"
+      },
+      {
+        "branch": "clean_counter",
+        "common_future_state_exact": true,
+        "counter_zero": true,
+        "initial_sha256": "03de26242c13bbec09129b9d3cb17b435ec3a739cb64b372127943aeef388a0e",
+        "moments_exact": true,
+        "policy_exact": true,
+        "seed": 21379,
+        "source_sha256": "ffbbf8b734f57b5ae659e6d5a8f50e37b1e768c6874bafecbe7c81a6c3e0d2db"
+      }
+    ],
+    "model_calls": 0,
+    "runtime_torch": "2.14.1+cu130",
+    "status": "passed"
+  }
+}
