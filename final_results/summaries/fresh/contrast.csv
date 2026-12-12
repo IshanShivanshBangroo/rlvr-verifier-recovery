@@ -1,0 +1,2 @@
+task,contrast,question_count,fixed_histories,estimate_pp,bootstrap_lower95_pp,bootstrap_upper95_pp,hoeffding_lower95_pp,hoeffding_upper95_pp,criterion_lower_positive
+decimal_addition,fresh_endpoint_faulty_reset_minus_keep,8192,3,0.2522786458333333,0.08138020833333334,0.41910807291666663,-2.7487300770414187,3.2532873687080857,True

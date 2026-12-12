@@ -1,0 +1,7 @@
+task,responses,strict_correct,numeric_correct,format_failure,truncated,marker_missing,correct_without_format
+decimal_addition,1920,1645,1645,0,0,0,0
+decimal_subtraction,1920,1809,1809,0,0,0,0
+decimal_multiplication,1920,15,15,0,0,0,0
+two_step_add_sub,1920,16,16,18,0,0,0
+decimal_max,1920,0,1413,1920,0,1920,1413
+decimal_copy,1920,188,1920,1732,0,1732,1732
